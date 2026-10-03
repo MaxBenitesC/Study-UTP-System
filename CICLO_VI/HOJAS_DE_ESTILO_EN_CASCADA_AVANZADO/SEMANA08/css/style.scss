@@ -1,0 +1,150 @@
+// VARIABLES
+$color-principal: #1e3a8a;
+$color-letra: #333333;
+$font-base: 16px;
+
+// MIXIN CON PARAMETRO PARA BORDES
+@mixin borde-redondeado($radio: 10px) {
+  border-radius: $radio;
+}
+
+// RESET BASICO
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: $font-base;
+  color: $color-letra;
+  padding: 15px;
+}
+
+// CONTENEDOR GRID PARA MOVIL (MOBILE FIRST)
+.grid-container {
+  display: grid;
+  gap: 10px;
+  grid-template-areas:
+    "header"
+    "navbar"
+    "main"
+    "sidebar"
+    "footer";
+}
+
+// ASIGNACION DE AREAS
+.header {
+  grid-area: header;
+}
+
+.navbar {
+  grid-area: navbar;
+}
+
+.main {
+  grid-area: main;
+}
+
+.sidebar {
+  grid-area: sidebar;
+}
+
+.footer {
+  grid-area: footer;
+}
+
+// HEADER CON MIXIN
+.header {
+  @include borde-redondeado(10px);
+  background-color: $color-principal;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+// NAVBAR ANIDADO CON HOVER
+nav.navbar {
+  background-color: #f1f5f9;
+  padding: 10px;
+
+  ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    li {
+      a {
+        text-decoration: none;
+        color: $color-letra;
+        font-size: $font-base;
+        font-weight: bold;
+
+        &:hover {
+          color: $color-principal;
+        }
+      }
+    }
+  }
+}
+
+// MAIN CON MIXIN
+main.main {
+  @include borde-redondeado(10px);
+  background-color: #f8fafc;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+
+  article {
+    h2 {
+      margin-bottom: 10px;
+      color: $color-principal;
+    }
+
+    p {
+      line-height: 1.5;
+    }
+  }
+}
+
+// SIDEBAR CON MIXIN
+aside.sidebar {
+  @include borde-redondeado(10px);
+  background-color: #e2e8f0;
+  padding: 20px;
+
+  h3 {
+    margin-bottom: 10px;
+    color: $color-principal;
+  }
+
+  ul {
+    list-style-position: inside;
+  }
+}
+
+// FOOTER CON OPERACION MATEMATICA DE PADDING
+footer.footer {
+  background-color: $color-principal;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px + 10px;
+}
+
+// MEDIA QUERY PARA TABLET Y DESKTOP (2 COLUMNAS)
+@media (min-width: 768px) {
+  .grid-container {
+    grid-template-columns: 220px 1fr;
+    grid-template-areas:
+      "header header"
+      "navbar navbar"
+      "sidebar main"
+      "footer footer";
+  }
+
+  nav.navbar ul {
+    justify-content: flex-start;
+  }
+}

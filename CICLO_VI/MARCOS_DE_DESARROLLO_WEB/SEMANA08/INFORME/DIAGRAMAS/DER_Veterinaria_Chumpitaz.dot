@@ -1,0 +1,87 @@
+digraph DER {
+  graph [rankdir=TB, splines=polyline, nodesep=0.60, ranksep=1.05,
+         pad=0.28, bgcolor="white", fontname="Liberation Sans", fontsize=19,
+         label="Veterinaria Chumpitaz\nDER lógico propuesto — sin base de datos implementada", labelloc=t];
+  node [shape=plain, fontname="Liberation Sans", fontsize=16];
+  edge [dir=both, arrowtail=tee, arrowhead=crowodot, arrowsize=0.85,
+        color="#475569", penwidth=1.5, fontname="Liberation Sans",
+        fontsize=13, labeldistance=1.8, labelangle=25];
+
+  propietario [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#9CAEB8">
+      <TR><TD COLSPAN="2" BGCOLOR="#0F4C5C"><FONT COLOR="white"><B>PROPIETARIO</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#DCFCE7">PK</TD><TD ALIGN="LEFT">idPropietario</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">nombre</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">telefono</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">correo</TD></TR>
+    </TABLE>>];
+  usuario [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#9CAEB8">
+      <TR><TD COLSPAN="2" BGCOLOR="#0F4C5C"><FONT COLOR="white"><B>USUARIO</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#DCFCE7">PK</TD><TD ALIGN="LEFT">idUsuario</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">nombre</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">correo</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">passwordHash</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">rol</TD></TR>
+    </TABLE>>];
+  mascota [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#9CAEB8">
+      <TR><TD COLSPAN="2" BGCOLOR="#0F4C5C"><FONT COLOR="white"><B>MASCOTA</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#DCFCE7">PK</TD><TD ALIGN="LEFT">idMascota</TD></TR>
+      <TR><TD BGCOLOR="#E0F2FE">FK</TD><TD ALIGN="LEFT">idPropietario</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">nombre</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">especie</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">raza</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">edad</TD></TR>
+    </TABLE>>];
+  servicio [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#9CAEB8">
+      <TR><TD COLSPAN="2" BGCOLOR="#0F4C5C"><FONT COLOR="white"><B>SERVICIO</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#DCFCE7">PK</TD><TD ALIGN="LEFT">idServicio</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">nombre</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">descripcion</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">duracion</TD></TR>
+    </TABLE>>];
+  estado [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#9CAEB8">
+      <TR><TD COLSPAN="2" BGCOLOR="#0F4C5C"><FONT COLOR="white"><B>ESTADO_CITA</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#DCFCE7">PK</TD><TD ALIGN="LEFT">estado</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">PENDIENTE</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">CONFIRMADA</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">CANCELADA</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">REPROGRAMADA</TD></TR>
+    </TABLE>>];
+  cita [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#9CAEB8">
+      <TR><TD COLSPAN="2" BGCOLOR="#0F4C5C"><FONT COLOR="white"><B>CITA</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#DCFCE7">PK</TD><TD ALIGN="LEFT">idCita</TD></TR>
+      <TR><TD BGCOLOR="#E0F2FE">FK</TD><TD ALIGN="LEFT">idPropietario</TD></TR>
+      <TR><TD BGCOLOR="#E0F2FE">FK</TD><TD ALIGN="LEFT">idMascota</TD></TR>
+      <TR><TD BGCOLOR="#E0F2FE">FK</TD><TD ALIGN="LEFT">idUsuarioGestor</TD></TR>
+      <TR><TD BGCOLOR="#E0F2FE">FK</TD><TD ALIGN="LEFT">idServicio</TD></TR>
+      <TR><TD BGCOLOR="#E0F2FE">FK</TD><TD ALIGN="LEFT">estado</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">fecha</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">hora</TD></TR>
+    </TABLE>>];
+  producto [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#9CAEB8">
+      <TR><TD COLSPAN="2" BGCOLOR="#0F4C5C"><FONT COLOR="white"><B>PRODUCTO</B></FONT></TD></TR>
+      <TR><TD BGCOLOR="#DCFCE7">PK</TD><TD ALIGN="LEFT">idProducto</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">nombre</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">descripcion</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">precio</TD></TR>
+      <TR><TD></TD><TD ALIGN="LEFT">disponibilidad</TD></TR>
+      <TR><TD COLSPAN="2"><FONT POINT-SIZE="12">Catálogo independiente en el UML</FONT></TD></TR>
+    </TABLE>>];
+
+  {rank=same; propietario; usuario;}
+  {rank=same; mascota; servicio; estado;}
+  {rank=same; cita; producto;}
+  propietario -> mascota [taillabel="1", headlabel="1..*", arrowhead=crowtee];
+  propietario -> cita [taillabel="1", headlabel="0..*"];
+  usuario -> cita [taillabel="1", headlabel="0..*"];
+  mascota -> cita [taillabel="1", headlabel="0..*"];
+  servicio -> cita [taillabel="1", headlabel="0..*"];
+  estado -> cita [taillabel="1", headlabel="0..*"];
+  estado -> producto [style=invis, dir=none, weight=0.1];
+}

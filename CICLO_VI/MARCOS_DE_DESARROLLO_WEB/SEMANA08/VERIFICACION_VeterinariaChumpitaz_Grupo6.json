@@ -1,0 +1,112 @@
+{
+  "archivo": "VeterinariaChumpitaz_Grupo6.zip",
+  "fecha_local": "2026-10-02T09:27:21",
+  "bytes": 12675060,
+  "sha256": "806d9aaa5d016e153e191c20bc81d6fe11ba71276e177a9ae4e6cfe271845c14",
+  "archivos_proyecto": 15,
+  "comprobaciones": {
+    "integridad_zip": "correcta",
+    "contenido_identico_a_fuentes": true,
+    "bootstrap_cargado_una_vez": true,
+    "script_reserva_presente": true,
+    "presentacion_18_diapositivas": true,
+    "ultima_diapositiva_solo_gracias": true
+  },
+  "contenido": [
+    {
+      "archivo": "Veterinaria/.gitattributes",
+      "bytes": 38,
+      "sha256": "5775a77ad2f6d12dde053a3fb0cca4309189163f0888f4e7e984cd0ab327028b"
+    },
+    {
+      "archivo": "Veterinaria/.gitignore",
+      "bytes": 394,
+      "sha256": "089382e4d7944ab6cb6900a1269678ebff93c00d441ada788cd05a8da182b22b"
+    },
+    {
+      "archivo": "Veterinaria/.mvn/wrapper/maven-wrapper.properties",
+      "bytes": 168,
+      "sha256": "488e1b3f2e641779d4636abf9390845f901e64607261bc3c0b0bfe4fe96e6706"
+    },
+    {
+      "archivo": "Veterinaria/HELP.md",
+      "bytes": 1470,
+      "sha256": "ff64e9efed0a0bae4466cb381a3683ec03a5133ad12bffcbb9ca4d25f2f5e63e"
+    },
+    {
+      "archivo": "Veterinaria/mvnw",
+      "bytes": 11790,
+      "sha256": "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02"
+    },
+    {
+      "archivo": "Veterinaria/mvnw.cmd",
+      "bytes": 8292,
+      "sha256": "4a361e1374a3e5ad6d03e18e9adc0cf181ac5058ac6203b76f0ba3b456b56481"
+    },
+    {
+      "archivo": "Veterinaria/pom.xml",
+      "bytes": 2672,
+      "sha256": "3e664f98d3559c5880265bdf0d22ff08dff5f8bfe82ea6cdc5bfe9169265ee97"
+    },
+    {
+      "archivo": "Veterinaria/src/main/java/com/example/veterinaria/VeterinariaApplication.java",
+      "bytes": 326,
+      "sha256": "df5615b4f2b1fdcb925bd851fb490c8d8ec6ecd19130f49e1e564d9f2d887073"
+    },
+    {
+      "archivo": "Veterinaria/src/main/java/com/example/veterinaria/controller/InicioVeterinaria.java",
+      "bytes": 529,
+      "sha256": "690fbb3766f17be8dd5315eaf87193f28d141f4d5cab3d6281abaad031d2fd2d"
+    },
+    {
+      "archivo": "Veterinaria/src/main/resources/application.properties",
+      "bytes": 36,
+      "sha256": "0c6a7e848db9e79236544ce3eaeb7cfa88bc1cd4a7ce3f9e085627bda9174484"
+    },
+    {
+      "archivo": "Veterinaria/src/main/resources/static/estilo.css",
+      "bytes": 5963,
+      "sha256": "8c236605fa0c5b32fdb99b18c20d9234decf9ca87b7c76a2d36171bb23309c45"
+    },
+    {
+      "archivo": "Veterinaria/src/main/resources/static/reserva.js",
+      "bytes": 1472,
+      "sha256": "a5af0db9a2a0412c3295c1c7370e1ab765a6d711707bf6749228aee90b5278f0"
+    },
+    {
+      "archivo": "Veterinaria/src/main/resources/templates/confirmacion.html",
+      "bytes": 11221,
+      "sha256": "0c988ec0e1212a5bb62578a761047fb0e88db880308532b7d5845805b0dd7590"
+    },
+    {
+      "archivo": "Veterinaria/src/main/resources/templates/index.html",
+      "bytes": 30064,
+      "sha256": "434ad16879c683f45de9360d159c35c010a8b07e392e5e585899954dbe8879c7"
+    },
+    {
+      "archivo": "Veterinaria/src/test/java/com/example/veterinaria/VeterinariaApplicationTests.java",
+      "bytes": 220,
+      "sha256": "bc83de36289daa618e50905060cec9749084906ac345b6316612b4b0bbf2a285"
+    },
+    {
+      "archivo": "APF2_Veterinaria_Chumpitaz.pptx",
+      "bytes": 8659715,
+      "sha256": "ad0aef915be3897053b810735f5bcb7b7a117605153083cf80df408d0bdb78d1"
+    },
+    {
+      "archivo": "APF2_Veterinaria_Chumpitaz.pdf",
+      "bytes": 3385919,
+      "sha256": "7256c565edef2763bbe8025b33f2a9e747443cbc799d138eb2fe33f8db5759a1"
+    },
+    {
+      "archivo": "Informe_Veterinaria_Chumpitaz.pdf",
+      "bytes": 1421933,
+      "sha256": "02f8aa3dfc0472db7511bcfd2d0a60365492e9d216ad23a0cadc94f0540bc90d"
+    },
+    {
+      "archivo": "LEEME.txt",
+      "bytes": 1403,
+      "sha256": "b081925c237c71dba83a9e45beba2dc55a727494eda40582075d999f64d875b8"
+    }
+  ]
+}

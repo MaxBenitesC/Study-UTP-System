@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-10-02",
+  "motivo": "Diapositiva 18: únicamente Gracias por su atención, centrado.",
+  "archivos": [
+    {
+      "ahora": "APF2_Veterinaria_Chumpitaz.pptx",
+      "sha256": "ad0aef915be3897053b810735f5bcb7b7a117605153083cf80df408d0bdb78d1"
+    },
+    {
+      "ahora": "APF2_Veterinaria_Chumpitaz.pdf",
+      "sha256": "7256c565edef2763bbe8025b33f2a9e747443cbc799d138eb2fe33f8db5759a1"
+    }
+  ],
+  "zip": "SEMANA08/APF2_Veterinaria_Chumpitaz.zip",
+  "sha256_zip": "3943d8413405a221dc4c3c05bb02d302fb795e2ad5d2c84488115ab8385bf4c0",
+  "contenido_zip": [
+    "APF2_Veterinaria_Chumpitaz.pptx",
+    "APF2_Veterinaria_Chumpitaz.pdf"
+  ],
+  "historial": [
+    {
+      "fecha": "2026-10-01",
+      "confirmacion_usuario": "Ambas versiones reconstruidas se pueden ver en el iPhone; se seleccionó la editable.",
+      "archivos": [
+        {
+          "antes": "Veterinaria_Chumpitaz_reconstruida.pptx",
+          "ahora": "APF2_Veterinaria_Chumpitaz.pptx",
+          "sha256": "5cc0ee3750194925de573385205e2475e2c36359c7da89ad5798abf7abdbdb9a",
+          "bytes_identicos": true
+        },
+        {
+          "antes": "Veterinaria_Chumpitaz_reconstruida.pdf",
+          "ahora": "APF2_Veterinaria_Chumpitaz.pdf",
+          "sha256": "4f1576275ea64d028497520f1d0bb71092a17aa7eab691e289edf82edcd61116",
+          "bytes_identicos": true
+        }
+      ],
+      "zip": "SEMANA08/APF2_Veterinaria_Chumpitaz.zip",
+      "sha256_zip": "a91205884535f76ab11d2c07b8f5f47b7beb77ea382148dc5284252ec279d4e0",
+      "contenido_zip": [
+        "APF2_Veterinaria_Chumpitaz.pptx",
+        "APF2_Veterinaria_Chumpitaz.pdf"
+      ]
+    }
+  ]
+}

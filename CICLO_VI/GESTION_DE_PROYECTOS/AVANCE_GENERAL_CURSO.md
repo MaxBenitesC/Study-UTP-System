@@ -1,10 +1,10 @@
-# Gestión de Proyectos - Resumen y Bitácora General de Avance (Semanas 01 a 05)
+# Gestión de Proyectos - Resumen y Bitácora General de Avance (Semanas 01 a 07)
 
 **Curso:** Gestión de Proyectos (`100000I33N`) — Sección 13451  
 **Docente:** Nora Noelia Sernaque Zapata  
 **Estudiante / Especialista:** Max Anderson Benites Corazón (Código: `U24217839`)  
 **Entorno de Trabajo:** `/home/ilkay/Documentos/UTP/CICLO_VI/GESTION_DE_PROYECTOS`  
-**Última actualización:** 13 de septiembre de 2026  
+**Última actualización:** 28 de septiembre de 2026  
 
 ---
 
@@ -16,7 +16,10 @@
 | **Foro 2: Metodologías Clásicas vs. Ágiles** | Semana 03 | Formativo | 🟢 Completado | `SEMANA03/Intervencion_Foro_Metodologias.md` |
 | **Práctica: Registro de Interesados y Project Charter** | Semana 04 | Formativo | 🟢 **100% Completado** | `SEMANA04/Acta_de_Constitucion.xlsx`<br>`SEMANA04/Registro_de_Interesados.xlsx`<br>`SEMANA04/Semana04_Tarea_Acta_Constitucion_y_Registro_Interesados_Max_Benites.zip` |
 | **Tarea Académica (TA) - Semanas 01 a 04** | Semana 04 | **20 Puntos** | 🟢 **100% Completado (Caso 1 + Caso 2)** | `SEMANA04/TA_Gestion_de_Proyectos.docx`<br>`SEMANA04/TA_Gestion_de_Proyectos_Completa.md`<br>`SEMANA04/Caso1_PMI_NCR_VOYIX_Implementacion_POS_SCO.md`<br>`SEMANA04/Caso2_Scrum_BCP_Yape_Plataforma_Pagos.md` |
-| **Tarea: requisitos, alcance, EDT y cronograma** | Semana 05 | Sin rúbrica visible | 🟡 Cuatro entregables y PDF preparados; no subidos a UTP+Class | `SEMANA05/ENTREGABLES/`<br>`SEMANA05/LEER_ANTES_DE_ENTREGAR.md` |
+| **Tarea: requisitos, alcance, EDT y cronograma** | Semana 05 | Sin rúbrica visible | 🟢 **Materiales y entregables listos** | `SEMANA05/ENTREGABLES/`<br>`SEMANA05/LEER_ANTES_DE_ENTREGAR.md` |
+| **Tarea y Foro: Calidad y Recursos** | Semana 06 | Formativo | 🟢 **Materiales oficiales recuperados** | `SEMANA06/MATERIALES/`<br>`SEMANA06/Analisis_Materiales_Semana06.md` |
+| **Tarea Calificada PA1: Comunicaciones, Riesgos e Interesados** | Semana 07 | **20 Puntos (PA1)** | 🚨 **Materiales recuperados / VENCE HOY 28-SEP** | `SEMANA07/MATERIALES/`<br>`SEMANA07/Analisis_Materiales_Semana07.md` |
+| **Foro: Conclusiones de la semana** | Semana 07 | Formativo | 🟢 **Materiales oficiales recuperados** | `SEMANA07/MATERIALES/` |
 
 ---
 
@@ -48,6 +51,17 @@
 * **Tarea:** Requisitos por categoría, enunciado del alcance, EDT y cronograma coherentes con el acta de la semana 4.
 * **Materiales oficiales locales:** Formatos de Excel y Word, indicaciones específicas, lectura y guiones en `SEMANA05/MATERIALES/`.
 * **Plazo de la tarea:** Domingo 13 de septiembre de 2026 a las 23:59:59, según el resumen de UTP+Class consultado el mismo día.
+
+### Semana 06: Procesos de Planificación II
+* **Temas:** Gestión de costos (estimación, presupuesto y curva S), gestión de la calidad (planificación, gestión y control; prevención sobre inspección) y gestión de recursos (estimación y asignación de recursos humanos y físicos).
+* **Entregables clave trabajados:** Acta de constitución del equipo (*Team Charter*) y Matriz de asignación de responsabilidades (*RAM / RACI*).
+* **Materiales locales:** Lectura de calidad (14.4 MB), guiones de transporte público y equipo, e interactivos H5P y Articulate Storyline en `SEMANA06/MATERIALES/` y `SEMANA06/Analisis_Materiales_Semana06.md`.
+
+### Semana 07: Procesos de Planificación III
+* **Temas:** Gestión de comunicaciones (matriz de reuniones, informes y chats), gestión de riesgos (prevención del 90% de incidentes, análisis causal y contingencias), adquisiciones (tipos de contratos) e interesados (matriz de involucramiento: Desconocedor, Reticente, Neutral, De apoyo, Líder).
+* **Actividad Central Calificada:** **Participación en Clase 1 (PA1 - 20 Puntos)**. Exige matriz de comunicaciones (6 pts, 2 registros por tipo), matriz de riesgos (8 pts, 4 riesgos completos con planes de acción y contingencia), matriz de interesados (4 pts, 4 grupos) y ortografía (2 pts).
+* **Plazo de la tarea:** Lunes 28 de septiembre de 2026 a las 23:59:00 (vence hoy).
+* **Materiales locales:** 4 formatos Excel oficiales, lecturas de riesgos e interesados, guiones demostrativos e indicaciones con rúbrica en `SEMANA07/MATERIALES/` y `SEMANA07/Analisis_Materiales_Semana07.md`.
 
 ---
 

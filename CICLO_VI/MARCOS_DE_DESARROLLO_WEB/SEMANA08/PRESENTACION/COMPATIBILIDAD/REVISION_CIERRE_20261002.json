@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-10-02",
+  "peticion": "Solo Gracias por su atención en el cierre",
+  "sha256_anterior": "5cc0ee3750194925de573385205e2475e2c36359c7da89ad5798abf7abdbdb9a",
+  "sha256_actual": "ad0aef915be3897053b810735f5bcb7b7a117605153083cf80df408d0bdb78d1",
+  "partes_editadas": [
+    "ppt/slides/slide18.xml",
+    "ppt/slides/_rels/slide18.xml.rels",
+    "ppt/notesSlides/notesSlide18.xml"
+  ],
+  "diapositivas_1_a_17_identicas": true,
+  "diapositivas": 18,
+  "objetos_actuales": 245,
+  "evidencias_actuales": 37,
+  "notas": 18
+}

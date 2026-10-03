@@ -1,0 +1,50 @@
+[
+  {
+    "paso": "carga",
+    "backdrops": 0,
+    "body": "",
+    "modal": "modal fade",
+    "overflow": "",
+    "scripts": 2
+  },
+  {
+    "paso": "modal abierto",
+    "backdrops": 2,
+    "body": "modal-open",
+    "modal": "modal fade show",
+    "overflow": "hidden",
+    "scripts": 2
+  },
+  {
+    "paso": "cerrar con X",
+    "backdrops": 0,
+    "body": "",
+    "modal": "modal fade",
+    "overflow": "",
+    "scripts": 2
+  },
+  {
+    "paso": "confirmar (1365, 900)",
+    "backdrops": 1,
+    "body": "",
+    "modal": "modal fade",
+    "overflow": "hidden",
+    "scripts": 2
+  },
+  {
+    "paso": "volver al cerrar comprobante (1365, 900)",
+    "backdrops": 1,
+    "body": "",
+    "modal": "modal fade",
+    "overflow": "hidden",
+    "scripts": 2
+  },
+  {
+    "paso": "bloqueo original tras cerrar comprobante",
+    "backdrops": 1,
+    "body": "",
+    "modal": "modal fade",
+    "overflow": "hidden",
+    "scripts": 2
+  }
+]

@@ -1,5 +1,9 @@
 # Marcos de Desarrollo Web (Web Frameworks)
 
+## Avance reciente
+
+Para retomar el proyecto de la Veterinaria Chumpitaz, leer [AVANCE_SEMANA08_VETERINARIA.md](AVANCE_SEMANA08_VETERINARIA.md). Actualizado el 2 de octubre de 2026: informe, presentación, proyecto corregido, guiones, paquete y pendientes.
+
 **Código de Asignatura:** `100000S52T`  
 **Créditos:** 3  
 **Carga Horaria:** 4 horas semanales  

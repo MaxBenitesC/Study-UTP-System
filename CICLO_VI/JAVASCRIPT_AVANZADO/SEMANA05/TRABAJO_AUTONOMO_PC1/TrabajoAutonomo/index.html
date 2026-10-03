@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Explorador de Países</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Explorador de Países 🌍</h1>
+    </header>
+
+
+   <main>
+        <!-- Estado de carga y errores -->
+        <div id="loading" class="loading">
+            Cargando países... 🌍
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+
+        <!-- Panel de Controles & Filtros -->
+        <section class="controls">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Buscar país por nombre..."
+            >
+            
+            <select id="regionSelect">
+                <option value="">Todas las regiones</option>
+            </select>
+
+            <select id="sortSelect">
+                <option value="name">Ordenar por Nombre</option>
+                <option value="population">Ordenar por Población</option>
+                <option value="area">Ordenar por Superficie</option>
+            </select>
+
+            <button id="sortDirBtn" data-dir="asc">
+                Asc ⬆️
+            </button>
+
+            <button id="favFilterBtn" class="fav-filter-btn">
+                ⭐ Favoritos (0)
+            </button>
+        </section>
+
+        <!-- Cantidad de resultados -->
+        <p id="resultsCount"></p>
+
+        <!-- Panel de Estadísticas -->
+        <section id="statsPanel" class="stats-panel">
+        </section>
+
+        <!-- Comparador -->
+        <section id="comparatorPanel" class="comparator">
+            <h3>Comparador (Máx. 3)</h3>
+
+            <div id="comparatorList"></div>
+
+            <p id="comparatorMessage"></p>
+
+            <button id="fetchWeatherBtn">
+                Consultar Clima (Promise.all)
+            </button>
+        </section>
+
+        <!-- Grid de Países -->
+        <section id="countriesGrid" class="grid"></section>
+
+        <!-- Paginación -->
+        <div id="pagination" class="pagination">
+            <button id="prevPage">Anterior</button>
+
+            <span id="pageIndicator">Página 1</span>
+
+            <button id="nextPage">Siguiente</button>
+        </div>  
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

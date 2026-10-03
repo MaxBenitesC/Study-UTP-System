@@ -1,0 +1,92 @@
+[
+  {
+    "diapositiva": 1,
+    "error_medio_0_255": 0.392,
+    "pixeles_cambio_mayor_8_porcentaje": 0.7109
+  },
+  {
+    "diapositiva": 2,
+    "error_medio_0_255": 0.1543,
+    "pixeles_cambio_mayor_8_porcentaje": 0.3452
+  },
+  {
+    "diapositiva": 3,
+    "error_medio_0_255": 0.1793,
+    "pixeles_cambio_mayor_8_porcentaje": 0.5111
+  },
+  {
+    "diapositiva": 4,
+    "error_medio_0_255": 0.6559,
+    "pixeles_cambio_mayor_8_porcentaje": 1.3286
+  },
+  {
+    "diapositiva": 5,
+    "error_medio_0_255": 0.1945,
+    "pixeles_cambio_mayor_8_porcentaje": 0.4887
+  },
+  {
+    "diapositiva": 6,
+    "error_medio_0_255": 0.8039,
+    "pixeles_cambio_mayor_8_porcentaje": 1.2267
+  },
+  {
+    "diapositiva": 7,
+    "error_medio_0_255": 2.0853,
+    "pixeles_cambio_mayor_8_porcentaje": 2.8198
+  },
+  {
+    "diapositiva": 8,
+    "error_medio_0_255": 0.374,
+    "pixeles_cambio_mayor_8_porcentaje": 0.8644
+  },
+  {
+    "diapositiva": 9,
+    "error_medio_0_255": 1.1648,
+    "pixeles_cambio_mayor_8_porcentaje": 1.2947
+  },
+  {
+    "diapositiva": 10,
+    "error_medio_0_255": 0.3778,
+    "pixeles_cambio_mayor_8_porcentaje": 0.8981
+  },
+  {
+    "diapositiva": 11,
+    "error_medio_0_255": 0.1398,
+    "pixeles_cambio_mayor_8_porcentaje": 0.3926
+  },
+  {
+    "diapositiva": 12,
+    "error_medio_0_255": 0.2533,
+    "pixeles_cambio_mayor_8_porcentaje": 0.5139
+  },
+  {
+    "diapositiva": 13,
+    "error_medio_0_255": 0.2024,
+    "pixeles_cambio_mayor_8_porcentaje": 0.5612
+  },
+  {
+    "diapositiva": 14,
+    "error_medio_0_255": 0.2229,
+    "pixeles_cambio_mayor_8_porcentaje": 0.6495
+  },
+  {
+    "diapositiva": 15,
+    "error_medio_0_255": 1.5282,
+    "pixeles_cambio_mayor_8_porcentaje": 2.9153
+  },
+  {
+    "diapositiva": 16,
+    "error_medio_0_255": 0.1369,
+    "pixeles_cambio_mayor_8_porcentaje": 0.3845
+  },
+  {
+    "diapositiva": 17,
+    "error_medio_0_255": 0.6181,
+    "pixeles_cambio_mayor_8_porcentaje": 1.3862
+  },
+  {
+    "diapositiva": 18,
+    "error_medio_0_255": 0.1246,
+    "pixeles_cambio_mayor_8_porcentaje": 0.3881
+  }
+]

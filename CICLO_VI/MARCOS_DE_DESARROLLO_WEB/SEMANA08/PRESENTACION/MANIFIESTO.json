@@ -1,0 +1,701 @@
+[
+  {
+    "slide": 1,
+    "titulo": "Plataforma web para la Veterinaria Chumpitaz",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+        "recorte_px": [
+          286,
+          180,
+          1644,
+          914
+        ],
+        "caption": "Plataforma web de la veterinaria",
+        "caja_pulgadas": [
+          8.3,
+          1.76,
+          4.35,
+          3.28
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 2,
+    "titulo": "Problemática y objetivo de la plataforma",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/PRESENTACION/DERIVADOS/Problematica_PF1-06.png",
+        "recorte_px": [
+          160,
+          527,
+          1328,
+          1378
+        ],
+        "caption": "Problema identificado en PF1",
+        "caja_pulgadas": [
+          0.55,
+          1.46,
+          6.0,
+          4.27
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+        "recorte_px": [
+          286,
+          180,
+          1644,
+          914
+        ],
+        "caption": "Prototipo web actual",
+        "caja_pulgadas": [
+          6.78,
+          1.46,
+          6.0,
+          4.27
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 3,
+    "titulo": "Casos de uso: visión general",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+        "recorte_px": [
+          0,
+          0,
+          884,
+          898
+        ],
+        "caption": "Actores y alcance funcional",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          5.9,
+          5.05
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+        "recorte_px": [
+          0,
+          5,
+          884,
+          355
+        ],
+        "caption": "Solicitud de cita: detalle del cliente",
+        "caja_pulgadas": [
+          6.78,
+          1.57,
+          6.0,
+          2.68
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 4,
+    "titulo": "Actores y funcionalidades del sistema",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+        "recorte_px": [
+          0,
+          5,
+          884,
+          355
+        ],
+        "caption": "Cliente: consulta y solicitud",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          6.0,
+          4.2
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+        "recorte_px": [
+          0,
+          360,
+          884,
+          865
+        ],
+        "caption": "Administración y soporte: gestión",
+        "caja_pulgadas": [
+          6.78,
+          1.57,
+          6.0,
+          4.2
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 5,
+    "titulo": "Diagrama de clases: estructura del sistema",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+        "recorte_px": [
+          0,
+          0,
+          687,
+          786
+        ],
+        "caption": "Modelo de clases del sistema",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          5.9,
+          5.05
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+        "recorte_px": [
+          85,
+          410,
+          430,
+          785
+        ],
+        "caption": "Cita, servicio y estado: detalle",
+        "caja_pulgadas": [
+          6.78,
+          1.57,
+          6.0,
+          3.05
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 6,
+    "titulo": "Entidades, relaciones y estados de cita",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+        "recorte_px": [
+          0,
+          4,
+          255,
+          385
+        ],
+        "caption": "Propietario y sus mascotas: detalle",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          3.89,
+          4.05
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+        "recorte_px": [
+          85,
+          410,
+          430,
+          785
+        ],
+        "caption": "Cita, servicio y estados: detalle",
+        "caja_pulgadas": [
+          4.72,
+          1.57,
+          3.89,
+          4.05
+        ]
+      },
+      {
+        "archivo": "SEMANA08/INFORME/DIAGRAMAS/DER_Veterinaria_Chumpitaz.png",
+        "recorte_px": [
+          574,
+          1544,
+          977,
+          2225
+        ],
+        "caption": "DER: claves de Cita (detalle)",
+        "caja_pulgadas": [
+          8.89,
+          1.57,
+          3.89,
+          4.05
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 7,
+    "titulo": "Diagrama de secuencia: visión general",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+        "recorte_px": [
+          0,
+          0,
+          1263,
+          713
+        ],
+        "caption": "Seis participantes y dos momentos del proceso",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          8.8,
+          4.98
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+        "recorte_px": [
+          748,
+          237,
+          1048,
+          304
+        ],
+        "caption": "Registro previsto con estado PENDIENTE",
+        "caja_pulgadas": [
+          9.58,
+          1.57,
+          3.2,
+          1.94
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 8,
+    "titulo": "Registro de una solicitud de cita",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+        "recorte_px": [
+          0,
+          0,
+          1060,
+          402
+        ],
+        "caption": "Recorrido previsto de la solicitud",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          8.4,
+          3.7
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+        "recorte_px": [
+          748,
+          237,
+          1048,
+          304
+        ],
+        "caption": "Persistencia prevista de la cita",
+        "caja_pulgadas": [
+          9.2,
+          1.57,
+          3.58,
+          3.7
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 9,
+    "titulo": "Gestión posterior de la solicitud",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+        "recorte_px": [
+          435,
+          405,
+          1263,
+          705
+        ],
+        "caption": "Actualización solicitada por administración",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          8.4,
+          3.7
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+        "recorte_px": [
+          745,
+          495,
+          1040,
+          565
+        ],
+        "caption": "Cambio de estado previsto en la BD",
+        "caja_pulgadas": [
+          9.2,
+          1.57,
+          3.58,
+          3.7
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 10,
+    "titulo": "Configuración y arranque con Spring Boot",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/12_codigo_dependencias_pom.png",
+        "recorte_px": [
+          40,
+          70,
+          1043,
+          506
+        ],
+        "caption": "pom.xml: Java, Web MVC y Thymeleaf",
+        "caja_pulgadas": [
+          0.65,
+          1.69,
+          7.0,
+          3.22
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/08_arranque_spring_boot.png",
+        "recorte_px": [
+          20,
+          208,
+          475,
+          360
+        ],
+        "caption": null,
+        "caja_pulgadas": [
+          8.0,
+          1.57,
+          4.78,
+          1.43
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/08_arranque_spring_boot.png",
+        "recorte_px": [
+          1200,
+          637,
+          1920,
+          718
+        ],
+        "caption": "Aplicación iniciada en el puerto 8080",
+        "caja_pulgadas": [
+          8.0,
+          3.16,
+          4.78,
+          1.45
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 11,
+    "titulo": "Controlador y renderización con Thymeleaf",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/13_codigo_controlador_rutas.png",
+        "recorte_px": [
+          0,
+          50,
+          827,
+          565
+        ],
+        "caption": "InicioVeterinaria.java: rutas GET y vistas",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          7.2,
+          4.23
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+        "recorte_px": [
+          286,
+          180,
+          1644,
+          914
+        ],
+        "caption": "index.html: página renderizada",
+        "caja_pulgadas": [
+          8.0,
+          1.57,
+          4.78,
+          4.23
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 12,
+    "titulo": "Funcionamiento actual y alcance pendiente",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/14_codigo_reserva_sessionstorage.png",
+        "recorte_px": [
+          90,
+          32,
+          645,
+          286
+        ],
+        "caption": "Datos que forman el comprobante",
+        "caja_pulgadas": [
+          0.55,
+          1.46,
+          7.2,
+          2.12
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/14_codigo_reserva_sessionstorage.png",
+        "recorte_px": [
+          65,
+          302,
+          1076,
+          615
+        ],
+        "caption": "Guardado temporal y apertura de la vista",
+        "caja_pulgadas": [
+          0.55,
+          4.14,
+          7.2,
+          2.09
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 13,
+    "titulo": "Servicios y navegación de la plataforma",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+        "recorte_px": [
+          286,
+          180,
+          1644,
+          914
+        ],
+        "caption": "Inicio y acceso a la reserva",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          3.89,
+          3.3
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/06_catalogo_especialidades.png",
+        "recorte_px": [
+          290,
+          242,
+          1600,
+          845
+        ],
+        "caption": "Catálogo de servicios",
+        "caja_pulgadas": [
+          4.72,
+          1.57,
+          3.89,
+          3.3
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/07_seccion_emergencias.png",
+        "recorte_px": [
+          294,
+          430,
+          1047,
+          807
+        ],
+        "caption": "Información de urgencias",
+        "caja_pulgadas": [
+          8.89,
+          1.57,
+          3.89,
+          3.3
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 14,
+    "titulo": "Diseño de la interfaz con Bootstrap",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/15_codigo_bootstrap_columnas.png",
+        "recorte_px": [
+          205,
+          40,
+          955,
+          160
+        ],
+        "caption": null,
+        "caja_pulgadas": [
+          0.75,
+          1.82,
+          6.8,
+          1.28
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/02_formulario_reserva.png",
+        "recorte_px": [
+          700,
+          240,
+          1200,
+          810
+        ],
+        "caption": "Formulario dentro de un modal",
+        "caja_pulgadas": [
+          8.0,
+          1.57,
+          4.78,
+          4.38
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 15,
+    "titulo": "Demostración de la solicitud de cita",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/02_formulario_reserva.png",
+        "recorte_px": [
+          700,
+          240,
+          1200,
+          810
+        ],
+        "caption": "Datos ingresados en el formulario",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          6.0,
+          4.38
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/03_comprobante_cita.png",
+        "recorte_px": [
+          663,
+          419,
+          1235,
+          715
+        ],
+        "caption": "Resumen generado por el prototipo",
+        "caja_pulgadas": [
+          6.78,
+          1.57,
+          6.0,
+          4.38
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 16,
+    "titulo": "Comprobante e impresión",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/03_comprobante_cita.png",
+        "recorte_px": [
+          638,
+          148,
+          1260,
+          1008
+        ],
+        "caption": "Comprobante en el navegador",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          6.0,
+          4.38
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/04_vista_impresion_pdf.png",
+        "recorte_px": [
+          510,
+          111,
+          1703,
+          925
+        ],
+        "caption": "Vista previa para imprimir o guardar PDF",
+        "caja_pulgadas": [
+          6.78,
+          1.57,
+          6.0,
+          4.38
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 17,
+    "titulo": "Adaptación a dispositivos móviles",
+    "imagenes": [
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/16_inicio_movil_390x844.png",
+        "recorte_px": [
+          168,
+          70,
+          561,
+          915
+        ],
+        "caption": "Inicio móvil",
+        "caja_pulgadas": [
+          0.55,
+          1.57,
+          3.89,
+          4.38
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/18_formulario_movil_completado_390x844.png",
+        "recorte_px": [
+          157,
+          57,
+          551,
+          905
+        ],
+        "caption": "Formulario móvil completo",
+        "caja_pulgadas": [
+          4.72,
+          1.57,
+          3.89,
+          4.38
+        ]
+      },
+      {
+        "archivo": "SEMANA08/CAPTURAS_PPT/20_comprobante_movil_390x844.png",
+        "recorte_px": [
+          153,
+          63,
+          547,
+          908
+        ],
+        "caption": "Comprobante móvil: parte superior",
+        "caja_pulgadas": [
+          8.89,
+          1.57,
+          3.89,
+          4.38
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 18,
+    "titulo": "Gracias por su atención",
+    "imagenes": []
+  }
+]

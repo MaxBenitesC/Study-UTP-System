@@ -1,0 +1,9 @@
+{
+  "SEMANA08/Veterinaria/veterinaria/src/main/resources/templates/index.html": {
+    "fecha": "2026-10-01",
+    "sha256_anterior": "2f6a4911a4b4cb331ff8d9fd489dff41eedf7467d47bb041d73c0c1c32f2bc4b",
+    "sha256_actual": "434ad16879c683f45de9360d159c35c010a8b07e392e5e585899954dbe8879c7",
+    "motivo": "El usuario autorizó corregir el bloqueo de la página para la demostración. Se retiró la segunda carga de Bootstrap y la función procesarReserva obsoleta.",
+    "evidencia": "SEMANA08/DIAGNOSTICO_MODAL/Correccion_bloqueo_modal.md"
+  }
+}

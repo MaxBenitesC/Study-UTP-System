@@ -1,0 +1,5277 @@
+{
+  "width": 13.333333333333334,
+  "height": 7.5,
+  "diapositivas": [
+    {
+      "titulo": "Plataforma web para la Veterinaria Chumpitaz",
+      "fondo": "0B1120",
+      "notas": "OBJETIVO\nidentificar el proyecto y presentar al equipo con una composición universitaria sobria.\n\nEXPLICACIÓN\nPresentamos la plataforma web de la Veterinaria Chumpitaz. Explicaremos el problema que aborda, sus tres modelos UML y la parte del prototipo que ya funciona con tecnologías web\n\nELEMENTOS QUE SEÑALAR\nRelacionar las imágenes y sus captions con la idea central del título.\n\nESTADO Y PRECISIONES\nContexto del proyecto y exposición universitaria.\n\nTRANSICIÓN Y ENSAYO\nPrimero recordaremos el problema que orienta el desarrollo\nTiempo provisional: 20 segundos.",
+      "objetos": [
+        {
+          "x": 0.72,
+          "y": 0.62,
+          "w": 0.64,
+          "h": 0.07,
+          "name": "Rectangle 1",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "34D399",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.7,
+          "y": 1.02,
+          "w": 7.28,
+          "h": 2.0099989063867016,
+          "name": "TextBox 2",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Plataforma web para la",
+              "font": "Liberation Sans",
+              "size": 44.0,
+              "bold": true,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Veterinaria Chumpitaz",
+              "font": "Liberation Sans",
+              "size": 44.0,
+              "bold": true,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.72,
+          "y": 3.07,
+          "w": 7.2,
+          "h": 0.6,
+          "name": "TextBox 3",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño UML e implementación web",
+              "font": "Liberation Sans",
+              "size": 24.0,
+              "bold": false,
+              "color": "34D399",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.72,
+          "y": 4.019998906386702,
+          "w": 6.9,
+          "h": 0.4,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "INTEGRANTES",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": true,
+              "color": "34D399",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.72,
+          "y": 4.47,
+          "w": 7.35,
+          "h": 1.54,
+          "name": "TextBox 5",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Benites Corazón Max Anderson",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": false,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Lázaro Rodríguez Wilson Daniel",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": false,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Bonifacio Macari Jorge Antonio",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": false,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Mendoza Pérez Peter",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": false,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.72,
+          "y": 6.35,
+          "w": 7.3,
+          "h": 0.4,
+          "name": "TextBox 6",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Marcos de Desarrollo Web",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": true,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.72,
+          "y": 6.82,
+          "w": 7.35,
+          "h": 0.38,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Docente: Hernán Francisco Peña Carnero",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": false,
+              "color": "AAB8CC",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.3,
+          "y": 1.76,
+          "w": 4.349998906386702,
+          "h": 3.28,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "0B1120",
+          "line": "334155",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.32,
+          "y": 2.235220909886264,
+          "w": 4.309998906386702,
+          "h": 2.329557086614173,
+          "name": "Evidencia: 01_pagina_principal.png | Plataforma web de la veterinaria",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+          "recorte": [
+            286,
+            180,
+            1644,
+            914
+          ],
+          "crop": {
+            "l": 0.14966,
+            "r": 0.13972,
+            "t": 0.1687,
+            "b": 0.14339
+          }
+        },
+        {
+          "x": 8.3,
+          "y": 5.21,
+          "w": 4.349998906386702,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Plataforma web de la veterinaria",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "FFFFFF",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Problemática y objetivo de la plataforma",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nenlazar la entrega anterior con el desarrollo actual sin repetir misión, visión, organigrama o antecedentes.\n\nEXPLICACIÓN\nEn PF1 identificamos como problema la coordinación manual de citas y la información repartida entre canales. Este es el diagnóstico preliminar del grupo, no un resultado estadístico validado. La plataforma propone reunir información y facilitar la solicitud. Aquí mostramos el prototipo que ya puede ejecutarse en el navegador\n\nELEMENTOS QUE SEÑALAR\nRelacionar las imágenes y sus captions con la idea central del título.\n\nESTADO Y PRECISIONES\nContexto del proyecto y exposición universitaria. La problemática parte del diagnóstico de PF1. No se presentan métricas de mejora verificadas. Las cifras promocionales visibles en la web no constituyen resultados de investigación.\n\nTRANSICIÓN Y ENSAYO\nPara delimitar qué hará el sistema, identificamos sus actores y casos de uso\nTiempo provisional: 45 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Problemática y objetivo de la plataforma",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.46,
+          "w": 6.0,
+          "h": 4.269998906386702,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.7157808398950132,
+          "y": 1.5299989063867017,
+          "w": 5.668436132983377,
+          "h": 4.13,
+          "name": "Evidencia: Problematica_PF1-06.png | Problema identificado en PF1",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/PRESENTACION/DERIVADOS/Problematica_PF1-06.png",
+          "recorte": [
+            160,
+            527,
+            1328,
+            1378
+          ],
+          "crop": {
+            "l": 0.10745,
+            "r": 0.10813,
+            "t": 0.25036,
+            "b": 0.34537
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 5.8299989063867015,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 5",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Problema identificado en PF1",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 1.46,
+          "w": 6.0,
+          "h": 4.269998906386702,
+          "name": "Rounded Rectangle 6",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 6.85,
+          "y": 2.0113320209973753,
+          "w": 5.86,
+          "h": 3.1673337707786526,
+          "name": "Evidencia: 01_pagina_principal.png | Prototipo web actual",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+          "recorte": [
+            286,
+            180,
+            1644,
+            914
+          ],
+          "crop": {
+            "l": 0.14966,
+            "r": 0.13972,
+            "t": 0.1687,
+            "b": 0.14339
+          }
+        },
+        {
+          "x": 6.78,
+          "y": 5.8299989063867015,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 8",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Prototipo web actual",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.34,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 9",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.24,
+          "w": 12.0,
+          "h": 0.39999890638670166,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Coordinación por canales tradicionales e información distribuida.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.81,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.71,
+          "w": 12.0,
+          "h": 0.39999890638670166,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Objetivo: organizar la información y las solicitudes de cita.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Casos de uso: visión general",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nubicar a los actores y el límite del sistema antes de leer sus funciones.\n\nEXPLICACIÓN\nEste diagrama responde qué puede hacer cada actor. El rectángulo delimita la plataforma; los actores quedan fuera y se relacionan con las funciones internas. Cliente, Personal Administrativo y Soporte TI representan responsabilidades distintas. Es el alcance diseñado: no todas las funciones se encuentran implementadas\n\nELEMENTOS QUE SEÑALAR\nidentificar primero los tres actores y después el rectángulo. No recorrer aún todos los óvalos.\n\nESTADO Y PRECISIONES\nDiseño propuesto: el UML y el DER describen el sistema previsto; las entidades, los servicios y la BD aún no están implementados.\n\nTRANSICIÓN Y ENSAYO\nVeamos cómo se distribuyen esas funciones y qué comportamientos son obligatorios\nTiempo provisional: 45 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Casos de uso: visión general",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño propuesto",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 5.9,
+          "h": 5.05,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 1.0832731846019248,
+          "y": 1.64,
+          "w": 4.833451443569554,
+          "h": 4.91,
+          "name": "Evidencia: 09_uml_casos_de_uso.jpeg | Actores y alcance funcional",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+          "recorte": [
+            0,
+            0,
+            884,
+            898
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.0,
+            "t": 0.0,
+            "b": 0.0
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 6.72,
+          "w": 5.9,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Actores y alcance funcional",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 2.68,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 6.85,
+          "y": 1.7499311023622046,
+          "w": 5.86,
+          "h": 2.320135608048994,
+          "name": "Evidencia: 09_uml_casos_de_uso.jpeg | Solicitud de cita: detalle del cliente",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+          "recorte": [
+            0,
+            5,
+            884,
+            355
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.0,
+            "t": 0.00557,
+            "b": 0.60468
+          }
+        },
+        {
+          "x": 6.78,
+          "y": 4.349998906386702,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Solicitud de cita: detalle del cliente",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 5.26,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 6.98,
+          "y": 5.16,
+          "w": 5.8,
+          "h": 0.53,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Cliente: consulta y solicita.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 5.859998906386702,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 13",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 6.98,
+          "y": 5.76,
+          "w": 5.8,
+          "h": 0.53,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Administración: gestiona las citas.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 6.46,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 15",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 6.98,
+          "y": 6.36,
+          "w": 5.8,
+          "h": 0.53,
+          "name": "TextBox 16",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Soporte TI: mantiene usuarios y contenido.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Actores y funcionalidades del sistema",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nexplicar el caso central de solicitud y las funciones de administración/soporte.\n\nEXPLICACIÓN\nEl cliente consulta información y solicita una cita. La relación “incluye” expresa una parte obligatoria: registrar propietario/mascota y seleccionar servicio, fecha y horario. Administración revisaría, confirmaría, cancelaría o reprogramaría citas. Soporte TI gestionaría usuarios y contenido. El catálogo de productos y la consulta de estado pertenecen al diseño; la pantalla actual presenta servicios y un comprobante del prototipo\n\nELEMENTOS QUE SEÑALAR\nseguir ambas flechas desde Enviar solicitud de cita y luego una flecha administrativa hacia Iniciar sesión. No explicar “incluye” como una operación opcional.\n\nESTADO Y PRECISIONES\nDiseño propuesto: el UML y el DER describen el sistema previsto; las entidades, los servicios y la BD aún no están implementados. Las relaciones include representan pasos incluidos en los casos de uso: no opciones independientes. Consulta de productos, seguimiento y gestión son alcance diseñado; no funciones verificadas en el prototipo.\n\nTRANSICIÓN Y ENSAYO\nYa definimos qué hace cada actor. Ahora veremos los datos y relaciones que necesita ese sistema\nTiempo provisional: 70 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Actores y funcionalidades del sistema",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño propuesto",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 4.2,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.6199989063867016,
+          "y": 2.509931102362205,
+          "w": 5.86,
+          "h": 2.320135608048994,
+          "name": "Evidencia: 09_uml_casos_de_uso.jpeg | Cliente: consulta y solicitud",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+          "recorte": [
+            0,
+            5,
+            884,
+            355
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.0,
+            "t": 0.00557,
+            "b": 0.60468
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 5.87,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Cliente: consulta y solicitud",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 4.2,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 6.85,
+          "y": 1.9961876640419947,
+          "w": 5.86,
+          "h": 3.347623578302712,
+          "name": "Evidencia: 09_uml_casos_de_uso.jpeg | Administración y soporte: gestión",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/09_uml_casos_de_uso.jpeg",
+          "recorte": [
+            0,
+            360,
+            884,
+            865
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.0,
+            "t": 0.40089,
+            "b": 0.03675
+          }
+        },
+        {
+          "x": 6.78,
+          "y": 5.87,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Administración y soporte: gestión",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.34,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.24,
+          "w": 12.0,
+          "h": 0.39999890638670166,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Solicitud: propietario, mascota, servicio, fecha y horario.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.81,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 13",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.71,
+          "w": 12.0,
+          "h": 0.39999890638670166,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Gestión administrativa: requiere iniciar sesión.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Diagrama de clases: estructura del sistema",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\npresentar el modelo de entidades y ubicar a Cita como su núcleo.\n\nEXPLICACIÓN\nEl diagrama de clases responde con qué datos se construirá la solución. Distinguimos clases del dominio como Propietario, Mascota, Cita y Servicio, una enumeración de estados y un componente de administración. Producto pertenece al catálogo previsto. Estos nombres no deben confundirse con clases Java ya implementadas; actualmente el proyecto contiene el punto de entrada y el controlador web\n\nELEMENTOS QUE SEÑALAR\nseñalar Propietario, Mascota, Cita y Servicio en ese orden. Mencionar Usuario, Producto y PanelAdministracion sin leer todos sus atributos.\n\nESTADO Y PRECISIONES\nDiseño propuesto: el UML y el DER describen el sistema previsto; las entidades, los servicios y la BD aún no están implementados. Propietario solicita; Usuario gestiona. PanelAdministracion administra varias citas. No inventar multiplicidades para Usuario–PanelAdministracion. Estas clases no existen todavía como entidades Java en la aplicación.\n\nTRANSICIÓN Y ENSAYO\nLas líneas entre estas clases indican responsabilidades y cantidades de objetos relacionados\nTiempo provisional: 60 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diagrama de clases: estructura del sistema",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño propuesto",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 5.9,
+          "h": 5.05,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 1.3542169728783902,
+          "y": 1.64,
+          "w": 4.291563867016623,
+          "h": 4.91,
+          "name": "Evidencia: 10_uml_clases.jpeg | Modelo de clases del sistema",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+          "recorte": [
+            0,
+            0,
+            687,
+            786
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.0,
+            "t": 0.0,
+            "b": 0.0
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 6.72,
+          "w": 5.9,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Modelo de clases del sistema",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 3.05,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.441399825021872,
+          "y": 1.64,
+          "w": 2.677199256342957,
+          "h": 2.9099989063867016,
+          "name": "Evidencia: 10_uml_clases.jpeg | Cita, servicio y estado: detalle",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+          "recorte": [
+            85,
+            410,
+            430,
+            785
+          ],
+          "crop": {
+            "l": 0.12373,
+            "r": 0.37409,
+            "t": 0.52163,
+            "b": 0.00127
+          }
+        },
+        {
+          "x": 6.78,
+          "y": 4.72,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Cita, servicio y estado: detalle",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 5.279998906386702,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 6.98,
+          "y": 5.18,
+          "w": 5.8,
+          "h": 0.6299989063867016,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Propietario y Mascota: solicitante y paciente.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 5.98,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 13",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 6.98,
+          "y": 5.88,
+          "w": 5.8,
+          "h": 0.6299989063867016,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Cita: fecha, hora y estado.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 6.68,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 15",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 6.98,
+          "y": 6.58,
+          "w": 5.8,
+          "h": 0.6299989063867016,
+          "name": "TextBox 16",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Servicio: atención solicitada.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Entidades, relaciones y estados de cita",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nexplicar multiplicidades y estados con el caso de solicitud, sin inventar relaciones ausentes.\n\nEXPLICACIÓN\nSegún el modelo, un propietario tiene una o varias mascotas. Una mascota puede tener ninguna cita todavía o varias a lo largo del tiempo. Cada cita corresponde a un servicio, mientras un servicio puede aparecer en muchas citas. EstadoCita limita los estados previstos. El código actual no implementa esta enumeración ni un proceso administrativo de cambio de estado. El panel se relaciona con varias citas y Usuario las gestiona; Propietario es quien las solicita\n\nELEMENTOS QUE SEÑALAR\nRelacionar las imágenes y sus captions con la idea central del título.\n\nESTADO Y PRECISIONES\nDiseño propuesto: el UML y el DER describen el sistema previsto; las entidades, los servicios y la BD aún no están implementados. Se incorpora el DER creado para el capítulo 18 del informe sin añadir una diapositiva. Mostrar idCita como PK y las FK de propietario, mascota, gestor, servicio y estado. PK identifica una fila; FK relaciona tablas. El DER completo está en el informe. La relación Propietario–Mascota exige al menos una mascota en este diseño; Mascota puede tener cero o muchas citas. Cada cita corresponde a un servicio. Estados propuestos: PENDIENTE, CONFIRMADA, CANCELADA y REPROGRAMADA. No existe BD implementada; no confundir claves futuras con el código aleatorio del comprobante.\n\nTRANSICIÓN Y ENSAYO\nAhora que tenemos las entidades, explicaremos cómo se comunicarían los componentes y qué parte existe en el prototipo\nTiempo provisional: 90 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Entidades, relaciones y estados de cita",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño propuesto",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 4.05,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 1.1865354330708662,
+          "y": 1.64,
+          "w": 2.6169280402449693,
+          "h": 3.9099989063867016,
+          "name": "Evidencia: 10_uml_clases.jpeg | Propietario y sus mascotas: detalle",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+          "recorte": [
+            0,
+            4,
+            255,
+            385
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.62882,
+            "t": 0.00509,
+            "b": 0.51018
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 5.72,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Propietario y sus mascotas: detalle",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 4.72,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 4.05,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 4.8663998250218725,
+          "y": 1.64,
+          "w": 3.5971992563429573,
+          "h": 3.9099989063867016,
+          "name": "Evidencia: 10_uml_clases.jpeg | Cita, servicio y estados: detalle",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/10_uml_clases.jpeg",
+          "recorte": [
+            85,
+            410,
+            430,
+            785
+          ],
+          "crop": {
+            "l": 0.12373,
+            "r": 0.37409,
+            "t": 0.52163,
+            "b": 0.00127
+          }
+        },
+        {
+          "x": 4.72,
+          "y": 5.72,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Cita, servicio y estados: detalle",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.89,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 4.05,
+          "name": "Rounded Rectangle 11",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 9.678076334208225,
+          "y": 1.64,
+          "w": 2.3138462379702536,
+          "h": 3.9099989063867016,
+          "name": "Evidencia: DER_Veterinaria_Chumpitaz.png | DER: claves de Cita (detalle)",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/INFORME/DIAGRAMAS/DER_Veterinaria_Chumpitaz.png",
+          "recorte": [
+            574,
+            1544,
+            977,
+            2225
+          ],
+          "crop": {
+            "l": 0.31783,
+            "r": 0.45903,
+            "t": 0.67988,
+            "b": 0.02026
+          }
+        },
+        {
+          "x": 8.89,
+          "y": 5.72,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 13",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "DER: claves de Cita (detalle)",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.65,
+          "w": 8.18,
+          "h": 0.39,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Propietario–Mascota: 1 a 1..*     Mascota–Cita: 1 a 0..*",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.89,
+          "y": 6.65,
+          "w": 3.89,
+          "h": 0.43,
+          "name": "TextBox 15",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "PK identifica · FK relaciona",
+              "font": "Liberation Sans",
+              "size": 20.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Diagrama de secuencia: visión general",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nubicar participantes, orden temporal y separación entre solicitud y gestión.\n\nEXPLICACIÓN\nLa secuencia explica cómo se comunicarían los participantes a lo largo del tiempo. Tiene seis líneas de vida y dos momentos: envío del cliente y gestión administrativa posterior. El modelo propone un controlador, servicio y base de datos. Ampliaremos cada parte para leer sus mensajes; esta primera imagen nos permite ubicarlas\n\nELEMENTOS QUE SEÑALAR\nrecorrer horizontalmente los participantes y señalar el separador «Gestión posterior». No leer todas las flechas en esta slide.\n\nESTADO Y PRECISIONES\nDiseño propuesto: el UML y el DER describen el sistema previsto; las entidades, los servicios y la BD aún no están implementados. Contar seis participantes: Cliente, Vista, Controller, Servicio de Citas, Base de Datos y Personal Administrativo. El texto del PDF original dice cinco; seguir el dibujo. La línea horizontal separa la solicitud de la gestión posterior.\n\nTRANSICIÓN Y ENSAYO\nSeguimos primero el recorrido de una nueva solicitud\nTiempo provisional: 30 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diagrama de secuencia: visión general",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño propuesto",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 8.8,
+          "h": 4.98,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.6632392825896762,
+          "y": 1.64,
+          "w": 8.573519247594051,
+          "h": 4.84,
+          "name": "Evidencia: 11_uml_secuencia.jpeg | Seis participantes y dos momentos del proceso",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+          "recorte": [
+            0,
+            0,
+            1263,
+            713
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.0,
+            "t": 0.0,
+            "b": 0.0
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 6.65,
+          "w": 8.8,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Seis participantes y dos momentos del proceso",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 9.58,
+          "y": 1.57,
+          "w": 3.2,
+          "h": 1.94,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 9.65,
+          "y": 2.198299431321085,
+          "w": 3.06,
+          "h": 0.6833989501312336,
+          "name": "Evidencia: 11_uml_secuencia.jpeg | Registro previsto con estado PENDIENTE",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+          "recorte": [
+            748,
+            237,
+            1048,
+            304
+          ],
+          "crop": {
+            "l": 0.59224,
+            "r": 0.17023,
+            "t": 0.3324,
+            "b": 0.57363
+          }
+        },
+        {
+          "x": 9.58,
+          "y": 3.68,
+          "w": 3.2,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Registro previsto con estado PENDIENTE",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 9.58,
+          "y": 4.859998906386702,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 9.78,
+          "y": 4.76,
+          "w": 3.0,
+          "h": 0.6499989063867017,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Lectura de arriba hacia abajo.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 9.58,
+          "y": 5.5799989063867015,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 13",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 9.78,
+          "y": 5.48,
+          "w": 3.0,
+          "h": 0.6499989063867017,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Solicitud y gestión posterior.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 9.58,
+          "y": 6.299998906386701,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 15",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 9.78,
+          "y": 6.199998906386702,
+          "w": 3.0,
+          "h": 0.6499989063867017,
+          "name": "TextBox 16",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Persistencia prevista en BD.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Registro de una solicitud de cita",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nexplicar el recorrido diseñado desde los datos del cliente hasta la respuesta del sistema.\n\nEXPLICACIÓN\nEl cliente completa el formulario. En el diseño, la Vista envía los datos al Controller y este delega el registro al Servicio de Citas. El servicio guardaría la cita con estado PENDIENTE. El resultado regresaría hasta la Vista para informar al cliente. El mensaje de respuesta JSON pertenece a esta propuesta: la aplicación actual todavía no realiza ese envío ni esa persistencia\n\nELEMENTOS QUE SEÑALAR\nseguir tres tramos: entrada Vista–Controller; Controller–Servicio–BD; regreso de las respuestas. Explicar el recorrido, no leer todos los nombres de métodos.\n\nESTADO Y PRECISIONES\nDiseño propuesto: el UML y el DER describen el sistema previsto; las entidades, los servicios y la BD aún no están implementados. la validación dibujada en JS forma parte del modelo. Actualmente se observan campos HTML obligatorios y captura de valores; no presentar esa evidencia como validación completa de negocio en el servidor. El INSERT, la respuesta JSON y el idCita persistido son parte del diseño. El código actual no envía una solicitud POST a un servicio de negocio; usa JavaScript y sessionStorage.\n\nTRANSICIÓN Y ENSAYO\nDespués de recibir solicitudes, el diseño contempla su gestión administrativa\nTiempo provisional: 60 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Registro de una solicitud de cita",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño propuesto",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 8.4,
+          "h": 3.7,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.62,
+          "y": 1.8537160979877516,
+          "w": 8.26,
+          "h": 3.1325656167979004,
+          "name": "Evidencia: 11_uml_secuencia.jpeg | Recorrido previsto de la solicitud",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+          "recorte": [
+            0,
+            0,
+            1060,
+            402
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.16073,
+            "t": 0.0,
+            "b": 0.43619
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 5.37,
+          "w": 8.4,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Recorrido previsto de la solicitud",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 9.2,
+          "y": 1.57,
+          "w": 3.58,
+          "h": 3.7,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 9.27,
+          "y": 3.0358661417322836,
+          "w": 3.44,
+          "h": 0.7682666229221348,
+          "name": "Evidencia: 11_uml_secuencia.jpeg | Persistencia prevista de la cita",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+          "recorte": [
+            748,
+            237,
+            1048,
+            304
+          ],
+          "crop": {
+            "l": 0.59224,
+            "r": 0.17023,
+            "t": 0.3324,
+            "b": 0.57363
+          }
+        },
+        {
+          "x": 9.2,
+          "y": 5.37,
+          "w": 3.58,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Persistencia prevista de la cita",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.09,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 5.99,
+          "w": 12.0,
+          "h": 0.33,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Vista: recibe y valida los datos.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.49,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 13",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.39,
+          "w": 12.0,
+          "h": 0.33,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Controller y Servicio: procesan la solicitud.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.89,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 15",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.79,
+          "w": 12.0,
+          "h": 0.33,
+          "name": "TextBox 16",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "BD: guarda; la respuesta vuelve a la Vista.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Gestión posterior de la solicitud",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nexplicar el segundo momento del modelo y sus estados posibles.\n\nEXPLICACIÓN\nEn este dibujo, Administración envía actualizarEstado al Controller. El Controller llama a cambiarEstado en el Servicio de Citas y se propone un UPDATE en la base de datos. La respuesta confirma la actualización. Aquí podrían confirmarse, cancelarse o reprogramarse citas. El panel y estas operaciones son parte del desarrollo previsto; no tenemos una pantalla administrativa implementada que demostrar\n\nELEMENTOS QUE SEÑALAR\ncomenzar en el actor de la derecha, seguir la flecha hacia Controller y luego hacia Servicio/BD. El sentido del primer mensaje es importante.\n\nESTADO Y PRECISIONES\nDiseño propuesto: el UML y el DER describen el sistema previsto; las entidades, los servicios y la BD aún no están implementados. En este tramo la flecha llega directamente desde Personal Administrativo al Controller. El Controller delega cambiarEstado en Servicio de Citas; no añadir un paso por la Vista. El panel y la actualización en BD están pendientes.\n\nTRANSICIÓN Y ENSAYO\nPasemos del diseño a las evidencias de la aplicación que sí estamos ejecutando\nTiempo provisional: 40 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Gestión posterior de la solicitud",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño propuesto",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 8.4,
+          "h": 3.7,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.62,
+          "y": 1.9236231408573927,
+          "w": 8.26,
+          "h": 2.992752624671916,
+          "name": "Evidencia: 11_uml_secuencia.jpeg | Actualización solicitada por administración",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+          "recorte": [
+            435,
+            405,
+            1263,
+            705
+          ],
+          "crop": {
+            "l": 0.34442,
+            "r": 0.0,
+            "t": 0.56802,
+            "b": 0.01122
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 5.37,
+          "w": 8.4,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Actualización solicitada por administración",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 9.2,
+          "y": 1.57,
+          "w": 3.58,
+          "h": 3.7,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 9.27,
+          "y": 3.0118635170603674,
+          "w": 3.44,
+          "h": 0.8162707786526684,
+          "name": "Evidencia: 11_uml_secuencia.jpeg | Cambio de estado previsto en la BD",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/11_uml_secuencia.jpeg",
+          "recorte": [
+            745,
+            495,
+            1040,
+            565
+          ],
+          "crop": {
+            "l": 0.58987,
+            "r": 0.17656,
+            "t": 0.69425,
+            "b": 0.20757
+          }
+        },
+        {
+          "x": 9.2,
+          "y": 5.37,
+          "w": 3.58,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Cambio de estado previsto en la BD",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.09,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 5.99,
+          "w": 12.0,
+          "h": 0.33,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Administración solicita el cambio al Controller.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.49,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 13",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.39,
+          "w": 12.0,
+          "h": 0.33,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "El Servicio actualiza el estado en la BD.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.89,
+          "w": 0.055,
+          "h": 0.21,
+          "name": "Rectangle 15",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.75,
+          "y": 6.79,
+          "w": 12.0,
+          "h": 0.33,
+          "name": "TextBox 16",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "La confirmación regresa a administración.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Configuración y arranque con Spring Boot",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\ndemostrar la configuración de tecnologías y la ejecución del servidor.\n\nEXPLICACIÓN\nEl POM define Java 21 y las dependencias. Web MVC permite atender rutas web y Thymeleaf incorpora la renderización de las plantillas. Spring Boot inicia la aplicación con Tomcat embebido. La captura del registro muestra que arrancó en localhost, puerto 8080. Esto demuestra ejecución; el procesamiento de las citas se revisa por separado\n\nELEMENTOS QUE SEÑALAR\nRelacionar las imágenes y sus captions con la idea central del título.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. la captura de arranque acredita que la aplicación se inició en esa prueba. No afirmar que es un servidor desplegado públicamente o que tiene disponibilidad de producción. El POM muestra dependencias; el log demuestra el arranque. Tomcat atiende HTTP en el puerto 8080. Web MVC aporta el manejo de solicitudes; Thymeleaf resuelve las plantillas. Spring Cloud aparece en el POM, pero no prueba microservicios implementados. Se usa un recorte para el banner y otro para las líneas de arranque.\n\nTRANSICIÓN Y ENSAYO\nVeamos cómo una URL termina mostrando una de nuestras páginas\nTiempo provisional: 50 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Configuración y arranque con Spring Boot",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Implementado",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 7.2,
+          "h": 4.23,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.7199989063867016,
+          "y": 1.808992782152231,
+          "w": 6.86,
+          "h": 2.9820133420822397,
+          "name": "Evidencia: 12_codigo_dependencias_pom.png | pom.xml: Java, Web MVC y Thymeleaf",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/12_codigo_dependencias_pom.png",
+          "recorte": [
+            40,
+            70,
+            1043,
+            506
+          ],
+          "crop": {
+            "l": 0.03835,
+            "r": 0.0,
+            "t": 0.06938,
+            "b": 0.49851
+          }
+        },
+        {
+          "x": 0.65,
+          "y": 5.98,
+          "w": 7.0,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "pom.xml: Java, Web MVC y Thymeleaf",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.82,
+          "y": 5.15,
+          "w": 6.6,
+          "h": 0.45,
+          "name": "TextBox 8",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Java 21 · Web MVC + Thymeleaf",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.0,
+          "y": 1.57,
+          "w": 4.78,
+          "h": 1.43,
+          "name": "Rounded Rectangle 9",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "0B1120",
+          "line": "334155",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.429308836395451,
+          "y": 1.63,
+          "w": 3.9213812335958007,
+          "h": 1.31,
+          "name": "Evidencia: 08_arranque_spring_boot.png | detalle",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/08_arranque_spring_boot.png",
+          "recorte": [
+            20,
+            208,
+            475,
+            360
+          ],
+          "crop": {
+            "l": 0.01042,
+            "r": 0.7526,
+            "t": 0.25584,
+            "b": 0.5572
+          }
+        },
+        {
+          "x": 8.0,
+          "y": 3.16,
+          "w": 4.78,
+          "h": 1.45,
+          "name": "Rounded Rectangle 11",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.07,
+          "y": 3.623999343832021,
+          "w": 4.64,
+          "h": 0.5219991251093613,
+          "name": "Evidencia: 08_arranque_spring_boot.png | Aplicación iniciada en el puerto 8080",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/08_arranque_spring_boot.png",
+          "recorte": [
+            1200,
+            637,
+            1920,
+            718
+          ],
+          "crop": {
+            "l": 0.625,
+            "r": 0.0,
+            "t": 0.78352,
+            "b": 0.11685
+          }
+        },
+        {
+          "x": 8.0,
+          "y": 4.76,
+          "w": 4.78,
+          "h": 0.61,
+          "name": "TextBox 13",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Aplicación iniciada en el puerto 8080",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.039998906386701,
+          "y": 5.4,
+          "w": 4.67,
+          "h": 0.86,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Tomcat embebido",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "localhost:8080",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.79,
+          "w": 0.06,
+          "h": 0.37,
+          "name": "Rectangle 15",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.76,
+          "y": 6.84,
+          "w": 11.98,
+          "h": 0.43,
+          "name": "TextBox 16",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Java 21 · Spring Boot 4.1.1 · Web MVC · Thymeleaf",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Controlador y renderización con Thymeleaf",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nexplicar una integración real del backend con la interfaz, sin atribuirle lógica inexistente.\n\nEXPLICACIÓN\nController identifica esta clase como controlador web. GetMapping relaciona las rutas con los métodos. Para la página principal se devuelve el nombre index y para el comprobante, confirmacion. Las plantillas están en templates y el motor Thymeleaf participa en resolver y renderizar esas vistas. La integración es básica: aquí no enviamos un Model con una cita ni recibimos los campos mediante POST. La ruta confirmacion.html es un alias explícito del controlador, no un archivo servido desde static\n\nELEMENTOS QUE SEÑALAR\nmostrar `@Controller`, el primer `@GetMapping`, `return \"index\"` y el segundo método. Evitar perder tiempo en las tres variantes de mayúsculas de inicio.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. return \"index\" resuelve templates/index.html; return \"confirmacion\" resuelve la plantilla del comprobante. /confirmacion.html es una ruta GET del controlador, no una prueba de que sea un archivo servido desde static. La integración de Thymeleaf es básica: no hay atributos th:* ni datos enviados mediante Model.\n\nTRANSICIÓN Y ENSAYO\nLos datos del comprobante se preparan actualmente en el navegador, como veremos en JavaScript\nTiempo provisional: 60 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Controlador y renderización con Thymeleaf",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Implementado",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 7.2,
+          "h": 4.23,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.8660870516185477,
+          "y": 1.64,
+          "w": 6.567824803149606,
+          "h": 4.09,
+          "name": "Evidencia: 13_codigo_controlador_rutas.png | InicioVeterinaria.java: rutas GET y vistas",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/13_codigo_controlador_rutas.png",
+          "recorte": [
+            0,
+            50,
+            827,
+            565
+          ],
+          "crop": {
+            "l": 0.0,
+            "r": 0.0,
+            "t": 0.05371,
+            "b": 0.39313
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 5.9,
+          "w": 7.2,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "InicioVeterinaria.java: rutas GET y vistas",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.0,
+          "y": 1.57,
+          "w": 4.78,
+          "h": 4.23,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.07,
+          "y": 2.4310378390201226,
+          "w": 4.64,
+          "h": 2.5079232283464568,
+          "name": "Evidencia: 01_pagina_principal.png | index.html: página renderizada",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+          "recorte": [
+            286,
+            180,
+            1644,
+            914
+          ],
+          "crop": {
+            "l": 0.14966,
+            "r": 0.13972,
+            "t": 0.1687,
+            "b": 0.14339
+          }
+        },
+        {
+          "x": 8.0,
+          "y": 5.9,
+          "w": 4.78,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "index.html: página renderizada",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.79,
+          "w": 0.06,
+          "h": 0.37,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.76,
+          "y": 6.84,
+          "w": 11.98,
+          "h": 0.43,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "URL → Controller → nombre de vista → plantilla HTML",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Funcionamiento actual y alcance pendiente",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nexplicar dónde están los datos hoy y relacionarlo con el modelo futuro.\n\nEXPLICACIÓN\nJavaScript reúne los valores en datosReserva. sessionStorage.setItem serializa ese objeto en el navegador. Después se oculta el modal, se reinicia el formulario y se abre el comprobante. Las capturas muestran ese recorrido funcionando. El código aleatorio del comprobante no es un identificador de una fila guardada en base de datos. El siguiente desarrollo técnico debe conectar la solicitud con el procesamiento y la persistencia previstos en los UML\n\nELEMENTOS QUE SEÑALAR\nseleccionar visualmente `datosReserva`, `sessionStorage.setItem` y `window.open`. El cierre y reset del formulario son operaciones de interfaz, no transacciones de base de datos.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. La generación CHUMP usa un número aleatorio, no una clave de BD. sessionStorage conserva información por sesión/pestaña; el comprobante se abre en una pestaña nueva del mismo origen. El fallo reportado del fondo oscurecido después de cerrar no se corrigió: la exposición usa estas evidencias y cualquier demo debe ensayarse. No afirmar que el cierre del modal quedó reparado.\n\nTRANSICIÓN Y ENSAYO\nVeamos cómo esta implementación se presenta al usuario y cómo se adapta al móvil\nTiempo provisional: 70 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Funcionamiento actual y alcance pendiente",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.46,
+          "w": 7.2,
+          "h": 2.12,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 1.9868110236220473,
+          "y": 1.53,
+          "w": 4.3263768591426075,
+          "h": 1.98,
+          "name": "Evidencia: 14_codigo_reserva_sessionstorage.png | Datos que forman el comprobante",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/14_codigo_reserva_sessionstorage.png",
+          "recorte": [
+            90,
+            32,
+            645,
+            286
+          ],
+          "crop": {
+            "l": 0.08364,
+            "r": 0.40056,
+            "t": 0.03516,
+            "b": 0.68571
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 3.68,
+          "w": 7.2,
+          "h": 0.61,
+          "name": "TextBox 5",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Datos que forman el comprobante",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 4.139998906386702,
+          "w": 7.2,
+          "h": 2.0899989063867017,
+          "name": "Rounded Rectangle 6",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 1.000718503937008,
+          "y": 4.21,
+          "w": 6.298561898512686,
+          "h": 1.95,
+          "name": "Evidencia: 14_codigo_reserva_sessionstorage.png | Guardado temporal y apertura de la vista",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/14_codigo_reserva_sessionstorage.png",
+          "recorte": [
+            65,
+            302,
+            1076,
+            615
+          ],
+          "crop": {
+            "l": 0.06041,
+            "r": 0.0,
+            "t": 0.33187,
+            "b": 0.32418
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 6.3299989063867015,
+          "w": 7.2,
+          "h": 0.61,
+          "name": "TextBox 8",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Guardado temporal y apertura de la vista",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.0,
+          "y": 1.46,
+          "w": 4.78,
+          "h": 5.44,
+          "name": "Rounded Rectangle 9",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.25,
+          "y": 1.73,
+          "w": 2.45,
+          "h": 0.36,
+          "name": "Rounded Rectangle 10",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 8.359998906386702,
+          "y": 1.765,
+          "w": 2.23,
+          "h": 0.29,
+          "name": "TextBox 11",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Implementado",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.27,
+          "y": 2.33,
+          "w": 4.25,
+          "h": 1.49,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Formulario y comprobante",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Datos en sessionStorage",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Impresión del navegador",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.25,
+          "y": 4.05,
+          "w": 2.1,
+          "h": 0.36,
+          "name": "Rounded Rectangle 13",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E1F1F6",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 8.359998906386702,
+          "y": 4.085,
+          "w": 1.88,
+          "h": 0.29,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Pendiente",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "0891B2",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.27,
+          "y": 4.65,
+          "w": 4.23,
+          "h": 1.78,
+          "name": "TextBox 15",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Procesamiento en el servidor",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Servicio y base de datos",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "Autenticación y administración",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Servicios y navegación de la plataforma",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nubicar las secciones principales de la interfaz antes de la demostración.\n\nEXPLICACIÓN\nLa página organiza la información de la veterinaria en inicio, especialidades, urgencias y otros contenidos. Los botones de reserva abren el mismo formulario. Aquí mostramos un catálogo de servicios; el catálogo de productos del UML es una función propuesta. Tampoco afirmamos que los botones visuales de categorías ya filtren las tarjetas: esa lógica no se verificó en el código\n\nELEMENTOS QUE SEÑALAR\nRelacionar las imágenes y sus captions con la idea central del título.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. Los servicios presentados son contenido de interfaz; el catálogo de productos del modelo aún es propuesto. Los números promocionales de la portada web no se usan como evidencia de impacto. La captura de urgencias es información de la página, no validación de disponibilidad clínica.\n\nTRANSICIÓN Y ENSAYO\nLa disposición de estas tarjetas y controles se apoya en Bootstrap\nTiempo provisional: 35 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Servicios y navegación de la plataforma",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Implementado",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 3.3,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.6199989063867016,
+          "y": 2.206560586176728,
+          "w": 3.75,
+          "h": 2.026877734033246,
+          "name": "Evidencia: 01_pagina_principal.png | Inicio y acceso a la reserva",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/01_pagina_principal.png",
+          "recorte": [
+            286,
+            180,
+            1644,
+            914
+          ],
+          "crop": {
+            "l": 0.14966,
+            "r": 0.13972,
+            "t": 0.1687,
+            "b": 0.14339
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 4.97,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Inicio y acceso a la reserva",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 4.72,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 3.3,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 4.79,
+          "y": 2.356926946631671,
+          "w": 3.75,
+          "h": 1.7261450131233596,
+          "name": "Evidencia: 06_catalogo_especialidades.png | Catálogo de servicios",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/06_catalogo_especialidades.png",
+          "recorte": [
+            290,
+            242,
+            1600,
+            845
+          ],
+          "crop": {
+            "l": 0.15287,
+            "r": 0.15656,
+            "t": 0.23427,
+            "b": 0.18199
+          }
+        },
+        {
+          "x": 4.72,
+          "y": 4.97,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Catálogo de servicios",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.89,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 3.3,
+          "name": "Rounded Rectangle 11",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.96,
+          "y": 2.2812543744531935,
+          "w": 3.75,
+          "h": 1.8774890638670165,
+          "name": "Evidencia: 07_seccion_emergencias.png | Información de urgencias",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/07_seccion_emergencias.png",
+          "recorte": [
+            294,
+            430,
+            1047,
+            807
+          ],
+          "crop": {
+            "l": 0.1558,
+            "r": 0.44515,
+            "t": 0.41748,
+            "b": 0.2165
+          }
+        },
+        {
+          "x": 8.89,
+          "y": 4.97,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 13",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Información de urgencias",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 5.77,
+          "w": 3.89,
+          "h": 0.5699989063867017,
+          "name": "TextBox 14",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Consultar información",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 4.72,
+          "y": 5.77,
+          "w": 3.89,
+          "h": 0.5699989063867017,
+          "name": "TextBox 15",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Explorar especialidades",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.89,
+          "y": 5.77,
+          "w": 3.89,
+          "h": 0.5699989063867017,
+          "name": "TextBox 16",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Acceder a la reserva",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.79,
+          "w": 0.06,
+          "h": 0.37,
+          "name": "Rectangle 17",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.76,
+          "y": 6.84,
+          "w": 11.98,
+          "h": 0.43,
+          "name": "TextBox 18",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "La navegación conecta información, especialidades y acceso al formulario.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Diseño de la interfaz con Bootstrap",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nrelacionar clases reales del código con tarjetas y formulario modal.\n\nEXPLICACIÓN\nrow agrupa las tarjetas y g-4 establece el espacio entre ellas. col-12 ocupa la fila; col-md-6 usa la mitad y col-lg-4 un tercio, según los puntos de cambio definidos por Bootstrap. card organiza cada servicio y el modal permite abrir el formulario sin abandonar la página. Los campos obligatorios usan required. Las clases prueban la regla de distribución; las capturas móviles muestran parte de la adaptación observada\n\nELEMENTOS QUE SEÑALAR\nmostrar la fila y las tres clases de columna. Luego relacionarlas con la tarjeta y el modal de las fotos.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. required es validación del navegador; no sustituye las reglas de negocio o la validación futura en el servidor. La evidencia móvil no incluye todas las tarjetas a todos los anchos, por lo que no describirla como prueba exhaustiva de todo el sitio. required es una validación del navegador; las reglas de negocio y la validación en el servidor quedan pendientes. Las clases de columnas prueban la distribución declarada, no una prueba exhaustiva de cada pantalla y navegador.\n\nTRANSICIÓN Y ENSAYO\nAhora seguimos una solicitud desde el formulario hasta su comprobante\nTiempo provisional: 50 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Diseño de la interfaz con Bootstrap",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Implementado",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 7.2,
+          "h": 4.38,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 0.8199989063867017,
+          "y": 1.9271992563429572,
+          "w": 6.66,
+          "h": 1.065599300087489,
+          "name": "Evidencia: 15_codigo_bootstrap_columnas.png | detalle",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/15_codigo_bootstrap_columnas.png",
+          "recorte": [
+            205,
+            40,
+            955,
+            160
+          ],
+          "crop": {
+            "l": 0.11069,
+            "r": 0.48434,
+            "t": 0.04343,
+            "b": 0.82628
+          }
+        },
+        {
+          "x": 0.9,
+          "y": 3.65,
+          "w": 6.55,
+          "h": 1.62,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "col-12: una columna",
+              "font": "DejaVu Sans Mono",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "col-md-6: dos columnas",
+              "font": "DejaVu Sans Mono",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            },
+            {
+              "text": "col-lg-4: tres columnas",
+              "font": "DejaVu Sans Mono",
+              "size": 22.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 4.0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.05,
+          "w": 7.2,
+          "h": 0.5,
+          "name": "TextBox 8",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Fila y columnas de las tarjetas",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.0,
+          "y": 1.57,
+          "w": 4.78,
+          "h": 4.38,
+          "name": "Rounded Rectangle 9",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 8.530349956255469,
+          "y": 1.64,
+          "w": 3.7192979002624673,
+          "h": 4.24,
+          "name": "Evidencia: 02_formulario_reserva.png | Formulario dentro de un modal",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/02_formulario_reserva.png",
+          "recorte": [
+            700,
+            240,
+            1200,
+            810
+          ],
+          "crop": {
+            "l": 0.3692,
+            "r": 0.36709,
+            "t": 0.24465,
+            "b": 0.17431
+          }
+        },
+        {
+          "x": 8.0,
+          "y": 6.05,
+          "w": 4.78,
+          "h": 0.61,
+          "name": "TextBox 11",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Formulario dentro de un modal",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.79,
+          "w": 0.06,
+          "h": 0.37,
+          "name": "Rectangle 12",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.76,
+          "y": 6.84,
+          "w": 11.98,
+          "h": 0.43,
+          "name": "TextBox 13",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Bootstrap organiza la distribución y los componentes de interfaz.",
+              "font": "Liberation Sans",
+              "size": 21.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Demostración de la solicitud de cita",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nmostrar los datos que utiliza la solicitud y el resultado del flujo actual.\n\nEXPLICACIÓN\nEl usuario completa sus datos y los de su mascota, selecciona servicio, fecha y turno, y confirma el formulario. El prototipo prepara el resumen y abre el comprobante. Es una demostración del recorrido de interfaz y del traslado de datos en el navegador. No comprueba disponibilidad real ni confirma una cita en la agenda del negocio\n\nELEMENTOS QUE SEÑALAR\nRelacionar las imágenes y sus captions con la idea central del título.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. Ambas capturas corresponden al mismo ejemplo de escritorio. La etiqueta de éxito pertenece a la interfaz: no demuestra confirmación administrativa ni agenda persistida. No comprobar disponibilidad real ni enviar WhatsApp en esta demostración.\n\nTRANSICIÓN Y ENSAYO\nEse resumen también tiene una presentación preparada para imprimir\nTiempo provisional: 50 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Demostración de la solicitud de cita",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Implementado",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 4.38,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 1.690349956255468,
+          "y": 1.64,
+          "w": 3.7192979002624673,
+          "h": 4.24,
+          "name": "Evidencia: 02_formulario_reserva.png | Datos ingresados en el formulario",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/02_formulario_reserva.png",
+          "recorte": [
+            700,
+            240,
+            1200,
+            810
+          ],
+          "crop": {
+            "l": 0.3692,
+            "r": 0.36709,
+            "t": 0.24465,
+            "b": 0.17431
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 6.05,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Datos ingresados en el formulario",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 4.38,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 6.85,
+          "y": 2.2437751531058616,
+          "w": 5.86,
+          "h": 3.0324475065616796,
+          "name": "Evidencia: 03_comprobante_cita.png | Resumen generado por el prototipo",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/03_comprobante_cita.png",
+          "recorte": [
+            663,
+            419,
+            1235,
+            715
+          ],
+          "crop": {
+            "l": 0.3495,
+            "r": 0.34897,
+            "t": 0.40878,
+            "b": 0.30244
+          }
+        },
+        {
+          "x": 6.78,
+          "y": 6.05,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Resumen generado por el prototipo",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.79,
+          "w": 0.06,
+          "h": 0.37,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.76,
+          "y": 6.84,
+          "w": 11.98,
+          "h": 0.43,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Propietario y mascota · Servicio · Fecha y turno",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Comprobante e impresión",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nexplicar la salida imprimible del prototipo y sus controles.\n\nEXPLICACIÓN\nEl comprobante reúne los datos de la solicitud. El botón de impresión llama a window.print y la vista previa ofrece guardar como PDF. La captura prueba la apertura de esa vista, no una entrega a la veterinaria. El botón de WhatsApp abre un enlace con un número de muestra; no existe envío automático de mensajes ni confirmación administrativa implementada\n\nELEMENTOS QUE SEÑALAR\nRelacionar las imágenes y sus captions con la idea central del título.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. window.print abre la vista previa del navegador. La captura demuestra la opción de guardar, no que ya se entregó un PDF al negocio. WhatsApp usa un número de muestra y no envía mensajes automáticamente. El botón Cerrar se muestra como parte de la interfaz, sin afirmar que su incidencia fue corregida.\n\nTRANSICIÓN Y ENSAYO\nFinalmente revisamos estas pantallas en una vista móvil\nTiempo provisional: 40 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Comprobante e impresión",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 2.4,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 2.1799989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Implementado",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 4.38,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 2.01669728783902,
+          "y": 1.64,
+          "w": 3.0666043307086612,
+          "h": 4.24,
+          "name": "Evidencia: 03_comprobante_cita.png | Comprobante en el navegador",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/03_comprobante_cita.png",
+          "recorte": [
+            638,
+            148,
+            1260,
+            1008
+          ],
+          "crop": {
+            "l": 0.33632,
+            "r": 0.33579,
+            "t": 0.14439,
+            "b": 0.01659
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 6.05,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Comprobante en el navegador",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 6.78,
+          "y": 1.57,
+          "w": 6.0,
+          "h": 4.38,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 6.85,
+          "y": 1.7608213035870517,
+          "w": 5.86,
+          "h": 3.9983562992125985,
+          "name": "Evidencia: 04_vista_impresion_pdf.png | Vista previa para imprimir o guardar PDF",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/04_vista_impresion_pdf.png",
+          "recorte": [
+            510,
+            111,
+            1703,
+            925
+          ],
+          "crop": {
+            "l": 0.2697,
+            "r": 0.09942,
+            "t": 0.10819,
+            "b": 0.09844
+          }
+        },
+        {
+          "x": 6.78,
+          "y": 6.05,
+          "w": 6.0,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Vista previa para imprimir o guardar PDF",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.79,
+          "w": 0.06,
+          "h": 0.37,
+          "name": "Rectangle 11",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.76,
+          "y": 6.84,
+          "w": 11.98,
+          "h": 0.43,
+          "name": "TextBox 12",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "El navegador permite imprimir el resumen o guardarlo como PDF.",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Adaptación a dispositivos móviles",
+      "fondo": "F5F7FB",
+      "notas": "OBJETIVO\nmostrar evidencia visual de tres páginas/estados en el ancho móvil probado.\n\nEXPLICACIÓN\nLas capturas se tomaron en el modo adaptable de Firefox a 390 por 844. El inicio muestra el menú móvil y los botones; el formulario se ve completo hasta confirmar; el comprobante ajusta su título y los datos. El desplazamiento vertical de una página extensa es normal. El comprobante se abrió en una pestaña nueva, por eso activamos también allí la vista adaptable. Su captura muestra la parte superior y no los controles inferiores\n\nELEMENTOS QUE SEÑALAR\nindicar el botón de navegación móvil, la organización de campos y la división del título del comprobante. No leer datos personales de las capturas.\n\nESTADO Y PRECISIONES\nImplementación observada en capturas y código. El almacenamiento de la solicitud es temporal en el navegador; no existe persistencia en BD. algunas opciones seleccionadas de los desplegables se ven abreviadas por su ancho. No declarar que todos los textos, dispositivos y navegadores se han validado completamente. La prueba presentada es concreta y limitada al tamaño mostrado. La captura del comprobante es parcial: no muestra los botones inferiores. Algunas opciones se abrevian por el ancho disponible. Esta evidencia corresponde al tamaño probado, no a validación de todos los móviles. El desplazamiento vertical de páginas largas es normal.\n\nTRANSICIÓN Y ENSAYO\nCon estas evidencias mostramos el diseño y el alcance actual de la plataforma\nTiempo provisional: 55 segundos.",
+      "objetos": [
+        {
+          "x": 0.55,
+          "y": 0.36,
+          "w": 12.2,
+          "h": 0.6,
+          "name": "TextBox 1",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Adaptación a dispositivos móviles",
+              "font": "Liberation Sans",
+              "size": 32.0,
+              "bold": true,
+              "color": "0F172A",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 0.94,
+          "w": 12.23,
+          "h": 0.025,
+          "name": "Rectangle 2",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.55,
+          "y": 1.04,
+          "w": 3.67,
+          "h": 0.36,
+          "name": "Rounded Rectangle 3",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "E5F4ED",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0.08
+        },
+        {
+          "x": 0.66,
+          "y": 1.075,
+          "w": 3.4499989063867016,
+          "h": 0.29,
+          "name": "TextBox 4",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Vista probada: 390 × 844",
+              "font": "Liberation Sans",
+              "size": 18.0,
+              "bold": true,
+              "color": "059669",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 4.38,
+          "name": "Rounded Rectangle 5",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 1.5090113735783026,
+          "y": 1.64,
+          "w": 1.9719761592300962,
+          "h": 4.24,
+          "name": "Evidencia: 16_inicio_movil_390x844.png | Inicio móvil",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/16_inicio_movil_390x844.png",
+          "recorte": [
+            168,
+            70,
+            561,
+            915
+          ],
+          "crop": {
+            "l": 0.22672,
+            "r": 0.24291,
+            "t": 0.07487,
+            "b": 0.02139
+          }
+        },
+        {
+          "x": 0.55,
+          "y": 6.05,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 7",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Inicio móvil",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 4.72,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 4.38,
+          "name": "Rounded Rectangle 8",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 5.68,
+          "y": 1.64,
+          "w": 1.97,
+          "h": 4.24,
+          "name": "Evidencia: 18_formulario_movil_completado_390x844.png | Formulario móvil completo",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/18_formulario_movil_completado_390x844.png",
+          "recorte": [
+            157,
+            57,
+            551,
+            905
+          ],
+          "crop": {
+            "l": 0.21775,
+            "r": 0.23578,
+            "t": 0.06216,
+            "b": 0.01309
+          }
+        },
+        {
+          "x": 4.72,
+          "y": 6.05,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 10",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Formulario móvil completo",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 8.89,
+          "y": 1.57,
+          "w": 3.89,
+          "h": 4.38,
+          "name": "Rounded Rectangle 11",
+          "tipo": "forma",
+          "forma": "roundRect",
+          "fill": "FFFFFF",
+          "line": "D8DFEA",
+          "lineWidth": 0.7,
+          "radius": 0.08
+        },
+        {
+          "x": 9.846502624671915,
+          "y": 1.64,
+          "w": 1.9769936570428697,
+          "h": 4.24,
+          "name": "Evidencia: 20_comprobante_movil_390x844.png | Comprobante móvil: parte superior",
+          "tipo": "imagen",
+          "archivo": "SEMANA08/CAPTURAS_PPT/20_comprobante_movil_390x844.png",
+          "recorte": [
+            153,
+            63,
+            547,
+            908
+          ],
+          "crop": {
+            "l": 0.21951,
+            "r": 0.21521,
+            "t": 0.0684,
+            "b": 0.01412
+          }
+        },
+        {
+          "x": 8.89,
+          "y": 6.05,
+          "w": 3.89,
+          "h": 0.61,
+          "name": "TextBox 13",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Comprobante móvil: parte superior",
+              "font": "Liberation Sans",
+              "size": 19.0,
+              "bold": true,
+              "color": "475569",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        },
+        {
+          "x": 0.55,
+          "y": 6.79,
+          "w": 0.06,
+          "h": 0.37,
+          "name": "Rectangle 14",
+          "tipo": "forma",
+          "forma": "rect",
+          "fill": "059669",
+          "line": null,
+          "lineWidth": 0,
+          "radius": 0
+        },
+        {
+          "x": 0.76,
+          "y": 6.84,
+          "w": 11.98,
+          "h": 0.43,
+          "name": "TextBox 15",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Menú adaptable · Campos organizados · Datos ajustados al ancho",
+              "font": "Liberation Sans",
+              "size": 22.0,
+              "bold": false,
+              "color": "1F2937",
+              "align": 1,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 1
+        }
+      ]
+    },
+    {
+      "titulo": "Gracias por su atención",
+      "fondo": "0B1120",
+      "notas": "OBJETIVO\nCerrar la exposición con un agradecimiento breve.\n\nEXPLICACIÓN\nGracias por su atención.\n\nELEMENTOS QUE SEÑALAR\nEl mensaje de agradecimiento centrado.\n\nESTADO Y PRECISIONES\nCierre de la exposición universitaria.\n\nTRANSICIÓN Y ENSAYO\nFinalizar la exposición.\nTiempo provisional: 10 segundos.",
+      "objetos": [
+        {
+          "x": 0.7516666666666669,
+          "y": 3.15,
+          "w": 11.83,
+          "h": 1.2,
+          "name": "TextBox 2",
+          "tipo": "texto",
+          "parrafos": [
+            {
+              "text": "Gracias por su atención",
+              "font": "Liberation Sans",
+              "size": 44.0,
+              "bold": true,
+              "color": "FFFFFF",
+              "align": 2,
+              "spacingAfter": 0,
+              "lineSpacing": 1.02
+            }
+          ],
+          "margin": [
+            0.0,
+            1.08,
+            0.0,
+            1.08
+          ],
+          "valign": 3
+        }
+      ]
+    }
+  ]
+}

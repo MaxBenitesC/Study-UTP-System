@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo se distribuyen las tarjetas de la veterinaria</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.5 system-ui, sans-serif; background: #eef3f6; color: #152637; }
+    main { max-width: 1040px; padding: 28px 20px 48px; margin: auto; }
+    h1 { font-size: clamp(25px, 4vw, 36px); line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 22px; margin: 0 0 12px; }
+    p { margin: 10px 0; }
+    section { background: white; padding: 22px; margin-top: 20px; border: 1px solid #d3dfe6; border-radius: 15px; }
+    code { font: 0.94em ui-monospace, monospace; }
+    pre { background: #132839; color: #ecf7ff; padding: 18px; overflow: auto; border-radius: 10px; font-size: 15px; }
+    .controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    button { font: inherit; padding: 7px 14px; border: 1px solid #9eb3c2; border-radius: 8px; cursor: pointer; background: #f6fafc; }
+    button[aria-pressed="true"] { background: #09674e; color: white; border-color: #09674e; }
+    input[type="range"] { width: 100%; accent-color: #09674e; margin: 18px 0 8px; }
+    output { font-weight: 750; }
+    .result { background: #e9f7ef; border-left: 5px solid #16845f; padding: 12px 15px; margin: 14px 0; }
+    .units { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); margin: 18px 0 8px; }
+    .unit { padding: 7px 0; text-align: center; border: 1px solid white; font-size: 13px; font-weight: 700; }
+    .row-diagram { border: 2px dashed #416b82; border-radius: 10px; padding: 16px; margin-top: 16px; }
+    .row-name { font-weight: 700; margin: 0 0 14px; }
+    .cards { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 18px; }
+    .tile { border: 2px solid #77a795; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; background: white; }
+    .photo { background: #d7eee6; text-align: center; padding: 14px 6px; font-size: 14px; }
+    .content { padding: 12px; flex: 1; }
+    .title { font-weight: 750; line-height: 1.3; margin-top: 0; }
+    .action { display: inline-block; margin-top: 8px; padding: 4px 9px; border-radius: 20px; background: #09674e; color: white; font-size: 13px; }
+    .span { font-size: 13px; color: #3d5b69; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 15px; }
+    .step { border: 1px solid #d3dfe6; border-radius: 10px; padding: 15px; }
+    .step strong { display: block; }
+    .small { font-size: 14px; color: #476170; }
+    a { color: #09674e; }
+    @media (max-width: 600px) { main { padding: 20px 12px; } section { padding: 16px; } .cards { gap: 10px; } .content { padding: 8px; font-size: 14px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Las tarjetas de Especialidades, paso a paso</h1>
+  <p>Este esquema representa las reglas del código de tu veterinaria. Cada tarjeta incluye una foto, texto y un botón.</p>
+  <section>
+    <h2>Prueba cuánto ancho ocupa cada tarjeta</h2>
+    <p>Elige un ancho simulado. El esquema muestra cómo se repartirían las seis tarjetas. Las doce partes son una referencia del ancho de cada línea.</p>
+    <div class="controls" aria-label="Ejemplos de ancho">
+      <button type="button" data-width="390">390 px</button>
+      <button type="button" data-width="900">900 px</button>
+      <button type="button" data-width="1200">1200 px</button>
+      <label><input type="checkbox" id="gaps" checked> Mostrar separación entre tarjetas</label>
+    </div>
+    <label for="width">Ancho simulado: <output id="widthValue" for="width">1200 px</output></label>
+    <input id="width" type="range" min="320" max="1400" value="1200" step="1">
+    <div id="result" class="result" aria-live="polite"></div>
+    <div class="units" id="units" aria-label="Doce partes de una línea"></div>
+    <p class="small">Los números son partes del ancho; no son doce fotos.</p>
+    <div class="row-diagram">
+      <p class="row-name">Un solo contenedor: &lt;div class="row g-4"&gt;</p>
+      <div id="cards" class="cards"></div>
+      <p class="small">Las tarjetas que ya no caben continúan en otra línea dentro de este mismo contenedor.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Relaciona el dibujo con el código</h2>
+    <pre><code>&lt;div class="row g-4"&gt;
+  &lt;div class="col-12 col-md-6 col-lg-4"&gt;
+    &lt;div class="card h-100 animal-card"&gt;
+      Foto + nombre + descripción + botones
+    &lt;/div&gt;
+  &lt;/div&gt;
+  ... otras cinco columnas, cada una con su tarjeta ...
+&lt;/div&gt;</code></pre>
+    <div class="steps">
+      <div class="step"><strong>row</strong><p>Agrupa las columnas. Puede presentar varias líneas de tarjetas.</p></div>
+      <div class="step"><strong>g-4</strong><p>Define separación horizontal y vertical. El 4 indica un nivel de la escala de separación.</p></div>
+      <div class="step"><strong>col-12</strong><p>Ocupa 12 de 12 partes. Con menos de 768 px se ve una tarjeta por línea.</p></div>
+      <div class="step"><strong>col-md-6</strong><p>Desde 768 px, ocupa 6 de 12 partes: la mitad. Hasta 991 px se ven dos por línea.</p></div>
+      <div class="step"><strong>col-lg-4</strong><p>Desde 992 px, ocupa 4 de 12 partes: un tercio. Se ven tres por línea.</p></div>
+      <div class="step"><strong>card · h-100 · animal-card</strong><p>card estructura la tarjeta; h-100 ocupa la altura de su contenedor; animal-card añade el estilo propio de tu proyecto.</p></div>
+    </div>
+    <p class="small">El ancho simulado controla este dibujo didáctico. Para comprobar la aplicación real, abre Especialidades en Firefox y cambia su ancho en el modo adaptable.</p>
+    <p class="small">Referencias: <a href="https://getbootstrap.com/docs/5.3/layout/grid/">cuadrícula</a>, <a href="https://getbootstrap.com/docs/5.3/layout/columns/">columnas</a>, <a href="https://getbootstrap.com/docs/5.3/layout/gutters/">separación</a> y <a href="https://getbootstrap.com/docs/5.3/utilities/sizing/">tamaños</a> de Bootstrap.</p>
+  </section>
+</main>
+<script>
+  const titles = ['Medicina Interna', 'Cirugía y Esterilización', 'Vacunación y Parásitos', 'Ecografía y Rayos X', 'Profilaxis y Odontología', 'Grooming y Estética'];
+  const widthControl = document.getElementById('width');
+  const cards = document.getElementById('cards');
+  const units = document.getElementById('units');
+  const buttons = Array.from(document.querySelectorAll('[data-width]'));
+  const colors = ['#d7eee6', '#d9eafd', '#fff0c9'];
+  function render() {
+    const width = Number(widthControl.value);
+    const parts = width >= 992 ? 4 : width >= 768 ? 6 : 12;
+    const active = parts === 4 ? 'col-lg-4' : parts === 6 ? 'col-md-6' : 'col-12';
+    const count = 12 / parts;
+    document.getElementById('widthValue').textContent = width + ' px';
+    document.getElementById('result').textContent = active + ': cada tarjeta usa ' + parts + '/12 del ancho. Caben ' + count + (count === 1 ? ' tarjeta' : ' tarjetas') + ' por línea. Las seis tarjetas forman ' + (6 / count) + ' líneas.';
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.width) === width)));
+    units.replaceChildren();
+    for (let i = 0; i < 12; i++) {
+      const unit = document.createElement('div');
+      unit.className = 'unit';
+      unit.textContent = i + 1;
+      unit.style.backgroundColor = colors[Math.floor(i / parts)];
+      units.appendChild(unit);
+    }
+    cards.replaceChildren();
+    titles.forEach((title, index) => {
+      const tile = document.createElement('div');
+      tile.className = 'tile';
+      tile.style.gridColumn = 'span ' + parts;
+      const photo = document.createElement('div');
+      photo.className = 'photo';
+      photo.textContent = 'Foto del servicio';
+      const content = document.createElement('div');
+      content.className = 'content';
+      const name = document.createElement('p');
+      name.className = 'title';
+      name.textContent = (index + 1) + '. ' + title;
+      const span = document.createElement('div');
+      span.className = 'span';
+      span.textContent = parts + ' de 12 partes';
+      const action = document.createElement('span');
+      action.className = 'action';
+      action.textContent = 'Agendar cita';
+      content.append(name, span, action);
+      tile.append(photo, content);
+      cards.appendChild(tile);
+    });
+    cards.style.gap = document.getElementById('gaps').checked ? '18px' : '0';
+  }
+  widthControl.addEventListener('input', render);
+  document.getElementById('gaps').addEventListener('change', render);
+  buttons.forEach(button => button.addEventListener('click', () => {
+    widthControl.value = button.dataset.width;
+    render();
+  }));
+  render();
+</script>
+</body>
+</html>

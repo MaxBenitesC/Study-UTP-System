@@ -1,0 +1,19 @@
+{
+  "modo": "editable",
+  "plantilla": "SEMANA04/MEJORADO/Avance01_Veterinaria_Chumpitaz.pptx",
+  "sha256_plantilla": "fc6490668bb532aa0e05b5ab494b3aac6ad1ef74fb780439453ef52570d1dcdd",
+  "partes_plantilla_conservadas": [
+    "ppt/slideMasters/slideMaster1.xml",
+    "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+    "ppt/slideLayouts/slideLayout1.xml",
+    "ppt/slideLayouts/_rels/slideLayout1.xml.rels",
+    "ppt/theme/theme1.xml",
+    "ppt/notesMasters/notesMaster1.xml",
+    "ppt/notesMasters/_rels/notesMaster1.xml.rels"
+  ],
+  "salida": "Veterinaria_Chumpitaz_reconstruida.pptx",
+  "sha256_salida": "5cc0ee3750194925de573385205e2475e2c36359c7da89ad5798abf7abdbdb9a",
+  "diapositivas": 18,
+  "notas": 18,
+  "generador_objetos": "PptxGenJS 3.12.0"
+}
