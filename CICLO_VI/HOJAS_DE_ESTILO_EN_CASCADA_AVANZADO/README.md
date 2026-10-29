@@ -1,12 +1,12 @@
 # Hojas de Estilo en Cascada Avanzado (CSS Avanzado)
 
-> Los materiales oficiales disponibles en UTP+Class fueron descargados y
-> organizados el 2 de septiembre de 2026. Consulta el
+> Los materiales oficiales disponibles en UTP+Class fueron sincronizados y
+> organizados al 28 de octubre de 2026. Consulta el
 > [índice de materiales y tareas](INDICE_MATERIALES_Y_TAREAS.md).
 >
-> Para la PC-01 de las semanas 1–3, consulta el
-> [repaso del examen](REPASO_PC01_SEMANAS01_A_03.md) y el
-> [simulacro de preguntas de marcar](SIMULACRO_PC01_PREGUNTAS_DE_MARCAR.md).
+> - **PC-01 (Semanas 1–3):** [Repaso](REPASO_PC01_SEMANAS01_A_03.md) y [Simulacro](SIMULACRO_PC01_PREGUNTAS_DE_MARCAR.md).
+> - **PC-02 (Semanas 5–8):** Sass/SCSS finalizado en [SEMANA08](SEMANA08/).
+> - **PC-03 (Semanas 9–12):** Enunciado oficial activo en [SEMANA12/ENUNCIADO_PC3_OFICIAL.md](SEMANA12/ENUNCIADO_PC3_OFICIAL.md).
 
 **Código de Asignatura:** `100000S53T`  
 **Créditos:** 2  
