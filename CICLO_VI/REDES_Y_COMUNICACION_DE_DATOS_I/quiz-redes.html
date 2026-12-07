@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112c32">
+  <meta name="description" content="Practica Redes y Comunicación de Datos I con 20 preguntas por semana y explicaciones inmediatas.">
+  <title>Práctica de Redes y Comunicación de Datos I</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #132f36;
+      --muted: #465e64;
+      --canvas: #eff4f3;
+      --line: #cddcda;
+      --teal: #005e58;
+      --gold: #f1d393;
+      --white: #fff;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--canvas); line-height: 1.5; }
+    header { background: #112c32; color: var(--white); border-bottom: 4px solid #397d73; }
+    .masthead, main { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    .masthead { padding: 1.8rem 0 2rem; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      color: var(--gold);
+      font-size: .875rem;
+      font-weight: 700;
+      letter-spacing: .055em;
+      margin: 0 0 .55rem;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 1.4rem;
+      height: .65rem;
+      background: radial-gradient(circle, var(--gold) 0 2px, transparent 3px) 0 50% / 50% 100% repeat-x,
+                  linear-gradient(var(--gold), var(--gold)) center / 50% 1px no-repeat;
+    }
+    h1, h2, p { overflow-wrap: anywhere; }
+    h1 { margin: 0; font-size: clamp(1.6rem, 4vw, 2.6rem); line-height: 1.13; letter-spacing: -.03em; }
+    .scope { margin: .55rem 0 0; color: #ceE1df; }
+    main { display: grid; grid-template-columns: 16rem minmax(0, 1fr); gap: 1.25rem; align-items: start; margin-block: 1.5rem 3rem; }
+    .panel { background: var(--white); border: 1px solid var(--line); border-radius: 1rem; }
+    aside { padding: 1rem; }
+    label { display: block; font-weight: 700; margin-bottom: .45rem; }
+    select, button { font: inherit; }
+    select {
+      width: 100%;
+      min-height: 3rem;
+      padding: .65rem 1.9rem .65rem .7rem;
+      background: var(--canvas);
+      border: 1px solid #9cb9b4;
+      color: var(--ink);
+      border-radius: .65rem;
+      cursor: pointer;
+    }
+    .topic { font-size: .94rem; margin: .6rem 0 1rem; color: var(--muted); }
+    .score { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem .65rem; font-size: .875rem; margin: .68rem 0 0; }
+    .reset { margin-top: 1rem; width: 100%; }
+    progress {
+      display: block;
+      appearance: none;
+      width: 100%;
+      height: .5rem;
+      border: 0;
+      border-radius: 1rem;
+      background: #e1eae8;
+      overflow: hidden;
+    }
+    progress::-webkit-progress-bar { background: #e1eae8; border-radius: 1rem; }
+    progress::-webkit-progress-value { background: var(--teal); border-radius: 1rem; }
+    progress::-moz-progress-bar { background: var(--teal); border-radius: 1rem; }
+    article { padding: clamp(1rem, 3.4vw, 2rem); }
+    .step { color: var(--teal); margin: 0 0 .55rem; font-size: .9rem; font-weight: 700; }
+    h2 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.8rem); line-height: 1.28; letter-spacing: -.02em; scroll-margin-top: 1rem; }
+    .options { display: grid; gap: .6rem; margin-top: 1.2rem; }
+    button {
+      cursor: pointer;
+      border: 1px solid #afc4c1;
+      border-radius: .65rem;
+      min-height: 2.8rem;
+      color: var(--ink);
+      background: var(--white);
+      font-weight: 650;
+      padding: .55rem .95rem;
+    }
+    button:focus-visible, select:focus-visible, h2:focus-visible, .feedback:focus-visible { outline: 3px solid #1b7c70; outline-offset: 3px; }
+    button:disabled { cursor: default; }
+    .option {
+      display: grid;
+      grid-template-columns: 2rem minmax(0, 1fr);
+      align-items: center;
+      gap: .65rem;
+      min-height: 3.45rem;
+      padding: .6rem .75rem;
+      text-align: left;
+      font-weight: 550;
+      overflow-wrap: anywhere;
+    }
+    .letter { display: grid; place-items: center; height: 2rem; border-radius: .4rem; background: var(--canvas); font-weight: 700; }
+    .option:disabled { opacity: 1; }
+    .option.correct { background: #e9f6ed; border-color: #4b9369; color: #17492e; }
+    .option.wrong { background: #fff0ee; border-color: #b86058; color: #842d27; }
+    .correct .letter { background: #d2ebda; }
+    .wrong .letter { background: #f7d5d0; }
+    .choice-status { display: block; font-size: .875rem; font-weight: 700; margin-top: .12rem; }
+    .feedback { margin: 1rem 0 0; padding: .75rem .9rem; border-radius: .55rem; border-inline-start: 4px solid; }
+    .feedback p { margin: .25rem 0 0; }
+    .feedback.correct { color: #17492e; background: #e9f6ed; }
+    .feedback.wrong { color: #842d27; background: #fff0ee; }
+    nav { border-top: 1px solid var(--line); margin-top: 1.15rem; padding-top: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; }
+    .primary { color: var(--white); background: var(--teal); border-color: var(--teal); }
+    .primary:disabled, #previous:disabled, .reset:disabled { background: #eaf0ef; border-color: var(--line); color: #506664; }
+    .summary { color: var(--muted); margin: .85rem 0 0; }
+    [hidden] { display: none !important; }
+    @media (hover: hover) {
+      button:not(:disabled):hover { border-color: var(--teal); background: #e7f1ef; }
+      .primary:not(:disabled):hover { background: #064842; }
+    }
+    @media (max-width: 46rem) {
+      .masthead, main { width: calc(100% - 1.25rem); }
+      .masthead { padding: 1.05rem 0 1.15rem; }
+      main { grid-template-columns: minmax(0, 1fr); gap: .75rem; margin-top: .75rem; }
+      aside { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .4rem .75rem; align-items: center; padding: .75rem; }
+      aside label { grid-column: 1 / -1; margin-bottom: 0; }
+      .topic, .score, progress { grid-column: 1 / -1; margin: 0; }
+      .reset { grid-row: 2; grid-column: 2; margin: 0; padding-inline: .65rem; }
+      .topic { margin-bottom: .2rem; }
+    }
+    @media (max-width: 23rem) {
+      .reset-scope { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <p class="eyebrow">Ciclo VI · Cuestionario</p>
+      <h1>Redes y Comunicación de Datos I</h1>
+      <p class="scope">18 semanas · 20 preguntas por semana</p>
+    </div>
+  </header>
+  <main>
+    <aside class="panel" aria-label="Semana y progreso">
+      <label for="week">Semana de práctica</label>
+      <select id="week" aria-describedby="topic"></select>
+      <p id="topic" class="topic"></p>
+      <progress id="progress" max="20" value="0" aria-label="Preguntas respondidas"></progress>
+      <p class="score"><span id="answered"></span><strong id="correct"></strong></p>
+      <button type="button" id="reset" class="reset" aria-label="Reiniciar semana">Reiniciar<span class="reset-scope"> semana</span></button>
+    </aside>
+    <article class="panel" aria-labelledby="question">
+      <p id="step" class="step"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <div id="options" class="options" role="group" aria-labelledby="question"></div>
+      <div id="feedback" class="feedback" tabindex="-1" hidden></div>
+      <p id="summary" class="summary" hidden></p>
+      <nav aria-label="Navegación del cuestionario">
+        <button type="button" id="previous">Anterior</button>
+        <button type="button" id="next" class="primary">Siguiente</button>
+      </nav>
+      <noscript><p>Activa JavaScript en tu navegador para responder el cuestionario.</p></noscript>
+    </article>
+  </main>
+  <script>
+    // Cada fila contiene pregunta, respuesta correcta, tres distractores y explicación.
+    const bank = [
+      {
+        "title": "Introducción a las redes",
+        "questions": [
+          ["¿Qué dispositivo conecta directamente a los usuarios con las aplicaciones de la red?", "Una laptop", "Un switch de acceso", "Un router de borde", "Un punto de acceso", "Una laptop es un dispositivo final. En ella se originan o se reciben datos."],
+          ["¿Qué equipo conecta redes IP diferentes?", "Un router", "Un switch de capa 2", "Un repetidor", "Una tarjeta de red", "El router consulta su tabla de rutas para reenviar paquetes entre redes."],
+          ["¿Qué tipo de red normalmente conecta los equipos de un mismo laboratorio?", "LAN", "WAN", "MAN", "Red celular", "Una LAN cubre un área local, como un aula o edificio."],
+          ["¿Qué red conecta oficinas ubicadas en ciudades distintas?", "WAN", "PAN", "LAN", "WLAN de una sola oficina", "Una WAN interconecta redes a través de distancias amplias."],
+          ["¿Qué topología física conecta cada PC con un switch central?", "Estrella", "Anillo", "Bus", "Malla completa", "En estrella, cada dispositivo tiene un enlace hacia un equipo central."],
+          ["¿Qué falla en una estrella si se corta solo el cable de la PC 3?", "La conectividad de la PC 3", "Todos los enlaces del switch", "La red eléctrica de las demás PCs", "La conectividad de toda la WAN", "Cada ramal es independiente. El corte aísla al equipo de ese enlace."],
+          ["¿Qué riesgo tiene una estrella con un solo switch central?", "La caída del switch afecta a todos sus equipos", "La caída de un teclado afecta a todo el edificio", "Cada PC requiere su propio router WAN", "Los enlaces nunca se pueden reemplazar", "El switch central es un punto único de falla para los equipos que dependen de él."],
+          ["¿Qué medida mejora la tolerancia a fallas entre dos sedes?", "Un segundo enlace independiente", "Renombrar los switches", "Cambiar todos los teclados", "Reducir el número de puertos del router", "Un camino alternativo permite mantener la comunicación si falla el principal."],
+          ["¿Cuál es un ejemplo de escalabilidad?", "Agregar un piso aprovechando puertos y capacidad reservada", "Quitar todos los puertos libres", "Hacer que todas las PCs dependan de una sola", "Deshabilitar las ampliaciones del switch", "Una red escalable puede crecer conservando un servicio adecuado."],
+          ["¿Qué mecanismo ayuda a proteger la voz cuando la red está congestionada?", "QoS", "Nombres de host", "Un cable de consola", "Un navegador adicional", "QoS permite dar prioridad al tráfico sensible al retardo, como las llamadas."],
+          ["¿Qué medida protege la confidencialidad de los datos en tránsito?", "Cifrado", "Redundancia de energía", "Etiquetado de cables", "Almacenamiento de una copia local", "El cifrado dificulta la lectura de datos a quien carece de la clave."],
+          ["¿Qué objetivo se afecta si alguien cambia una calificación sin autorización?", "Integridad", "Disponibilidad", "Escalabilidad", "Cobertura inalámbrica", "La integridad exige que los datos se mantengan correctos y libres de modificaciones no autorizadas."],
+          ["¿Qué objetivo se afecta cuando una plataforma deja de responder durante horas?", "Disponibilidad", "Integridad", "Confidencialidad", "Direccionamiento", "La disponibilidad mide si los usuarios autorizados pueden usar el servicio cuando lo necesitan."],
+          ["¿Qué elemento transporta las señales de luz entre dos edificios?", "Fibra óptica", "Par trenzado de cobre", "Cable de consola serial", "Radio Wi-Fi", "La fibra transmite pulsos de luz por su núcleo."],
+          ["¿Qué equipo da acceso Wi-Fi a una LAN cableada?", "Punto de acceso", "Módem sin Wi-Fi", "Switch sin radio", "Servidor DNS", "El punto de acceso enlaza estaciones inalámbricas con la red local."],
+          ["¿Qué representa una red convergente?", "Una infraestructura que transporta voz, video y datos", "Tres redes físicas obligatorias para tres servicios", "Una red dedicada solo a impresoras", "Una LAN sin conectividad IP", "La convergencia permite compartir infraestructura entre varios tipos de tráfico."],
+          ["¿Qué describe mejor una extranet?", "Acceso controlado a recursos internos para terceros autorizados", "Una red sin autenticación para todo Internet", "Una red exclusiva para monitores", "Un enlace directo entre dos teclados", "Una extranet extiende parte de los servicios privados a socios autorizados."],
+          ["¿Qué muestra una topología física?", "Ubicación de equipos y recorrido de cables", "Solo los rangos de IP", "Solo la prioridad de aplicaciones", "Solo los nombres DNS", "La vista física documenta equipos, puertos, posiciones y conexiones reales."],
+          ["¿Qué se necesita para que dos PCs de la misma LAN y subred se comuniquen a través de un switch?", "Enlaces activos e IPv4 compatibles con la misma máscara", "Un ISP diferente por PC", "Un servidor web en cada PC", "Una puerta de enlace distinta en cada extremo", "Los hosts de la misma subred pueden intercambiar tramas con enlaces activos y direcciones compatibles."],
+          ["¿Qué prueba básica verifica conectividad IP entre dos PCs en Packet Tracer?", "Enviar un ping a la IP de la otra PC", "Cambiar el color de la topología", "Renombrar la simulación", "Ocultar el cable en pantalla", "Un Echo Reply indica que hubo comunicación IP de ida y vuelta en esa prueba."]
+        ]
+      },
+      {
+        "title": "Configuración de switches y terminales",
+        "questions": [
+          ["¿Qué modo de Cisco IOS indica el prompt Switch>?", "EXEC de usuario", "EXEC privilegiado", "Configuración global", "Configuración de interfaz", "El símbolo > indica el modo EXEC de usuario con acceso limitado."],
+          ["¿Qué comando pasa de Switch> a Switch#?", "enable", "configure terminal", "exit", "interface vlan 1", "enable entra al modo EXEC privilegiado."],
+          ["¿Desde qué modo se ejecuta configure terminal para entrar a configuración global?", "EXEC privilegiado", "Configuración de línea", "EXEC de usuario", "Configuración de interfaz", "El comando se introduce normalmente desde el prompt que termina en #."],
+          ["¿Qué comando asigna un nombre al switch en configuración global?", "hostname SW-LAB", "show hostname SW-LAB", "enable SW-LAB", "ip address SW-LAB", "hostname modifica el nombre que aparece en el prompt."],
+          ["¿Qué tecla completa un comando IOS si la abreviatura es inequívoca?", "Tab", "F1", "Insert", "Escape", "Tab completa el texto cuando IOS encuentra una coincidencia única."],
+          ["¿Qué símbolo muestra ayuda contextual en el CLI de Cisco IOS?", "?", "#", "%", "&", "El signo ? lista comandos o argumentos válidos para ese punto de la línea."],
+          ["¿Qué conexión usarías para configurar por primera vez un switch sin IP de gestión?", "Consola", "SSH por la LAN", "Telnet por Internet", "HTTP mediante la puerta de enlace", "La consola proporciona acceso local directo sin depender del direccionamiento IP."],
+          ["¿Dónde se mantiene la configuración en ejecución?", "RAM", "NVRAM", "Flash como copia de arranque por defecto", "Memoria de la tarjeta de red", "running-config reside en RAM y refleja los cambios activos."],
+          ["¿Qué comando guarda la configuración activa para el siguiente arranque?", "copy running-config startup-config", "show startup-config", "copy startup-config running-config", "erase startup-config", "La configuración activa se copia al almacenamiento de arranque."],
+          ["¿Qué comando muestra la configuración activa actual?", "show running-config", "show startup-config", "show version", "show mac address-table", "show running-config permite inspeccionar los ajustes en uso."],
+          ["¿Qué representa una SVI?", "Una interfaz virtual asociada a una VLAN", "Un cable que cruza pares", "Un puerto TCP de servicio", "Un modo de arranque del switch", "Una SVI puede tener una IP para administración o enrutamiento, según el equipo."],
+          ["¿Qué necesita una SVI habilitada para que su protocolo de línea suba normalmente?", "Al menos un puerto activo en esa VLAN en estado de reenvío", "Una conexión de consola abierta", "Una contraseña de usuario más larga", "Un servidor DHCP en cada puerto", "Además del no shutdown, la VLAN debe estar activa y tener un puerto operativo que reenvíe tráfico."],
+          ["¿Qué ajuste permite administrar un switch de capa 2 desde otra subred cuando no enruta?", "ip default-gateway con una IP de la subred de gestión", "La velocidad del puerto de consola", "Un banner de inicio", "El nombre del dominio DNS solamente", "La puerta de enlace permite al switch enviar sus respuestas a redes remotas."],
+          ["¿Qué comando habilita administrativamente una interfaz apagada?", "no shutdown", "shutdown", "show interfaces", "end", "no shutdown quita el apagado administrativo."],
+          ["¿Qué comando muestra de forma resumida IP y estado de interfaces?", "show ip interface brief", "show vlan brief", "show clock", "show startup-config", "La salida resume dirección IP, estado y protocolo de línea."],
+          ["¿Qué dirección IPv4 corresponde a la misma subred que 192.168.2.10/24?", "192.168.2.200", "192.168.3.10", "192.168.20.10", "192.168.1.200", "Con /24, ambas direcciones deben compartir los tres primeros octetos."],
+          ["¿Qué problema genera asignar la misma IP a dos equipos en la misma LAN?", "Conflicto de direcciones y conectividad inestable", "Agrega redundancia automáticamente", "Aumenta la capacidad del cable", "Crea una nueva subred", "Los vecinos pueden asociar la misma IP a MAC diferentes y enviar tráfico al equipo equivocado."],
+          ["¿Qué elemento del diseño lógico documenta a qué red IP pertenece cada equipo?", "El plan de direccionamiento", "El plano del rack", "La lista de conectores de repuesto", "La ruta física del cableado", "El direccionamiento lógico describe subredes, prefijos y asignaciones IP."],
+          ["¿Qué comando configura el secreto de acceso a EXEC privilegiado?", "enable secret", "hostname", "banner motd", "show users", "enable secret protege el acceso al modo privilegiado y almacena el secreto mediante un hash."],
+          ["¿A qué modo vuelve end desde configuración de interfaz?", "EXEC privilegiado", "EXEC de usuario", "Configuración de línea", "Configuración global exclusivamente", "end sale de la configuración y vuelve al prompt terminado en #."]
+        ]
+      },
+      {
+        "title": "Protocolos, modelos y medios de red",
+        "questions": [
+          ["¿Qué define un protocolo de red?", "Reglas para intercambiar mensajes", "La longitud máxima de toda red", "La ubicación de cada escritorio", "El precio de cada equipo", "Un protocolo especifica aspectos como formato, significado y secuencia de los mensajes."],
+          ["¿Cuántas capas tiene el modelo de referencia OSI?", "Siete", "Cuatro", "Cinco", "Ocho", "OSI separa la comunicación en siete capas funcionales."],
+          ["¿Qué capa OSI agrupa direccionamiento lógico y encaminamiento?", "Red", "Transporte", "Sesión", "Física", "La capa de red trata direcciones como IP y el envío entre redes."],
+          ["¿Qué capa OSI usa números de puerto TCP o UDP?", "Transporte", "Aplicación", "Red", "Enlace de datos", "Los puertos identifican los extremos de las conversaciones de transporte."],
+          ["¿Qué capas OSI reúne la capa de aplicación del modelo TCP/IP de cuatro capas?", "Aplicación, presentación y sesión", "Red, enlace y física", "Sesión, transporte y red", "Presentación, red y física", "TCP/IP agrupa las funciones superiores de OSI en su capa de aplicación."],
+          ["¿Qué capas OSI cubre el acceso a la red del modelo TCP/IP?", "Enlace de datos y física", "Transporte y red", "Aplicación y presentación", "Sesión y red", "El acceso a la red comprende el entramado local y la transmisión por el medio."],
+          ["¿Cuál es la unidad habitual de datos de un enlace Ethernet?", "Trama", "Segmento TCP", "Paquete IP", "Mensaje DNS", "Ethernet encapsula los datos en tramas para transmitirlos en el enlace."],
+          ["¿Cuál es el orden de encapsulación al enviar datos con TCP sobre Ethernet?", "Datos, segmento, paquete, trama, bits", "Datos, trama, paquete, segmento, bits", "Bits, segmento, paquete, datos, trama", "Datos, paquete, bits, segmento, trama", "TCP forma el segmento, IP el paquete y Ethernet la trama que se transmite como señales."],
+          ["¿Qué ocurre durante la desencapsulación?", "Cada capa receptora procesa su información de control", "Se agregan todos los encabezados otra vez", "Se cambia a otra fibra al instante", "Se reserva un puerto físico para cada app", "Las capas procesan sucesivamente los encabezados y entregan la carga útil hacia arriba."],
+          ["¿Qué unidad se asocia a TCP en el modelo de encapsulación?", "Segmento", "Trama", "Bit", "Paquete IP", "TCP se encarga de los segmentos en la capa de transporte."],
+          ["¿Qué unidad maneja IP en capa de red?", "Paquete", "Trama", "Símbolo óptico", "Segmento TCP", "Un paquete IP incorpora direcciones lógicas y una carga útil."],
+          ["¿Qué organismo desarrolla estándares como IEEE 802.3?", "IEEE", "IANA", "ICANN", "W3C", "IEEE 802.3 es la familia de estándares para Ethernet."],
+          ["¿Qué publica la IETF para documentar estándares y otros aspectos de Internet?", "RFC", "Tablas MAC", "Tramas Ethernet", "Canales Wi-Fi", "Las RFC son documentos técnicos. Algunas establecen estándares de Internet."],
+          ["¿Qué representa el ancho de banda de un enlace?", "Su capacidad nominal de transmisión por unidad de tiempo", "El tiempo de viaje de un paquete", "Los saltos del router", "La IP del equipo que transmite", "Se expresa normalmente en bits por segundo y describe la capacidad del enlace."],
+          ["¿Qué mide el throughput?", "La tasa real de transferencia observada", "Solo la capacidad nominal impresa en el cable", "La distancia entre switches", "El número de direcciones MAC", "El throughput depende de congestión, condiciones del enlace y capacidad de los equipos."],
+          ["¿Qué mide el goodput de una descarga?", "Los datos útiles entregados por unidad de tiempo", "Todos los encabezados más los datos retransmitidos", "El número de tramas descartadas", "Solo el ancho de banda teórico", "El goodput cuenta la carga útil entregada a la aplicación."],
+          ["¿Qué término describe la demora entre el envío y la llegada de un dato?", "Latencia", "Throughput", "Atenuación", "Frecuencia", "La latencia es tiempo de tránsito. El RTT mide el viaje de ida y vuelta."],
+          ["¿Qué tipo de señal transporta típicamente un cable de par trenzado Ethernet?", "Eléctrica", "Óptica", "Acústica", "Radio libre por el aire", "Los conductores de cobre transmiten señales eléctricas."],
+          ["¿Qué inconveniente es común al usar Wi-Fi en un lugar saturado?", "Interferencia y competencia por el canal", "Atenuación exclusiva de la fibra", "Duplicación automática de IP en todos los hosts", "Desaparición de los encabezados Ethernet", "Otros equipos que usan las mismas frecuencias pueden degradar el rendimiento."],
+          ["¿Para qué sirve emplear protocolos abiertos entre equipos de marcas distintas?", "Facilitar la interoperabilidad", "Forzar que todos usen el mismo fabricante", "Evitar el direccionamiento IP", "Aumentar la longitud física de los cables", "Un estándar común permite que implementaciones diferentes intercambien datos."]
+        ]
+      },
+      {
+        "title": "Capa física y cableado estructurado",
+        "questions": [
+          ["¿Cuál es la función principal de la capa física?", "Transmitir bits como señales por un medio", "Elegir el siguiente salto IP", "Resolver nombres de dominio", "Aprender direcciones MAC", "La capa física define las señales y características de transmisión del enlace."],
+          ["¿Qué es atenuación en un medio de transmisión?", "Pérdida de intensidad de la señal con la distancia", "Interferencia entre dos pares", "Retardo por cola de paquetes", "Cambio del prefijo de red", "La señal se debilita a medida que recorre el medio."],
+          ["¿Qué efecto reduce el trenzado de los pares de cobre?", "Diafonía e interferencia electromagnética", "Fragmentación IP", "Pérdida por colas del router", "Colisiones de direcciones DNS", "El trenzado ayuda a cancelar ruido inducido y el acoplamiento entre pares."],
+          ["¿Qué significan las siglas UTP?", "Par trenzado sin blindaje", "Par trenzado blindado", "Fibra de modo único", "Par coaxial de transmisión universal", "UTP significa Unshielded Twisted Pair."],
+          ["¿Qué tipo de cable incorpora blindaje para mitigar interferencias?", "Par trenzado blindado", "UTP sin blindaje", "Cable de fibra sin conductores", "Cable directo sin blindaje", "Un blindaje correctamente instalado proporciona protección adicional contra ruido electromagnético."],
+          ["¿Qué conector modular se usa habitualmente en un enlace Ethernet de par trenzado?", "8P8C, comúnmente llamado RJ-45", "LC", "SC", "BNC", "El conector 8P8C tiene ocho posiciones para los conductores de los cuatro pares."],
+          ["¿Cuál es el límite típico de un canal 1000BASE-T sobre cobre de categoría adecuada?", "100 metros", "10 metros", "500 metros", "2 kilómetros", "El canal admite hasta 100 m en condiciones de norma, incluidos los latiguillos."],
+          ["¿Qué combinación forma un cable directo con los estándares T568?", "T568B en ambos extremos", "T568A en un extremo y T568B en el otro", "Pines invertidos de 1 a 8", "Un extremo de cobre y otro de fibra", "Un cable directo conserva el orden de pines en ambos extremos."],
+          ["¿Qué cable se usaba tradicionalmente para unir dos switches 10/100 sin Auto-MDI-X?", "Cruzado", "Directo", "Rollover", "Coaxial", "El cruzado intercambia los pares de transmisión y recepción para puertos del mismo tipo."],
+          ["¿Qué característica permite detectar y ajustar automáticamente los pares de transmisión y recepción?", "Auto-MDI-X", "CSMA/CA", "SLAAC", "PoE", "Auto-MDI-X reduce la necesidad de elegir entre cable directo y cruzado."],
+          ["¿Para qué se usa clásicamente un cable rollover en equipos Cisco?", "Conectar a la consola serial", "Unir dos switches por Gigabit Ethernet", "Conectar una fibra a un panel", "Reemplazar un punto de acceso", "El rollover invierte las posiciones de sus pines y se usa con la interfaz de consola apropiada."],
+          ["¿Qué medio elegirías para un enlace cercano a motores con mucha interferencia electromagnética?", "Fibra óptica", "UTP sin blindaje junto a los motores", "Alambre sin trenzar", "Cable de consola", "La fibra transporta luz y es inmune a interferencia electromagnética en el enlace óptico."],
+          ["¿Qué tipo de fibra se elige normalmente para enlaces ópticos de distancias más largas?", "Monomodo", "Multimodo", "UTP", "Coaxial", "La fibra monomodo evita la dispersión modal y resulta adecuada para enlaces largos con ópticas compatibles."],
+          ["¿Qué se usa típicamente para terminar y ordenar cableado horizontal de cobre en un rack?", "Patch panel", "Servidor DNS", "Punto de acceso inalámbrico", "Tarjeta de video", "El patch panel concentra las terminaciones permanentes y facilita el parcheo hacia el switch."],
+          ["¿Qué designa un patch cord en el cableado estructurado?", "Un cable corto de conexión entre puertos o tomas", "Un tipo de IP virtual", "Una ruta de respaldo", "Un protocolo inalámbrico", "El patch cord enlaza, por ejemplo, un puerto del panel con un puerto del switch."],
+          ["¿Qué instrumento permite comprobar continuidad y orden de pares de un cable de cobre?", "Probador de cableado", "Analizador DNS", "Multímetro configurado solo para frecuencia Wi-Fi", "Herramienta de ping exclusivamente", "Un probador de cableado indica fallas como pares abiertos o pines mal terminados."],
+          ["¿Qué mecanismo emplea Wi-Fi para coordinar acceso al medio compartido?", "CSMA/CA", "CSMA/CD", "ARP", "ICMP", "Wi-Fi usa detección del medio y espera para reducir la probabilidad de colisiones."],
+          ["¿Qué significa full dúplex en un enlace?", "Puede enviar y recibir simultáneamente", "Solo puede transmitir en una dirección", "Alterna transmisión y recepción sin simultaneidad", "Usa dos direcciones IP por host", "Un enlace full dúplex permite tráfico simultáneo en ambos sentidos."],
+          ["¿Qué mejora suele obtenerse al separar cableado de datos de líneas eléctricas?", "Menos ruido inducido en el cobre", "Asignación automática de IP", "Mayor número de rutas IP", "Más puertos físicos en el switch", "La separación reduce el acoplamiento eléctrico y la interferencia sobre los pares."],
+          ["¿Qué aspecto comprobarías primero si el LED de enlace permanece apagado?", "Cable, conexiones y habilitación del puerto", "El registro DNS del navegador", "La ventana TCP del servidor", "La máscara del host remoto", "El LED indica estado del enlace físico. Cable, puerto y estado administrativo son comprobaciones directas."]
+        ]
+      },
+      {
+        "title": "Numeración y configuración inicial del router",
+        "questions": [
+          ["¿Cuál es el equivalente decimal de 11001010 en binario?", "202", "210", "194", "204", "Los bits activos suman 128 + 64 + 8 + 2 = 202."],
+          ["¿Cuál es el equivalente binario de 37?", "00100101", "00101001", "00100110", "00010101", "37 es 32 + 4 + 1, así que se activan esas tres posiciones."],
+          ["¿Cuál es el valor decimal del dígito hexadecimal E?", "14", "12", "13", "15", "En hexadecimal A equivale a 10 y E equivale a 14."],
+          ["¿Qué valor decimal representa 2F en hexadecimal?", "47", "32", "31", "42", "2 × 16 + 15 da 47."],
+          ["¿Qué número hexadecimal equivale a 10111100 en binario?", "BC", "CB", "BD", "AC", "1011 equivale a B y 1100 equivale a C."],
+          ["¿Cuántos bits representa cada dígito hexadecimal?", "4", "2", "8", "16", "Cuatro bits tienen 16 combinaciones, las mismas que un dígito hexadecimal."],
+          ["¿Qué valor decimal tiene el octeto binario 11111111?", "255", "256", "254", "127", "Ocho unos representan 2⁸ − 1, igual a 255."],
+          ["¿Cuántos dígitos hexadecimales completos representan una IPv6 de 128 bits?", "32", "16", "48", "64", "Cada dígito representa 4 bits, así que 128 ÷ 4 = 32."],
+          ["¿Cuántos dígitos hexadecimales suele mostrar una MAC Ethernet sin separadores?", "12", "8", "16", "32", "Una MAC de 48 bits necesita 48 ÷ 4 = 12 dígitos."],
+          ["¿Qué IPv4 decimal corresponde a 11000000.10101000.00000001.00001010?", "192.168.1.10", "192.168.10.1", "192.160.1.10", "193.168.1.10", "Se convierten los octetos por separado: 192, 168, 1 y 10."],
+          ["¿Cuál es la máscara decimal para /26?", "255.255.255.192", "255.255.255.224", "255.255.255.128", "255.255.255.240", "24 unos llenan los primeros octetos y dos unos más suman 128 + 64 = 192."],
+          ["¿Qué contiene la cabecera de un datagrama IP que permite decidir su reenvío?", "La dirección IP de destino", "El nombre DNS de la app", "La MAC de todos los saltos", "La ruta eléctrica del cable", "El router compara la IP de destino con los prefijos de su tabla."],
+          ["¿Qué diferencia general tiene una red de circuitos virtuales frente a una de datagramas?", "El circuito virtual establece un camino lógico antes del flujo", "Cada datagrama requiere reservar un circuito físico", "Los datagramas siempre pasan por el mismo camino reservado", "El circuito virtual elimina los dispositivos intermedios", "En un circuito virtual se establece una asociación lógica previa. En IP, los paquetes pueden encaminarse de forma independiente."],
+          ["¿Qué componente de un router Cisco conserva normalmente la imagen de IOS?", "Memoria flash", "RAM de la configuración activa", "Tabla ARP", "Puerto de consola", "La imagen de sistema suele almacenarse en flash y se carga durante el arranque."],
+          ["¿Qué prompt indica configuración de interfaz en IOS?", "R1(config-if)#", "R1>", "R1#", "R1(config-line)#", "config-if identifica el contexto de configuración de una interfaz."],
+          ["¿Qué comando asigna una IPv4 a una interfaz en IOS?", "ip address 192.168.5.1 255.255.255.0", "ipv6 address 192.168.5.1/24", "hostname 192.168.5.1", "show ip route 192.168.5.1", "En ese contexto, ip address recibe la dirección IPv4 y su máscara decimal."],
+          ["¿Qué comando permite documentar que una interfaz conecta con la LAN de ventas?", "description LAN_VENTAS", "hostname LAN_VENTAS", "banner motd LAN_VENTAS", "show interfaces description", "description agrega una etiqueta de documentación a la interfaz."],
+          ["¿Qué suele significar administratively down en show ip interface brief?", "La interfaz está deshabilitada por configuración", "El DNS del router falla", "El enlace funciona a media velocidad", "La ruta predeterminada está activa", "El estado indica apagado administrativo. no shutdown habilita la interfaz."],
+          ["¿Qué valor usarías como puerta de enlace en los hosts de una LAN conectada a R1?", "La IP de la interfaz de R1 en esa LAN", "La IP de la interfaz WAN de R1", "La dirección de broadcast local", "La MAC estática del servidor DNS", "Los hosts deben poder alcanzar directamente la interfaz del router en su propia subred."],
+          ["¿Qué permite que un cambio de configuración sobreviva al reinicio de R1?", "Guardar running-config en startup-config", "Consultar show ip route", "Cerrar la terminal", "Aplicar show version", "Los cambios activos deben copiarse a la configuración de arranque."]
+        ]
+      },
+      {
+        "title": "Enlace de datos, cableado y tráfico local",
+        "questions": [
+          ["¿Qué función cumple la capa de enlace de datos?", "Entrega tramas dentro de un enlace", "Resuelve nombres DNS", "Encamina paquetes entre redes lejanas", "Gestiona sesiones de usuario", "La capa de enlace genera y procesa tramas para la comunicación local."],
+          ["¿Qué subcapa regula el acceso al medio y maneja direcciones físicas en IEEE 802?", "MAC", "LLC", "IP", "TCP", "MAC es la subcapa de control de acceso al medio."],
+          ["¿Qué subcapa sirve de interfaz entre protocolos superiores y funciones MAC?", "LLC", "TTL", "FCS", "UDP", "LLC proporciona el enlace lógico entre funciones de enlace y protocolos de capas superiores."],
+          ["¿Qué campo detecta daños en una trama Ethernet?", "FCS", "TTL", "Puerto TCP", "Máscara IPv4", "El receptor calcula un CRC y lo compara con la secuencia de verificación de la trama."],
+          ["¿Qué hace normalmente el receptor si el FCS Ethernet indica error?", "Descarta la trama", "Reescribe la trama y la reenvía", "Aumenta el TTL del paquete", "Solicita una IP mediante DHCP", "La trama con error se descarta. La recuperación depende de protocolos superiores cuando corresponde."],
+          ["¿Qué identifica una MAC de destino Ethernet?", "Al destinatario local de la trama", "Al servicio remoto por puerto", "Al dominio consultado en DNS", "Al número de saltos restantes", "La dirección MAC de destino se usa para entregar la trama en el enlace local."],
+          ["¿Qué hace el router con la trama al reenviar un paquete por otro enlace Ethernet?", "Crea una trama apropiada para el enlace de salida", "Usa la trama de entrada sin procesarla", "Reemplaza la IP de destino por la MAC", "Envía la misma trama por todos los enlaces", "El router extrae el paquete y lo encapsula para el siguiente enlace."],
+          ["¿Qué topología describe el camino que siguen los datos?", "Lógica", "Física", "Eléctrica", "De montaje en rack", "La topología lógica describe cómo fluye la comunicación entre dispositivos."],
+          ["¿Qué dos pares intercambian posiciones entre T568A y T568B?", "Verde y naranja", "Azul y marrón", "Verde y marrón", "Naranja y azul", "Los pares de tonos verde y naranja cambian las posiciones 1–2 y 3–6."],
+          ["¿Qué color sólido ocupa el pin 2 en T568B?", "Naranja", "Verde", "Azul", "Marrón", "T568B empieza con blanco/naranja y naranja en los pines 1 y 2."],
+          ["¿Qué color sólido ocupa el pin 2 en T568A?", "Verde", "Naranja", "Azul", "Marrón", "T568A empieza con blanco/verde y verde en los pines 1 y 2."],
+          ["¿Qué combinación corresponde al cruzado clásico de 10/100 usando T568?", "T568A y T568B en extremos opuestos", "T568A en ambos extremos", "T568B en ambos extremos", "Rollover en ambos extremos", "Los patrones diferentes cruzan los pares utilizados por 10/100 Ethernet."],
+          ["¿Cuál es el resultado de 1 AND 0?", "0", "1", "2", "Depende de cuál bit vaya primero", "AND produce 1 solamente cuando los dos bits de entrada son 1."],
+          ["¿Qué operación aplica la máscara para obtener la dirección de red IPv4?", "AND bit a bit", "OR bit a bit", "Suma decimal", "Rotación del último octeto", "Los unos de la máscara conservan los bits de red y los ceros limpian los de host."],
+          ["¿Cuál es la red de 192.168.6.142/26?", "192.168.6.128", "192.168.6.64", "192.168.6.142", "192.168.6.192", "Los bloques /26 empiezan en 0, 64, 128 y 192. El 142 cae en el bloque de 128."],
+          ["¿Qué destino es local para un host 192.168.6.142/26?", "192.168.6.190", "192.168.6.126", "192.168.6.193", "192.168.7.142", "142 y 190 están en la subred .128/26, cuyo rango utilizable llega hasta .190."],
+          ["¿A qué MAC dirige normalmente la trama para un destino IPv4 remoto?", "A la MAC de su siguiente salto local", "A la MAC del host remoto en todos los routers", "A la MAC de origen del propio equipo", "A la MAC multicast de todos los routers siempre", "La IP final sigue en el paquete. En la LAN, el siguiente salto recibe la trama."],
+          ["¿Cuál de estas direcciones es IPv4 privada?", "172.20.12.5", "172.32.12.5", "192.169.12.5", "11.0.0.5", "El rango privado de 172 comprende desde 172.16.0.0 hasta 172.31.255.255."],
+          ["¿Qué método de acceso caracteriza al Ethernet compartido y half dúplex clásico?", "CSMA/CD", "CSMA/CA", "SLAAC", "NAT", "CSMA/CD detecta colisiones en un medio Ethernet compartido de ese tipo."],
+          ["¿Qué representa FF:FF:FF:FF:FF:FF en Ethernet?", "Una trama de difusión local", "La MAC física del router", "Un destino unicast global", "La IP de todos los equipos", "La MAC de todos unos es el destino broadcast de Ethernet dentro de la VLAN."]
+        ]
+      },
+      {
+        "title": "Conmutación Ethernet e introducción a IPv6",
+        "questions": [
+          ["¿De qué campo aprende un switch una nueva entrada de su tabla MAC?", "MAC de origen", "MAC de destino", "IP de origen", "Puerto TCP de destino", "El switch asocia la MAC de origen con el puerto por el que entró la trama."],
+          ["¿Qué hace el switch si conoce el puerto de una MAC unicast de destino?", "Reenvía al puerto correspondiente si difiere del de entrada", "Difunde siempre a todos los puertos", "Pregunta primero a un servidor DNS", "Modifica la MAC de origen", "El aprendizaje MAC permite reenviar solo por el puerto que conduce al destino."],
+          ["¿Qué hace normalmente el switch con un unicast desconocido?", "Lo inunda en la VLAN excepto por el puerto de entrada", "Lo envía a todas las VLAN", "Lo devuelve solo al emisor", "Lo transforma en multicast IPv6", "La inundación queda dentro de la VLAN y respeta los puertos que pueden reenviar."],
+          ["¿Qué ocurre si una entrada dinámica de la tabla MAC queda inactiva el tiempo suficiente?", "Expira", "Se convierte en ruta estática", "Se copia a otras VLAN", "Se transforma en una entrada ARP", "El envejecimiento evita conservar asociaciones de puerto que pueden quedar obsoletas."],
+          ["¿Qué comando muestra la tabla de direcciones aprendidas por un switch Cisco?", "show mac address-table", "show ip route", "show running-config interface vlan 1", "show clock", "La tabla relaciona MAC, VLAN y puerto."],
+          ["¿Qué método recibe la trama completa y comprueba FCS antes de reenviarla?", "Store-and-forward", "Cut-through", "Route poisoning", "Port mirroring", "Al almacenar la trama completa, el switch puede verificar su integridad."],
+          ["¿Qué caracteriza al método cut-through básico?", "Empieza a reenviar después de leer el destino", "Espera siempre a verificar el FCS completo", "Consulta DNS para elegir un puerto", "Cambia la dirección IP del origen", "Puede comenzar antes de recibir la trama entera, lo que reduce latencia."],
+          ["¿Qué efecto tiene una conexión full dúplex punto a punto entre PC y switch?", "No requiere detección de colisiones en ese enlace", "Todos los puertos forman un solo dominio de colisión", "El equipo solo puede transmitir o recibir por turno", "La difusión de la VLAN desaparece", "Con transmisión y recepción simultáneas por el enlace, CSMA/CD no se utiliza."],
+          ["¿Qué delimita normalmente un dominio de broadcast en un switch administrable?", "Una VLAN", "Cada cable por separado", "Cada puerto TCP", "Una dirección MAC individual", "Los broadcasts se propagan por los puertos pertenecientes a la VLAN."],
+          ["¿Qué necesita un switch de capa 2 para mover tráfico IP entre VLAN diferentes?", "Un dispositivo que enrute entre ellas", "Un registro DNS por VLAN", "Cambiar todos los cables a rollover", "Una MAC de difusión compartida globalmente", "Cada VLAN es un dominio de enlace distinto y el tráfico entre ellas se enruta."],
+          ["¿Qué tamaño tiene una dirección IPv6?", "128 bits", "32 bits", "48 bits", "64 bits", "Una dirección IPv6 completa contiene ocho bloques de 16 bits."],
+          ["¿Cuál es una abreviación válida de 2001:db8:0:0:0:0:0:7?", "2001:db8::7", "2001::db8::7", "2001:db8:7::", "2001:db8:00007", "Los cinco bloques consecutivos de ceros se pueden comprimir una vez con ::."],
+          ["¿Cuál es una dirección IPv6 link-local?", "fe80::21", "2001:db8::21", "ff02::1", "::1", "El prefijo reservado para link-local es fe80::/10 y estas direcciones tienen alcance de enlace."],
+          ["¿Qué dirección corresponde al loopback IPv6?", "::1", "::", "ff02::1", "fe80::1", "::1 apunta al propio equipo y se usa para pruebas locales de la pila."],
+          ["¿Qué significa /64 en una dirección IPv6?", "Los primeros 64 bits conforman el prefijo", "Hay 64 dígitos hexadecimales", "La dirección solo tiene 64 bits", "Se permiten únicamente 64 equipos", "El número después de la barra indica la cantidad de bits del prefijo."],
+          ["¿Qué destino usa un host IPv6 típicamente como siguiente salto predeterminado anunciado por su router?", "La link-local del router en esa LAN", "La loopback de su propio host", "El multicast de todos los nodos", "Una MAC broadcast como dirección IP", "El Router Advertisement se origina en una link-local del router, que puede usarse como siguiente salto."],
+          ["¿Qué comando Cisco activa el reenvío de IPv6 en un router?", "ipv6 unicast-routing", "ip default-gateway", "ipv6 enable solo en la consola", "show ipv6 interface brief", "ipv6 unicast-routing habilita el enrutamiento unicast IPv6 globalmente."],
+          ["¿Qué comando resume direcciones y estados de las interfaces IPv6 en IOS?", "show ipv6 interface brief", "show mac address-table", "show arp", "show ip dhcp binding", "La salida enumera interfaces y direcciones IPv6 configuradas o generadas."],
+          ["¿Qué compruebas primero si una PC IPv6 no llega a otro host de su propia LAN?", "Enlace, prefijo y dirección del destino", "El puerto SMTP en la WAN", "La ruta por defecto del ISP", "El nombre del router vecino en DNS", "La comunicación local depende del enlace y de direcciones válidas en un prefijo común."],
+          ["¿Qué cambio en el cable permite conectar directamente dos PCs 10/100 sin Auto-MDI-X?", "Cruzar los pares de transmisión y recepción", "Invertir los ocho pines como rollover", "Conservar los pares sin cruzarlos", "Eliminar el par naranja", "El cable cruzado conecta las salidas de transmisión de un extremo con las entradas de recepción del otro."]
+        ]
+      },
+      {
+        "title": "Capa de red, encaminamiento y FLSM",
+        "questions": [
+          ["¿Qué propiedad describe IP como servicio de mejor esfuerzo?", "Intenta entregar paquetes sin garantizar recepción ni orden", "Abre una conexión antes de cada paquete", "Confirma todos los paquetes con ACK", "Reserva ancho de banda en cada salto", "IP ofrece encaminamiento. Funciones como retransmisión pueden venir de capas superiores."],
+          ["¿Qué campo IPv4 decrece en cada router y ayuda a limitar bucles?", "TTL", "FCS", "Puerto de origen", "MAC de destino", "Cada router reduce el TTL antes de reenviar el paquete."],
+          ["¿Qué campo cumple en IPv6 el papel que tiene TTL en IPv4?", "Hop Limit", "Flow Label", "Traffic Class", "Payload Length", "Cada salto reduce Hop Limit para impedir que el paquete circule indefinidamente."],
+          ["¿Qué equipo determina si usar puerta de enlace al iniciar un envío?", "El host emisor", "El servidor DNS siempre", "El switch a partir del puerto TCP", "El host remoto después de recibir la trama", "El host compara el destino con su información de rutas y prefijos locales."],
+          ["¿Qué ruta elige un router para 10.5.2.9 si existen 10.0.0.0/8 y 10.5.2.0/24?", "10.5.2.0/24", "10.0.0.0/8", "La primera agregada sin importar el prefijo", "Ambas por tener diferente longitud", "La coincidencia de prefijo más larga es más específica."],
+          ["¿Cuál representa la ruta IPv4 predeterminada en notación CIDR?", "0.0.0.0/0", "127.0.0.1/32", "255.255.255.255/32", "169.254.0.0/16", "El prefijo /0 coincide con cualquier IPv4 y se usa en ausencia de otra ruta más específica."],
+          ["¿Qué tipo de ruta se agrega cuando una interfaz IP operativa conecta al router con una red?", "Conectada directamente", "Ruta de aplicación", "Ruta DNS", "Ruta resumen siempre", "El router instala una ruta conectada para el prefijo de la interfaz activa."],
+          ["¿Qué campo figura en la cabecera IPv6 base para indicar el tipo de cabecera siguiente?", "Next Header", "FCS", "IHL", "Header Checksum", "Next Header indica una extensión IPv6 o un protocolo superior."],
+          ["¿Cuál es una ventaja del formato de cabecera IPv6 base?", "Longitud fija de 40 bytes, con opciones en extensiones", "Longitud fija de 20 bytes en todos los paquetes", "Incluye campos de puertos TCP", "Incluye la MAC de cada salto", "La cabecera base tiene 40 bytes. Las cabeceras de extensión permiten añadir funciones."],
+          ["¿Qué caracteriza a la división con FLSM?", "Todas las subredes resultantes usan la misma longitud de prefijo", "Cada subred requiere una máscara distinta", "Solo permite redes privadas de clase B", "Todas las subredes conservan la misma IP de red", "FLSM divide el bloque en subredes del mismo tamaño."],
+          ["¿Cuántas subredes /26 caben en una /24?", "4", "2", "8", "16", "Se toman dos bits adicionales para las subredes. 2² = 4."],
+          ["¿Cuántas direcciones de host utilizables tiene una subred /26 convencional?", "62", "64", "30", "126", "Tiene seis bits de host, con 64 direcciones totales menos red y broadcast."],
+          ["¿Cuál es la tercera subred al dividir 192.168.40.0/24 en /26 desde .0?", "192.168.40.128/26", "192.168.40.64/26", "192.168.40.192/26", "192.168.40.96/26", "Los bloques consecutivos comienzan en .0, .64, .128 y .192."],
+          ["¿Cuál es el broadcast de 192.168.40.128/26?", "192.168.40.191", "192.168.40.190", "192.168.40.192", "192.168.40.255", "El bloque cubre .128 a .191 y su última dirección es la de difusión."],
+          ["¿Qué prefijo permite dividir una /24 en ocho subredes iguales?", "/27", "/26", "/28", "/29", "Ocho requiere tres bits más de prefijo. 24 + 3 = 27."],
+          ["¿Cuántos hosts admite normalmente 10.5.32.0/20?", "4094", "4096", "2046", "1022", "Quedan 12 bits de host. 2¹² − 2 = 4094."],
+          ["¿Cuál es la siguiente red /20 después de 10.5.32.0/20?", "10.5.48.0/20", "10.5.33.0/20", "10.5.40.0/20", "10.5.64.0/20", "La máscara /20 tiene 240 en el tercer octeto, con incrementos de 16."],
+          ["¿Cuál es el primer host utilizable de 172.20.64.0/18?", "172.20.64.1", "172.20.64.0", "172.20.63.254", "172.20.127.254", "En una LAN convencional, la primera dirección utilizable sigue inmediatamente a la de red."],
+          ["¿Qué comando inspecciona la tabla IPv4 de un router Cisco?", "show ip route", "show ip arp", "show mac address-table", "show interfaces status", "show ip route permite verificar prefijos, origen de rutas y siguientes saltos."],
+          ["¿Qué sucede si no hay ninguna ruta coincidente ni ruta predeterminada?", "El router descarta el paquete y puede indicar destino inalcanzable", "Reenvía el paquete por todas las interfaces", "Reescribe la IP destino como su propia IP", "Envía por el puerto con el número más bajo", "El router requiere una ruta útil para reenviar. En ciertos casos responde con ICMP."]
+        ]
+      },
+      {
+        "title": "ARP, descubrimiento de vecinos y VLSM",
+        "questions": [
+          ["¿Qué resuelve ARP en una LAN IPv4?", "De IPv4 del vecino a su MAC", "De dominio DNS a IPv4", "De MAC a puerto TCP", "De IPv6 a prefijo", "ARP permite descubrir la MAC asociada a una IPv4 directamente alcanzable."],
+          ["¿Qué MAC de destino lleva normalmente una solicitud ARP inicial en Ethernet?", "FF:FF:FF:FF:FF:FF", "00:00:00:00:00:00", "La MAC del destino remoto", "La MAC de origen replicada", "La solicitud se difunde porque se desconoce la MAC buscada."],
+          ["¿Cómo responde normalmente el dueño de la IP consultada por ARP?", "Con una respuesta unicast al solicitante", "Con una consulta DNS a toda la LAN", "Con un broadcast obligatorio al router", "Con un mensaje Neighbor Advertisement", "El dueño conoce la MAC del solicitante por la petición y puede responderle directamente."],
+          ["¿Qué IPv4 consulta por ARP un host que debe enviar a una red remota vía su gateway?", "La IPv4 del gateway", "La IPv4 del host final remoto", "La IPv4 de su propio servidor DNS siempre", "La IPv4 de broadcast de la red remota", "ARP resuelve el vecino local que recibirá la trama, normalmente la puerta de enlace."],
+          ["¿Qué ventaja ofrece una caché ARP reciente?", "Evita repetir la resolución para envíos al mismo vecino", "Vuelve innecesario el switch", "Añade una ruta a cada Internet remoto", "Elimina la necesidad de direcciones MAC", "La caché conserva asociaciones IPv4–MAC por un tiempo para reutilizarlas."],
+          ["¿Qué muestra arp -a en un equipo?", "Asociaciones IPv4 y MAC conocidas", "Sesiones TCP activas", "Entradas DNS autoritativas", "Rutas OSPF", "Lista asociaciones locales de resolución de direcciones IPv4."],
+          ["¿Qué reemplaza a ARP para la resolución de vecinos en IPv6?", "Neighbor Discovery con ICMPv6", "DNS con registros AAAA", "DHCPv6 solamente", "ICMPv4 con Echo Reply", "Neighbor Discovery utiliza mensajes ICMPv6 para descubrir vecinos y routers."],
+          ["¿Qué mensaje inicia típicamente la resolución de un vecino IPv6?", "Neighbor Solicitation", "Router Advertisement", "Neighbor Advertisement", "Echo Reply", "Neighbor Solicitation pregunta por la dirección de enlace del nodo objetivo."],
+          ["¿Qué mensaje IPv6 normalmente anuncia la MAC al responder una consulta de vecino?", "Neighbor Advertisement", "Router Solicitation", "Neighbor Solicitation", "Time Exceeded", "Neighbor Advertisement comunica la información de enlace del nodo."],
+          ["¿Qué destino usa normalmente un Neighbor Solicitation para resolver una MAC desconocida?", "Multicast de nodo solicitado del objetivo", "Difusión Ethernet a todos los hosts IPv6 como regla general", "Unicast al DNS", "Multicast global para todos los routers", "El multicast de nodo solicitado se deriva de los últimos 24 bits del objetivo IPv6."],
+          ["¿Qué permite VLSM dentro de un bloque de direcciones IPv4?", "Usar prefijos de distinto tamaño según la demanda", "Obligar a todas las LAN a usar el mismo prefijo", "Asignar dos redes superpuestas sin consecuencias", "Reemplazar todas las rutas por direcciones MAC", "Las subredes adaptan su tamaño a la cantidad de hosts y reducen desperdicio."],
+          ["¿Qué orden suele facilitar un diseño VLSM manual?", "Asignar primero las subredes de mayor tamaño", "Asignar siempre los enlaces más pequeños primero", "Ordenar solo por nombre de área", "Alternar tamaños al azar", "Reservar primero los bloques grandes ayuda a respetar sus límites de alineación."],
+          ["¿Qué prefijo mínimo en capacidad admite 70 hosts utilizables?", "/25", "/26", "/27", "/28", "/25 ofrece 126 hosts utilizables, mientras /26 solo ofrece 62."],
+          ["¿Qué prefijo es el más ajustado para una LAN con 28 hosts utilizables?", "/27", "/28", "/29", "/30", "Con cinco bits de host, /27 ofrece 30 direcciones utilizables."],
+          ["¿Qué prefijo tradicional admite dos hosts y conserva red y broadcast separados?", "/30", "/29", "/28", "/32", "/30 tiene cuatro direcciones totales y dos utilizables en ese esquema."],
+          ["¿Qué bloque /27 empieza inmediatamente después de 192.168.10.64/26?", "192.168.10.128/27", "192.168.10.96/27", "192.168.10.112/27", "192.168.10.127/27", "El /26 ocupa .64 a .127. El siguiente inicio alineado es .128."],
+          ["¿Qué alternativa se superpone con 192.168.10.64/26?", "192.168.10.96/27", "192.168.10.128/27", "192.168.10.32/27", "192.168.10.160/27", "El primer bloque ocupa .64–.127 y el .96/27 queda dentro de ese rango."],
+          ["¿Cuál es el máximo host utilizable en 10.20.30.192/27?", "10.20.30.222", "10.20.30.223", "10.20.30.225", "10.20.30.254", "El broadcast es .223 y la dirección anterior es .222."],
+          ["¿Cuál puede ser una puerta de enlace válida para 10.20.30.224/28?", "10.20.30.225", "10.20.30.224", "10.20.30.239", "10.20.30.240", "La red es .224 y el broadcast .239. .225 es el primer host utilizable."],
+          ["¿Qué compruebas si dos hosts tienen IP válidas pero máscaras distintas que discrepan sobre el destino local?", "La coincidencia de prefijos y máscaras configuradas", "Únicamente el puerto HTTP", "Solo el nombre NetBIOS", "El formato físico del teclado", "Máscaras incoherentes pueden hacer que un host use ARP directo y el otro intente enviar al router."]
+        ]
+      },
+      {
+        "title": "Servicios de aplicación y elección de TCP o UDP",
+        "questions": [
+          ["¿Qué servicio entrega automáticamente dirección, máscara y gateway a clientes IPv4?", "DHCP", "DNS", "SMTP", "FTP", "DHCP proporciona opciones de red junto con una concesión de dirección."],
+          ["¿Cuál es el orden del intercambio DHCPv4 inicial habitual?", "Discover, Offer, Request, ACK", "Offer, Discover, ACK, Request", "Discover, Request, Offer, ACK", "ACK, Request, Offer, Discover", "El cliente descubre, el servidor ofrece, el cliente solicita y el servidor confirma."],
+          ["¿Qué indica la duración de una concesión DHCP?", "El tiempo de validez de los parámetros concedidos", "La vida máxima de un paquete IP", "El tiempo que tarda DNS en resolver siempre", "El intervalo entre dos tramas Ethernet", "El cliente debe renovar la concesión para conservar su asignación."],
+          ["¿Qué recurso devuelve DNS para consultar la IPv4 de un nombre?", "Registro A", "Registro AAAA", "Registro MX", "Registro PTR", "Un registro A asocia un nombre con una dirección IPv4."],
+          ["¿Qué registro DNS identifica servidores de correo para un dominio?", "MX", "A", "AAAA", "TXT", "MX indica destinos de intercambio de correo y sus prioridades."],
+          ["¿Qué revisarías si la web interna abre por IP, pero no por nombre?", "La configuración y resolución DNS", "La terminación física del monitor", "El puerto DHCP del servidor de correo", "La tabla de extensiones VoIP", "El acceso por IP sugiere conectividad al servicio. La diferencia señala un problema de resolución de nombres."],
+          ["¿Qué protocolo se usa típicamente para transferir correo entre servidores?", "SMTP", "IMAP", "POP3", "SMB", "SMTP envía y transfiere mensajes a través de la infraestructura de correo."],
+          ["¿Qué protocolo mantiene sincronizadas carpetas y estados del buzón entre dispositivos?", "IMAP", "SMTP", "TFTP", "ARP", "IMAP ofrece acceso y sincronización de mensajes almacenados en el servidor."],
+          ["¿Qué protocolo se asocia al modelo clásico de descargar correo a un cliente?", "POP3", "SMTP", "DNS", "DHCP", "POP3 permite recuperar mensajes. El cliente puede configurarse para conservar copias en el servidor."],
+          ["¿Qué protocolo permite acceder a una carpeta compartida de Windows de forma típica?", "SMB", "SMTP", "SNMP", "SIP", "SMB ofrece acceso remoto a recursos compartidos como archivos e impresoras."],
+          ["¿Qué puerto TCP usa normalmente la sesión de control de FTP?", "21", "20", "22", "25", "El canal de control inicia en 21/TCP. FTP usa un canal separado para datos."],
+          ["¿Qué protocolo permite transferir archivos de forma protegida sobre SSH?", "SFTP", "FTP sin TLS", "TFTP", "POP3", "SFTP funciona sobre SSH y protege la sesión mediante cifrado."],
+          ["¿Qué transporte escogerías para un archivo que debe entregarse completo y en orden?", "TCP", "UDP sin mecanismos adicionales", "ICMP", "ARP", "TCP proporciona un flujo ordenado y retransmite datos perdidos."],
+          ["¿Qué transporte se suele preferir para audio en vivo sensible al retardo?", "UDP", "TCP obligatorio", "ARP", "ICMP", "UDP permite que la aplicación priorice puntualidad y gestione pérdida según sus necesidades."],
+          ["¿Qué unidad de transporte envía UDP?", "Datagrama", "Trama Ethernet", "Registro DNS", "Segmento con números de secuencia TCP", "UDP entrega datagramas y conserva sus límites entre aplicaciones."],
+          ["¿Qué información permite al host entregar datos de transporte a la aplicación correcta?", "Números de puerto", "Longitud del cable", "Direcciones MAC exclusivamente", "TTL del paquete IP", "Los puertos identifican los puntos de comunicación dentro del host."],
+          ["¿Qué ocurre si se pierde un datagrama UDP y la aplicación no implementa recuperación?", "El transporte UDP no lo retransmite", "UDP lo retransmite obligatoriamente", "El switch lo vuelve a generar", "DNS entrega automáticamente una copia", "UDP carece de confirmación y retransmisión propias."],
+          ["¿Qué garantía brinda TCP a la aplicación cuando mantiene la conexión operativa?", "Un flujo de bytes en orden", "La entrega con latencia constante", "La conservación de los límites de mensajes de la app", "La resolución automática de nombres", "TCP ensambla un flujo de bytes ordenado. La aplicación define el formato de sus mensajes."],
+          ["¿Qué puerto TCP usa típicamente HTTPS?", "443", "80", "53", "445", "443 es el puerto convencional de HTTPS sobre TCP."],
+          ["¿Qué representa que un navegador y un cliente de correo usen la red simultáneamente?", "Multiplexación de conversaciones de transporte", "Un conflicto de IP inevitable", "Una única sesión para todas las apps", "Enrutamiento por nombres de usuario", "La capa de transporte distingue las conversaciones mediante información como protocolo y puertos."]
+        ]
+      },
+      {
+        "title": "TCP, puertos y configuración del router",
+        "questions": [
+          ["¿Qué combinación distingue típicamente los extremos de una conexión TCP?", "IP y puerto de origen, e IP y puerto de destino", "Solo la IP del servidor", "Solo la MAC del servidor", "Únicamente su puerto de destino", "La conexión TCP se identifica por el par de extremos, cada uno con IP y puerto."],
+          ["¿Qué puerto suele seleccionar temporalmente un cliente al iniciar una conexión TCP?", "Un puerto efímero", "El puerto conocido del servidor como obligación", "El puerto 0 como regla", "El mismo puerto que todas las demás aplicaciones", "Un puerto de origen temporal distingue esa conversación desde el cliente."],
+          ["¿Cuál es el rango de puertos bien conocidos según IANA?", "0–1023", "1024–49151", "49152–65535", "0–65535", "Se consideran puertos de sistema los del rango 0–1023."],
+          ["¿Qué indica el estado LISTEN en una conexión o socket local TCP?", "El proceso está esperando conexiones entrantes", "La conexión ya transfirió todos los datos", "El vecino se resolvió por ARP", "El control de flujo está suspendido", "Un socket en escucha está a la espera de una conexión al puerto local."],
+          ["¿Cuál es el orden del inicio normal de una conexión TCP?", "SYN, SYN-ACK, ACK", "ACK, FIN, SYN", "SYN, FIN, ACK", "FIN, ACK, SYN-ACK", "El intercambio sincroniza números de secuencia en ambas direcciones."],
+          ["¿Qué flag TCP solicita un cierre ordenado del flujo en una dirección?", "FIN", "SYN", "PSH", "URG", "FIN indica que ese emisor terminó de enviar datos."],
+          ["¿Qué flag TCP puede abortar una conexión o rechazar ciertos intentos de conexión?", "RST", "FIN", "PSH", "ACK por sí solo", "RST señala reinicio o rechazo inmediato de la comunicación TCP."],
+          ["¿Qué significa ACK=1001 en una sesión TCP?", "Se espera el byte con número de secuencia 1001", "Se recibieron 1001 segmentos completos", "La ventana TCP tiene 1001 paquetes", "El servicio usa el puerto 1001", "El ACK acumulativo identifica el próximo número de secuencia esperado."],
+          ["¿Qué campo permite ordenar bytes recibidos fuera de orden en TCP?", "Número de secuencia", "Puerto de origen exclusivamente", "MAC de origen", "TTL", "La secuencia ubica los datos dentro del flujo."],
+          ["¿Qué representa la ventana anunciada por el receptor TCP?", "Cuántos bytes adicionales puede aceptar conforme a ese anuncio", "El máximo de saltos del paquete", "El número fijo de conexiones permitidas en el switch", "El tamaño de la tabla ARP", "La ventana de recepción implementa control de flujo."],
+          ["¿Qué ocurre típicamente al vencer el temporizador de datos TCP sin confirmar?", "Se retransmiten los datos pendientes conforme al algoritmo TCP", "Se cambia automáticamente a UDP", "Se repite la resolución DNS en todos los hosts", "Se cambia la MAC del servidor", "La retransmisión permite recuperar datos que se perdieron o quedaron sin confirmar."],
+          ["¿Qué comando Windows muestra conexiones y puertos con el PID del proceso?", "netstat -ano", "ipconfig /all", "arp -a", "tracert", "netstat -ano lista extremos, estados y el identificador de proceso asociado."],
+          ["¿Qué ventaja ofrece un modelo cliente-servidor para los datos compartidos?", "Gestión centralizada de recursos y permisos", "Cada cliente actúa siempre como servidor de todos", "Se prescinde de direcciones IP", "Evita planificar la disponibilidad", "Un servidor puede concentrar los datos y sus controles de acceso."],
+          ["¿Qué capa OSI se asocia con traducción de formatos y cifrado de datos?", "Presentación", "Enlace de datos", "Red", "Física", "La capa de presentación trata cómo se representan y transforman los datos."],
+          ["¿Qué capa OSI se asocia con establecer y gestionar diálogos de aplicación?", "Sesión", "Física", "Enlace", "Red", "El modelo OSI ubica el control de los diálogos entre aplicaciones en sesión."],
+          ["¿Qué interfaz del router debe tener la IP que usan los hosts como gateway local?", "La conectada a la subred de los hosts", "La WAN con el proveedor aunque esté en otra subred", "La consola serial", "La loopback de cualquier otro router", "Los hosts requieren un siguiente salto alcanzable en su enlace local."],
+          ["¿Qué sucede tras configurar una IP en una interfaz que sigue administratively down?", "La interfaz aún necesita no shutdown para operar", "La IP activa por sí sola el medio", "Se borra toda la configuración", "Se crea una ruta dinámica automáticamente", "Configurar una dirección y habilitar la interfaz son acciones distintas."],
+          ["¿Qué transporte y puerto corresponden a la administración SSH habitual?", "TCP 22", "UDP 22", "TCP 23", "UDP 53", "SSH usa normalmente 22/TCP y proporciona administración remota cifrada."],
+          ["¿Qué comando define la ruta IPv4 predeterminada estática vía 192.168.1.254 en IOS?", "ip route 0.0.0.0 0.0.0.0 192.168.1.254", "ip route 255.255.255.255 0.0.0.0 192.168.1.254", "ip route 192.168.1.254 255.255.255.255 0.0.0.0", "ip address 0.0.0.0 192.168.1.254", "Destino y máscara en cero representan /0. El tercero es el siguiente salto."],
+          ["¿Qué comando en IOS permite comprobar si una interfaz está up/up y tiene la IP esperada?", "show ip interface brief", "show users", "show mac address-table", "show startup-config solamente", "El resumen muestra la IP y los estados físico y de protocolo."]
+        ]
+      },
+      {
+        "title": "Diagnóstico ICMP y direccionamiento IPv4",
+        "questions": [
+          ["¿Qué mensaje solicita habitualmente ping en IPv4?", "ICMP Echo Request", "ICMP Redirect", "TCP SYN", "UDP ACK", "ping envía solicitudes Echo y espera sus respuestas."],
+          ["¿Qué confirma un Echo Reply recibido?", "Hubo conectividad IP de ida y vuelta para esa prueba", "Todos los servicios TCP del destino están activos", "El DNS del destino es correcto siempre", "La ruta garantiza disponibilidad futura", "El resultado comprueba el intercambio ICMP en ese momento."],
+          ["¿Qué significa que ping agote el tiempo de espera?", "No llegó una respuesta dentro del plazo", "El host remoto está apagado con certeza", "El DNS es siempre la causa", "El protocolo TCP completó su conexión", "La falta de respuesta puede deberse a pérdida, filtros, ruta o al propio destino."],
+          ["¿Qué mensaje se genera habitualmente al vencer TTL durante el reenvío IPv4?", "ICMP Time Exceeded", "ICMP Echo Reply", "DHCP ACK", "Neighbor Advertisement", "El router descarta el paquete con TTL agotado y puede responder con Time Exceeded."],
+          ["¿Cómo descubre saltos intermedios traceroute?", "Envía sondas con TTL o Hop Limit crecientes", "Aumenta los puertos del switch uno por uno", "Consulta los registros MX del destino", "Reemplaza la IP de origen por una MAC diferente", "Cada límite permite provocar una respuesta en un router más lejano."],
+          ["¿Qué respuesta ICMPv4 puede generar un host al recibir UDP en un puerto cerrado?", "Destination Unreachable, Port Unreachable", "Echo Reply", "Router Advertisement", "Redirect for Network siempre", "ICMPv4 tipo 3, código 3 indica puerto inalcanzable."],
+          ["¿Qué mensaje ICMPv6 indica que el paquete excede la MTU admitida en un salto?", "Packet Too Big", "Echo Request", "Router Solicitation", "Neighbor Advertisement", "Packet Too Big informa la MTU y permite ajustar el tamaño de envío."],
+          ["¿Qué protocolo usa SLAAC para recibir información de prefijo de un router?", "ICMPv6 mediante Router Advertisement", "ARP mediante broadcast", "DHCPv4 mediante Offer", "SMTP mediante un saludo", "Los Router Advertisements pueden cargar prefijos aptos para autoconfiguración."],
+          ["¿Qué solicita un host IPv6 con Router Solicitation?", "Que los routers del enlace anuncien su configuración antes", "Que el servidor DNS cambie su registro A", "Que un destino remoto responda un puerto cerrado", "Que un switch borre su tabla MAC", "El host puede acelerar la recepción de un Router Advertisement enviando una solicitud."],
+          ["¿Cuántos bits tiene una dirección IPv4?", "32", "16", "48", "128", "IPv4 consta de cuatro octetos de ocho bits cada uno."],
+          ["¿Qué máscara equivale a /22?", "255.255.252.0", "255.255.248.0", "255.255.254.0", "255.255.224.0", "Después de dos octetos completos quedan seis unos en el tercero, cuyo valor es 252."],
+          ["¿Cuál es la red de 172.16.15.130/22?", "172.16.12.0/22", "172.16.15.0/22", "172.16.14.0/22", "172.16.16.0/22", "El tercer octeto avanza de cuatro en cuatro. 15 pertenece al intervalo de 12 a 15."],
+          ["¿Cuál es su broadcast para el bloque 172.16.12.0/22?", "172.16.15.255", "172.16.12.255", "172.16.16.255", "172.16.15.254", "El bloque termina antes de 172.16.16.0. La última dirección es 172.16.15.255."],
+          ["¿Cuántas direcciones utilizables tiene una LAN IPv4 /22 convencional?", "1022", "1024", "510", "2046", "Con 10 bits de host, hay 1024 direcciones, dos reservadas para red y broadcast."],
+          ["¿Cuál es una dirección IPv4 de loopback?", "127.0.0.1", "169.254.3.4", "224.0.0.1", "10.1.0.1", "127.0.0.0/8 se reserva para loopback. 127.0.0.1 es la dirección más habitual."],
+          ["¿Qué significa 169.254.18.7 en una PC Windows configurada para DHCP que no obtuvo una concesión?", "Usa una IPv4 autoconfigurada de enlace local", "Recibió una IP pública saliente", "Obtuvo una concesión DHCP de otra VLAN", "Su DNS retornó un registro AAAA", "Windows puede asignar APIPA dentro de 169.254.0.0/16 cuando DHCP no responde."],
+          ["¿Cuál pertenece a un rango privado RFC 1918?", "192.168.9.11", "192.0.2.20", "172.15.5.5", "100.64.7.8", "192.168.0.0/16 es uno de los tres rangos privados IPv4."],
+          ["¿Qué rango se reserva para multicast IPv4?", "224.0.0.0/4", "240.0.0.0/4", "169.254.0.0/16", "127.0.0.0/8", "224.0.0.0/4 cubre desde 224.0.0.0 hasta 239.255.255.255."],
+          ["¿Qué describe una transmisión IPv4 unicast?", "Se dirige a una única dirección de destino", "Se dirige a todos los hosts de la subred", "Se dirige al grupo de receptores suscritos", "Se dirige exclusivamente a la puerta de enlace", "Unicast identifica a un destino individual."],
+          ["¿Qué prueba ayuda a distinguir una falla local de una falla en redes remotas?", "Hacer ping primero al gateway local y luego al destino remoto", "Hacer ping solo a la propia loopback", "Cambiar inmediatamente la IP del router", "Reiniciar todos los equipos a la vez", "Las pruebas por etapas acotan en qué tramo empieza a fallar la comunicación."]
+        ]
+      },
+      {
+        "title": "VLSM, IPv6 y protocolos de aplicación",
+        "questions": [
+          ["¿Qué prefijo mínimo en capacidad sirve a una LAN de 12 hosts utilizables?", "/28", "/29", "/30", "/27", "/28 proporciona 14 hosts utilizables. /29 solo proporciona 6."],
+          ["¿Qué prefijo mínimo en capacidad sirve a una LAN de 45 hosts utilizables?", "/26", "/27", "/28", "/25", "/26 ofrece 62 hosts utilizables. /27 ofrece 30."],
+          ["¿Qué prefijo mínimo en capacidad sirve a una LAN de 100 hosts utilizables?", "/25", "/26", "/27", "/24", "/25 ofrece 126 hosts utilizables y /26 se queda en 62."],
+          ["¿Cuál es el broadcast de 192.168.50.96/28?", "192.168.50.111", "192.168.50.110", "192.168.50.112", "192.168.50.127", "Un /28 abarca 16 direcciones. El intervalo es .96–.111, con .111 para difusión."],
+          ["¿Cuál es el rango utilizable de 192.168.50.112/30?", ".113 a .114", ".112 a .115", ".114 a .115", ".115 a .116", ".112 es la dirección de red y .115 es el broadcast."],
+          ["¿Qué asignación está alineada al tamaño de un /27?", "192.168.50.160/27", "192.168.50.144/27", "192.168.50.172/27", "192.168.50.176/27", "Los límites /27 avanzan de 32 en 32. 160 es múltiplo de 32."],
+          ["¿Qué bloque se puede asignar sin solaparse con 192.168.50.0/25 y 192.168.50.128/26?", "192.168.50.192/27", "192.168.50.96/27", "192.168.50.128/27", "192.168.50.160/27", "Los bloques ocupados llegan hasta .191. .192/27 empieza en el primer límite disponible."],
+          ["¿Cuántas direcciones totales reserva una VLSM con un /26 y un /28 separados?", "80", "76", "78", "96", "/26 reserva 64 y /28 reserva 16, para un total de 80 direcciones."],
+          ["¿Qué datos registrarías para comprobar un diseño VLSM?", "Prefijo, red, broadcast y rango de hosts por subred", "Solo el nombre del switch", "Solo el puerto DNS", "Solo la dirección MAC del router", "Los límites y los rangos documentados permiten comprobar capacidad y ausencia de solapamientos."],
+          ["¿Cuál es el prefijo de 2001:db8:40:5::23/64?", "2001:db8:40:5::/64", "2001:db8:40::/64", "2001:db8:40:23::/64", "2001:db8:40:5::23/128", "/64 conserva los primeros cuatro grupos hexadecimales."],
+          ["¿Qué dirección permite que un nodo IPv6 se comunique con vecinos sin necesitar una dirección global?", "Una link-local", ":: como dirección origen de tráfico normal", "La loopback de un router remoto", "Una dirección de broadcast IPv6", "Las link-local se usan con vecinos del mismo enlace."],
+          ["¿Qué tipo de dirección IPv6 representa ff02::1?", "Multicast de todos los nodos del enlace", "Unicast global", "Loopback", "Multicast de todos los routers del enlace", "ff02::1 identifica a todos los nodos en alcance de enlace."],
+          ["¿Qué registro DNS almacena una dirección IPv6 asociada a un nombre?", "AAAA", "A", "MX", "NS", "Los registros AAAA enlazan nombres con direcciones IPv6."],
+          ["¿Qué protocolo usarías para consultar el contenido de una web interna por un canal cifrado convencional?", "HTTPS", "HTTP sin TLS", "TFTP", "DHCP", "HTTPS protege el intercambio HTTP con TLS."],
+          ["¿Qué modelo describe dos equipos que comparten archivos directamente y actúan como clientes y servidores?", "Punto a punto o P2P", "Cliente-servidor centralizado", "Acceso exclusivo por consola", "Resolución inversa de DNS", "En P2P cada participante puede ofrecer y solicitar recursos."],
+          ["¿Qué compruebas primero si se envía correo normalmente pero falla la sincronización de la bandeja?", "El servicio IMAP y sus parámetros", "La ruta de envío SMTP exclusivamente", "El registro A del cliente local únicamente", "El puerto FTP de datos", "IMAP controla la sincronización del buzón. SMTP se ocupa del envío."],
+          ["¿Qué capa OSI se relaciona con convertir UTF-8 y otros formatos de datos?", "Presentación", "Enlace", "Transporte", "Red", "Presentación define la representación y transformación de los datos de aplicación."],
+          ["¿Qué función corresponde a la capa de sesión del modelo OSI?", "Coordinar el diálogo y su reanudación mediante puntos de sincronización", "Asignar VLANs a puertos", "Resolver MAC para IPv4", "Ajustar la potencia del medio", "La capa de sesión organiza la comunicación lógica entre aplicaciones."],
+          ["¿Qué problema explica que un cliente FTP conecte al servidor pero no pueda listar archivos, si se bloquea el canal de datos?", "El canal de control abrió, pero el canal de datos no", "El switch no conoce una MAC local en ninguna dirección", "No existe ninguna ruta IP entre extremos", "El cliente no puede abrir siquiera el puerto de control", "FTP separa conexiones de control y de datos, incluso para el listado."],
+          ["¿Qué tipo de registro devuelve el nombre asociado a una IP en una consulta DNS inversa?", "PTR", "AAAA", "MX", "CNAME", "Los registros PTR se usan en la resolución inversa de direcciones."]
+        ]
+      },
+      {
+        "title": "IPv6, ICMP y diagnóstico de servicios",
+        "questions": [
+          ["¿Cuál es la abreviación válida más corta de 2001:0db8:0000:0007:0000:0000:0000:000a?", "2001:db8:0:7::a", "2001:db8::7::a", "2001:db8:7::a", "2001:db8:0:7::a0", "Se eliminan ceros iniciales y se comprime la secuencia más larga de hextetos cero."],
+          ["¿Qué dirección IPv6 es inválida por comprimir ceros dos veces?", "2001::db8::5", "2001:db8::5", "fe80::5", "::ffff:192.0.2.5", "La notación :: solo se admite una vez para poder reconstruir los ocho grupos."],
+          ["¿Qué dirección IPv6 designa la dirección no especificada?", "::", "::1", "ff02::1", "fe80::1", ":: equivale a 128 bits en cero. Puede aparecer como origen mientras se configura una dirección."],
+          ["¿Qué prefijo identifica direcciones IPv6 multicast?", "ff00::/8", "fe80::/10", "fc00::/7", "2000::/3", "Las direcciones que comienzan con FF pertenecen al espacio multicast."],
+          ["¿Qué describe fd12:3456:789a::1?", "Una IPv6 local única, ULA", "Una IPv6 multicast", "Una IPv6 link-local", "Una loopback", "fd00::/8 está dentro del espacio ULA fc00::/7 y corresponde al uso local con asignación local."],
+          ["¿Qué indica el prefijo 2001:db8::/32?", "Se reserva para ejemplos y documentación", "Está reservado para broadcast", "Se usa exclusivamente como link-local", "Representa el multicast de todos los routers", "El rango puede usarse en ejercicios y ejemplos de IPv6."],
+          ["¿Cuál es el ID de interfaz de 2001:db8:10:2:0:0:0:25/64?", "0000:0000:0000:0025", "2001:0db8:0010:0002", "0010:0002:0000:0000", "0000:0000:0025:0000", "Con /64, el identificador ocupa los últimos cuatro hextetos."],
+          ["¿Qué inserta EUI-64 modificado en medio de una MAC de 48 bits?", "FFFE", "FE80", "FFFF", "0000", "Se inserta FF:FE entre las dos mitades y se invierte el bit universal/local del primer octeto."],
+          ["¿Qué ID de interfaz resulta de aplicar EUI-64 modificado a 00:1A:2B:3C:4D:5E?", "021a:2bff:fe3c:4d5e", "001a:2bff:fe3c:4d5e", "021a:2bfe:ff3c:4d5e", "021a:2bff:fe4d:3c5e", "Se modifica 00 a 02 y se inserta FF:FE entre 2B y 3C."],
+          ["¿Qué comprueba IPv6 mediante DAD antes de usar una dirección unicast en un enlace?", "Si ya existe un nodo con esa dirección", "Si el servidor DNS ofrece registro MX", "Si hay un cable cruzado detrás del switch", "Si el puerto TCP 443 está en escucha", "Duplicate Address Detection evita activar una dirección ya usada en ese enlace."],
+          ["¿Qué usa IPv6 en lugar de broadcast para enviar a grupos de nodos?", "Multicast", "ARP broadcast", "Una IPv4 traducida por DHCP", "Loopback", "IPv6 emplea grupos multicast para muchas funciones que en IPv4 pueden usar difusión."],
+          ["¿Qué tipo ICMPv6 corresponde a Echo Request?", "128", "129", "8", "0", "En ICMPv6, 128 es solicitud Echo y 129 es respuesta Echo."],
+          ["¿Qué mensaje puede aparecer si se agota Hop Limit durante el reenvío IPv6?", "ICMPv6 Time Exceeded", "ICMPv6 Echo Reply", "DHCP Offer", "ARP Reply", "El router descarta el paquete y puede devolver Time Exceeded al origen."],
+          ["¿Qué servicio permite que un cliente obtenga DHCPv4 cuando el servidor está en otra subred?", "Un agente relay DHCP", "Un registro DNS PTR", "Un cliente SMTP en el router", "Una tabla MAC estática para el cliente", "El relay reenvía el intercambio DHCP hacia el servidor entre redes."],
+          ["¿Qué puertos UDP usa normalmente DHCPv4 en servidor y cliente, respectivamente?", "67 y 68", "68 y 67", "53 y 67", "546 y 547", "El servidor escucha en 67/UDP y el cliente usa 68/UDP."],
+          ["¿Qué mensaje confirma al cliente la concesión de la IP solicitada en DHCPv4?", "DHCPACK", "DHCPOFFER", "DHCPDISCOVER", "DHCPNAK", "El servidor confirma la asignación y comunica los parámetros con DHCPACK."],
+          ["¿Qué puerto TCP suele usarse para IMAP con TLS implícito?", "993", "143", "995", "587", "993 es el puerto habitual de IMAPS. 143 se usa para IMAP y puede admitir STARTTLS."],
+          ["¿Qué puerto usa comúnmente SMB directo sobre TCP?", "445", "139 únicamente", "110", "25", "La versión directa de SMB usa 445/TCP."],
+          ["¿Qué revisarías en un servidor FTP pasivo si el inicio de sesión funciona pero la descarga falla?", "Configuración y filtrado del rango de puertos pasivos", "Solo el DNS inverso del cliente", "Solo el puerto 25", "El TTL de la respuesta DHCP", "El servidor anuncia un puerto pasivo para datos y el cliente debe poder alcanzarlo."],
+          ["¿Qué servicio usaría un cliente de correo normalmente para enviar con autenticación vía submission?", "SMTP en 587/TCP", "IMAP en 993/TCP", "POP3 en 995/TCP", "SMB en 445/TCP", "587/TCP es el puerto habitual para la presentación autenticada de mensajes."]
+        ]
+      },
+      {
+        "title": "Transporte y telefonía IP",
+        "questions": [
+          ["¿Cuál es la longitud fija de la cabecera UDP?", "8 bytes", "12 bytes", "20 bytes", "40 bytes", "UDP tiene cuatro campos de 16 bits cada uno."],
+          ["¿Cuál es la longitud mínima de una cabecera TCP sin opciones?", "20 bytes", "8 bytes", "12 bytes", "40 bytes", "La cabecera mínima TCP tiene cinco palabras de 32 bits."],
+          ["¿Qué protocolo establece una conexión antes de enviar datos de aplicación?", "TCP", "UDP", "ARP", "ICMP", "TCP sincroniza ambos extremos mediante el intercambio inicial de tres mensajes."],
+          ["¿Qué mecanismo limita el envío para evitar saturar el receptor TCP?", "Control de flujo mediante la ventana anunciada", "Marcado de VLAN por MAC", "Cambios de dirección DNS", "Incrementar el TTL", "El receptor comunica cuánto puede aceptar con su ventana de recepción."],
+          ["¿Qué problema aborda el control de congestión de TCP?", "La sobrecarga en el camino de la red", "El formato del nombre del archivo", "La selección del color del cable", "La asignación física de extensiones telefónicas", "TCP ajusta su ritmo de envío al observar señales de congestión o pérdida."],
+          ["¿Qué diferencia al puerto UDP 5000 del TCP 5000 en un mismo equipo?", "Pertenecen a espacios de puertos de transportes distintos", "Siempre corresponden al mismo socket", "Uno es una dirección MAC", "Se requiere reiniciar para habilitar ambos", "El protocolo de transporte forma parte de la identificación del tráfico."],
+          ["¿Qué información UDP ayuda a detectar datos dañados?", "Checksum UDP", "Número de secuencia TCP", "Dirección MAC multicast", "Puerto de escucha TCP relacionado", "El checksum permite detectar errores en el datagrama y en datos del pseudoencabezado."],
+          ["¿Qué es el jitter en telefonía IP?", "Variación en el retardo entre paquetes", "Cantidad de extensiones", "Suma total de bits de una dirección", "Potencia óptica de la fibra", "Paquetes que llegan a intervalos variables producen jitter y pueden afectar el audio."],
+          ["¿Qué hace un búfer de jitter?", "Retiene brevemente paquetes para reproducir el flujo con ritmo más regular", "Aumenta la capacidad del enlace físico", "Elimina por sí solo cualquier pérdida", "Reemplaza al servidor DHCP", "La espera controlada compensa variaciones de llegada con un costo adicional de latencia."],
+          ["¿Qué efecto puede producir pérdida de paquetes en una llamada VoIP?", "Cortes o degradación del audio", "Cambio automático de número de extensión", "Incremento del tamaño de la MAC", "Conversión de todas las llamadas a texto", "Si faltan paquetes de voz y no se recuperan a tiempo, aparecen huecos o artefactos."],
+          ["¿Qué protocolo negocia típicamente el establecimiento de una llamada IP en un sistema SIP?", "SIP", "RTP", "ARP", "TFTP", "SIP señaliza sesiones y negocia su inicio, cambios y finalización."],
+          ["¿Qué protocolo transporta habitualmente audio en tiempo real de una llamada IP?", "RTP", "SIP", "DNS", "SMTP", "RTP lleva el medio. La señalización puede usar SIP por separado."],
+          ["¿Qué función cumple una PBX IP como Asterisk?", "Gestiona extensiones y dirige llamadas", "Asigna MAC a tarjetas de red", "Registra los dominios en DNS público", "Reemplaza todos los switches de acceso", "Una central IP determina cómo se encaminan las llamadas y ofrece servicios de telefonía."],
+          ["¿Qué beneficio representaba una distribución como Elastix basada en Asterisk en el caso de estudio?", "Integraba administración y servicios de telefonía en una plataforma", "Eliminaba la necesidad de configurar extensiones", "Convertía la voz IP directamente en fibra sin equipos", "Obligaba a escribir cada extensión a nivel de hardware", "El caso compara Asterisk como motor con una distribución que agrupa herramientas de gestión."],
+          ["¿Qué representa una extensión en una central IP?", "Un identificador lógico para llamar a un usuario o servicio", "Una máscara IPv4", "Una VLAN física obligatoria por teléfono", "Un puerto de gestión SSH", "El plan de numeración asigna extensiones a usuarios, dispositivos o servicios."],
+          ["¿Qué aporta un plan de marcado bien definido?", "Decide cómo se enrutan las llamadas según el número marcado", "Incrementa automáticamente el ancho de banda", "Elimina interferencia electromagnética", "Crea concesiones DHCP en los teléfonos", "El plan asocia patrones de marcado con acciones, destinos y permisos."],
+          ["¿Qué utilidad tiene una VLAN de voz en una red empresarial?", "Separa lógicamente el tráfico de telefonía del de datos", "Garantiza por sí sola cero pérdida en toda la WAN", "Sustituye a la PBX", "Elimina la necesidad de direcciones IP", "La separación facilita aplicar políticas y QoS específicas a la voz."],
+          ["¿Qué función puede indicar la opción 150 de DHCP a teléfonos Cisco compatibles?", "La dirección del servidor TFTP de aprovisionamiento", "El servidor SMTP de envío", "La dirección MAC de todos los teléfonos", "La dirección broadcast del ISP", "La opción 150 se usa en estos escenarios para ubicar el servidor de configuración."],
+          ["¿Qué ventaja ofrece PoE al conectar teléfonos IP compatibles?", "Entrega energía por el mismo cable Ethernet", "Evita configurar puertos de red", "Amplía por sí solo el número de extensiones", "Sustituye el conmutador de llamadas", "Power over Ethernet puede alimentar el teléfono desde el switch o inyector."],
+          ["¿Qué verificas si el teléfono enciende pero no logra registrarse en la central?", "Su IP, alcance a la central y parámetros de aprovisionamiento", "Solo el volumen del auricular", "El registro MX del proveedor de correo", "La versión del navegador de una PC ajena", "La alimentación y el registro son etapas distintas. El registro requiere conectividad y configuración."]
+        ]
+      },
+      {
+        "title": "Seguridad de red y diagnóstico básico",
+        "questions": [
+          ["¿Qué es una vulnerabilidad de configuración?", "Un ajuste débil que expone un equipo o servicio", "Una copia de seguridad verificada", "Un cable etiquetado según el plano", "Un métrico de enrutamiento", "Configuraciones como habilitar servicios innecesarios pueden debilitar la seguridad."],
+          ["¿Qué propiedad busca preservar una copia de seguridad al recuperar un servicio tras un incidente?", "Disponibilidad", "Ancho de banda nominal", "Latencia fija", "Distancia máxima del enlace", "Una copia restaurable ayuda a volver a disponer de datos y servicios tras una falla."],
+          ["¿Qué describe al malware tipo troyano?", "Se presenta como legítimo y oculta una función maliciosa", "Siempre se propaga solo sin un archivo huésped", "Solo degrada una señal de fibra", "Es una política de autenticación", "El troyano engaña a la persona para que ejecute o instale el programa."],
+          ["¿Qué nombre recibe el malware que puede copiarse por la red sin intervención del usuario?", "Gusano", "Troyano por definición", "Proxy", "Copia incremental", "La capacidad de propagación autónoma caracteriza a los gusanos."],
+          ["¿Qué control reduce el riesgo de software con fallas conocidas?", "Aplicar actualizaciones de seguridad", "Cambiar el cable a uno de mayor categoría", "Agregar registros MX", "Aumentar el TTL", "Los parches corrigen problemas conocidos en el sistema y sus aplicaciones."],
+          ["¿Qué medida limita el impacto de una cuenta comprometida?", "Asignar solo los permisos necesarios", "Compartir una cuenta de administrador entre todos", "Desactivar el registro de auditoría", "Dar acceso total por defecto", "El menor privilegio limita lo que puede hacer cada cuenta."],
+          ["¿Qué describe defensa en profundidad?", "Combinar controles complementarios en varias capas", "Depender de una única contraseña para toda la red", "Aplicar solo filtrado de salida sin monitoreo", "Sustituir copias por contraseñas", "La combinación de controles cubre fallas y riesgos que una sola medida puede dejar abiertos."],
+          ["¿Qué función cumple un firewall en una red pequeña?", "Permite o bloquea tráfico según una política", "Aumenta físicamente la potencia del cable", "Reemplaza cualquier copia de seguridad", "Traduce todos los nombres DNS obligatoriamente", "El firewall controla el tráfico entre interfaces o zonas conforme a reglas."],
+          ["¿Qué función distingue a un IPS en línea?", "Puede bloquear tráfico identificado como malicioso", "Solo da direcciones IP", "Gestiona la longitud de un cable", "Se limita a generar copias de disco", "Un sistema de prevención de intrusiones en línea puede aplicar acciones preventivas al tráfico."],
+          ["¿Qué representa la primera A de AAA?", "Autenticación", "Atenuación", "Asignación", "Ancho de banda", "AAA agrupa autenticación, autorización y contabilidad. La autenticación comprueba la identidad."],
+          ["¿Para qué sirve un registro central de eventos de red?", "Correlacionar actividad y reconstruir incidentes", "Asignar IPv4 a los clientes", "Hacer que todos los enlaces sean full dúplex", "Proporcionar energía al servidor", "Los registros centralizados permiten analizar eventos de varias fuentes y conservar evidencia."],
+          ["¿Qué conviene usar para administrar un switch a distancia con cifrado?", "SSH", "Telnet", "TFTP", "HTTP en claro", "SSH protege la sesión de administración mediante cifrado."],
+          ["¿Qué se logra al desactivar puertos de switch sin uso?", "Se reduce la exposición física de la red", "Se amplía automáticamente el ancho de banda WAN", "Se crean direcciones IPv6 nuevas", "Se reemplaza el control de permisos del servidor", "Un puerto inactivo evita conexiones accidentales o no autorizadas por esa toma."],
+          ["¿Qué objetivo cumple una VPN para trabajo remoto?", "Proteger el tráfico que cruza una red no confiable", "Asignar números de teléfono a la central", "Cambiar físicamente los pares UTP", "Eliminar todos los riesgos de credenciales", "Una VPN cifra y autentica el intercambio a través de un túnel, según su configuración."],
+          ["¿Qué acción confirma que una copia de seguridad es útil?", "Probar una restauración", "Renombrar el archivo de copia", "Observar solo que existe el directorio", "Guardar la copia únicamente en el disco protegido", "Una prueba de restauración verifica que los datos se pueden recuperar."],
+          ["¿Qué se realiza primero en la metodología de solución de problemas?", "Identificar el problema y su alcance", "Reinstalar todos los dispositivos", "Documentar la solución definitiva antes de probar", "Cambiar las rutas sin medir síntomas", "Se reúnen síntomas, usuarios afectados y cambios recientes antes de formular una teoría."],
+          ["¿Qué aporta una línea base de funcionamiento?", "Una referencia normal para comparar síntomas actuales", "Una lista automática de todas las contraseñas", "Una copia de la configuración DNS del ISP", "Una solución universal a fallas de hardware", "El rendimiento habitual ayuda a identificar cuándo y dónde una métrica se desvió."],
+          ["¿Qué comando de Windows muestra IP, gateway, DHCP y DNS configurados?", "ipconfig /all", "tracert", "netstat -ano", "ping 127.0.0.1", "ipconfig /all muestra los parámetros de cada adaptador."],
+          ["¿Qué revisas si un enlace de cobre responde, pero presenta muchos errores y bajo rendimiento?", "Cable, contadores de interfaz y negociación de velocidad y dúplex", "Solo el nombre DNS del host", "Únicamente la posición del icono en Packet Tracer", "El registro MX de otro dominio", "La degradación puede deberse a daño de medio o a una negociación incorrecta."],
+          ["¿Qué paso sigue a aplicar una solución en la metodología de diagnóstico?", "Verificar el funcionamiento completo y prevenir recurrencias", "Declarar resuelto sin pruebas", "Borrar el historial del incidente", "Cambiar todos los dispositivos restantes", "La verificación confirma el servicio de extremo a extremo y permite comprobar efectos secundarios."]
+        ]
+      },
+      {
+        "title": "Integración y diseño de una red pequeña",
+        "questions": [
+          ["¿Qué equipo usarías como salida de la LAN de una oficina hacia la WAN?", "Router de borde", "Punto de acceso sin funciones de enrutamiento", "Patch panel pasivo", "Switch de capa 2 sin salida WAN", "El router de borde interconecta la red interna con el proveedor."],
+          ["¿Qué criterio importa al elegir un switch para diez PCs, dos AP y teléfonos que requieren PoE?", "Cantidad, velocidad y presupuesto PoE de sus puertos", "Solo el tamaño del gabinete", "La zona horaria del sistema", "El número de registros DNS", "El switch debe admitir las conexiones y potencia actuales, además de la expansión prevista."],
+          ["¿Qué recurso necesita normalmente una IP previsible en una oficina con DNS interno?", "El servidor DNS", "Cada visitante Wi-Fi", "Cada computador portátil de paso", "Un latiguillo de fibra", "Una asignación fija o reservada permite que los clientes encuentren siempre el servidor."],
+          ["¿Qué ventaja ofrece documentar IP del router, switches, servidor y rangos DHCP?", "Permite prevenir conflictos y localizar fallas con mayor rapidez", "Evita instalar enlaces físicos", "Sustituye las pruebas de conectividad", "Amplía automáticamente los rangos", "El inventario facilita rastrear direcciones y distinguir infraestructura de clientes."],
+          ["¿Qué equipo permite integrar portátiles inalámbricos a la LAN manteniendo un switch cableado?", "Punto de acceso", "Patch panel", "Servidor de correo", "Router sin radio como único componente adicional", "El punto de acceso conecta los clientes Wi-Fi con la red cableada."],
+          ["¿Qué medida reduce el punto único de falla de una sola salida a Internet?", "Un enlace alternativo independiente con conmutación prevista", "Conectar dos PCs al mismo switch", "Cambiar el DNS de una impresora", "Instalar una segunda roseta sin enlace activo", "La redundancia WAN proporciona un camino de respaldo cuando cae la conexión principal."],
+          ["¿Qué escenario sigue teniendo una dependencia común aunque existan dos enlaces de una LAN?", "Ambos llegan al único switch central", "Cada uno llega a equipos independientes y se prueba el respaldo", "Cada enlace usa una trayectoria independiente con equipos separados", "Hay una segunda red y un equipo de reemplazo operativo", "Duplicar enlaces no resuelve la caída de un equipo que ambos comparten."],
+          ["¿Qué elemento muestra la topología lógica de la red propuesta?", "Subredes, gateways y puntos que enrutan el tráfico", "Solo los metros de cable comprados", "Solo el modelo comercial de cada PC", "La distribución de escritorios en el plano", "La vista lógica explica cómo se organiza y reenvía el tráfico."],
+          ["¿Qué técnica da trato preferente a voz durante la congestión del enlace de salida?", "Clasificación y colas con QoS", "Subir el volumen de los teléfonos", "Usar el mismo DNS para todas las apps", "Duplicar las extensiones de cada usuario", "QoS permite distinguir la voz y darle prioridad frente a tráfico menos sensible."],
+          ["¿Qué métrica estudiarías para saber si las llamadas tienen intervalos irregulares de llegada?", "Jitter", "Número de sufijos DNS", "Cantidad de prefijos estáticos", "Potencia nominal del servidor", "El jitter mide la variación del retardo y puede perjudicar la reproducción."],
+          ["¿Qué servicio interno permite que una PC encuentre intranet.oficina por nombre?", "DNS", "DHCP sin anuncio de DNS", "SMTP", "SSH", "DNS responde con la dirección configurada para el nombre de la intranet."],
+          ["¿Qué servicio conviene verificar si todas las PCs nuevas muestran 169.254.x.x?", "DHCP de la LAN", "IMAP de los buzones", "RTP de los teléfonos", "HTTPS del sitio público", "La autoconfiguración 169.254.x.x suele indicar que no llegó una concesión IPv4 válida."],
+          ["¿Qué configuración permite entregar por DHCP IP y gateway distintos en voz y datos?", "Un ámbito por subred con opciones de gateway correspondientes", "Un solo gateway escogido al azar para todas las VLAN", "La misma IP fija en todos los teléfonos", "Una sola concesión compartida por todos los equipos", "Cada ámbito entrega parámetros apropiados para su subred."],
+          ["¿Qué control separa el Wi-Fi de invitados de los archivos internos?", "Una red de invitados con reglas de acceso separadas", "Un nombre de host diferente para cada invitado", "Dos teclados por estación", "Eliminar las contraseñas del Wi-Fi", "La segmentación y las reglas reducen el acceso a sistemas que los invitados no necesitan."],
+          ["¿Qué política es apropiada para el acceso administrativo remoto a la infraestructura?", "SSH con autenticación individual y alcance restringido", "Telnet abierto a todas las redes", "Una contraseña idéntica para todos los empleados", "Gestión sin credenciales si la red usa DHCP", "El cifrado, la identificación de usuarios y la restricción de origen reducen exposición."],
+          ["¿Qué documento ayuda a justificar una ampliación al detectar saturación recurrente?", "Las mediciones de uso y rendimiento en horas pico", "El fondo de pantalla de la central IP", "La lista de correos enviados ese día", "El color de los latiguillos", "Las mediciones muestran cuándo, dónde y en qué magnitud se satura un recurso."],
+          ["¿Qué comprobarías para validar el enlace de respaldo antes de darlo por operativo?", "Que el tráfico conmute y que los servicios críticos se recuperen en una prueba controlada", "Solo que el equipo alternativo tenga luz eléctrica", "Solo que la interfaz tenga descripción", "Que el proveedor muestre un logotipo en el portal", "La existencia del equipo no verifica el funcionamiento del respaldo. Una prueba controla el cambio y mide la recuperación."],
+          ["¿Qué prueba valida mejor una puesta en marcha de servicios integrados?", "Comprobar concesión IP, resolución, recursos internos, Internet y una llamada de prueba", "Hacer solo ping a la propia loopback", "Confirmar solo el nombre del switch", "Medir únicamente el voltaje de una toma", "Las pruebas deben cubrir las funciones que se esperan del diseño de extremo a extremo."],
+          ["¿Qué configuración de referencia guardarías tras implantar la red?", "Diagramas, configuración autorizada y resultados de pruebas", "Solo la foto de los equipos", "Solo el nombre del técnico", "Solo la lista de cables comprados", "Una referencia completa ayuda a mantener, diagnosticar y recuperar la instalación."],
+          ["¿Qué medida mantiene disponible una configuración tras la falla del dispositivo donde se creó?", "Una copia protegida y accesible fuera del equipo", "Una captura guardada solo en el equipo perdido", "Una descripción en el nombre del equipo", "Un reinicio sin guardar", "La configuración debe poder recuperarse aunque el dispositivo original falle."]
+        ]
+      },
+      {
+        "title": "Repaso final de todo el curso",
+        "questions": [
+          ["¿Qué equipo necesitas para comunicar dos subredes IPv4 separadas?", "Un router o switch de capa 3 configurado", "Un patch panel", "Un switch no administrable de capa 2 por sí solo", "Un probador de continuidad", "La comunicación entre subredes requiere enrutamiento."],
+          ["¿Qué capa OSI trata el direccionamiento MAC y el entramado Ethernet?", "Enlace de datos", "Red", "Transporte", "Sesión", "Ethernet usa MAC para la entrega local de sus tramas."],
+          ["¿Qué dirección aprende un switch al ingresar una trama por el puerto 4?", "La MAC de origen y su asociación con el puerto 4", "La MAC de destino y su asociación obligatoria con el puerto 4", "La IPv4 final y su gateway", "El puerto TCP y su aplicación", "El puerto de ingreso indica por dónde se alcanza a la MAC que originó la trama."],
+          ["¿Qué medio elegirías para un enlace de 500 m entre edificios sin equipo intermedio y con ópticas compatibles?", "Fibra óptica", "Un canal 1000BASE-T de cobre", "Un cable de consola", "Un latiguillo UTP pasivo alargado", "La distancia supera el canal típico de cobre Ethernet. Una combinación adecuada de fibra y transceptores cubre 500 m."],
+          ["¿Qué conserva el switch al guardar la configuración con copy running-config startup-config?", "Los ajustes activos como configuración de arranque", "La tabla MAC dinámica actual", "Todas las conversaciones TCP", "Los paquetes en tránsito", "La copia guarda ajustes. Las tablas dinámicas se vuelven a aprender tras el arranque."],
+          ["¿Cuál es el equivalente decimal de 7F hexadecimal?", "127", "126", "112", "135", "7 × 16 + 15 = 127."],
+          ["¿Cuál es la dirección de red de 192.168.80.77/28?", "192.168.80.64", "192.168.80.72", "192.168.80.76", "192.168.80.80", "Los bloques son de 16. .77 pertenece al intervalo .64–.79."],
+          ["¿Cuál es el primer bloque /27 libre tras asignar 10.10.8.0/25 y 10.10.8.128/26?", "10.10.8.192/27", "10.10.8.160/27", "10.10.8.224/27", "10.10.8.176/27", "El /26 llega hasta .191. El siguiente límite alineado es .192."],
+          ["¿Qué prefijo menor en capacidad usarías para una LAN IPv4 con 14 dispositivos y una puerta de enlace adicional?", "/27", "/28", "/29", "/26", "Se requieren 15 direcciones utilizables. /28 ofrece 14, así que se necesita /27."],
+          ["¿Qué combinación prepara un host para enviar a una IPv4 remota si no conoce al vecino local?", "Consulta ARP por el gateway y conserva la IP remota como destino del paquete", "Consulta ARP por la IP remota y la reemplaza por la IP del gateway", "Consulta DNS por la MAC de cada router", "Uso de Neighbor Discovery para obtener una MAC por IPv4", "El gateway recibe la trama local. La IP remota identifica el destino final del paquete."],
+          ["¿Qué ruta se prefiere para 192.168.90.35 si existen 0.0.0.0/0, 192.168.90.0/24 y 192.168.90.32/27?", "192.168.90.32/27", "192.168.90.0/24", "0.0.0.0/0", "La que tenga el prefijo más corto", "El destino coincide con /27, la ruta más específica disponible."],
+          ["¿Qué mensaje IPv6 permite a un host recibir los prefijos anunciados por un router?", "Router Advertisement", "Neighbor Advertisement", "Echo Reply", "Destination Unreachable", "Router Advertisement puede anunciar prefijos y parámetros del router para autoconfiguración."],
+          ["¿Qué protocolo usaría un equipo para resolver la MAC de un vecino IPv6 en su LAN?", "Neighbor Discovery", "ARP", "DNS inverso", "DHCPv4", "NDP usa solicitudes y anuncios de vecinos sobre ICMPv6."],
+          ["¿Qué comprobarías si una página interna responde por IP, pero aparece el error de nombre no encontrado?", "La resolución DNS y el registro del nombre", "El estado de alimentación de todas las PCs", "El FCS de las tramas en toda la WAN", "El tamaño del prefijo IPv6 del proveedor únicamente", "La IP permite llegar al servicio. La falla al usar su nombre apunta a resolución."],
+          ["¿Qué combinación describe correctamente un inicio TCP y envío de voz RTP habituales?", "SYN, SYN-ACK, ACK para TCP y UDP como transporte habitual de RTP", "FIN, ACK, SYN para TCP y ARP como transporte de RTP", "UDP realiza el saludo TCP y luego usa DNS para el audio", "SYN, ACK, FIN para TCP y SMTP para el audio", "TCP sincroniza la conexión con tres mensajes. La voz RTP suele enviarse sobre UDP."],
+          ["¿Qué comando Cisco comprueba si existe una ruta IPv4 coincidente con un prefijo remoto?", "show ip route", "show vlan brief", "show version", "show users", "La tabla indica qué redes conoce el router y por dónde intenta alcanzarlas."],
+          ["¿Qué medida protege una red pequeña cuando falla el único switch de acceso?", "Prever un switch de respaldo y probar su recuperación", "Aplicar QoS a todos los puertos del switch caído", "Configurar una MAC adicional en el DNS", "Repetir ping sin verificar el equipo", "Un reemplazo listo o un diseño redundante reduce el tiempo sin servicio."],
+          ["¿Qué par de medidas protege el acceso administrativo y reduce su exposición?", "SSH y permisos mínimos por cuenta", "Telnet y credenciales compartidas", "FTP y administración desde cualquier red", "HTTP en claro y registros deshabilitados", "SSH protege el tránsito y los permisos mínimos limitan lo que cada cuenta puede cambiar."],
+          ["¿Qué harías si a una PC le funciona el ping al gateway, pero la red remota falla?", "Revisar rutas hacia la subred remota y su retorno", "Cambiar primero el cable del teclado", "Eliminar la IP de la interfaz LAN del router", "Suponer que todos los enlaces están caídos", "La prueba local funciona. Conviene revisar encaminamiento de ida y vuelta y continuar acotando el tramo."],
+          ["¿Qué evidencia cierra mejor un incidente de conectividad corregido?", "Pruebas del servicio de extremo a extremo y registro de la causa y del cambio", "Solo una captura del escritorio", "Un reinicio sin observar el resultado", "La desaparición temporal de un mensaje de error", "Verificar el servicio y registrar el cambio permite dar seguimiento y repetir la solución si corresponde."]
+        ]
+      }
+    ];
+
+    const storageKey = 'utp.redes-i.practica.v1';
+    const el = Object.fromEntries(
+      ['week', 'topic', 'progress', 'answered', 'correct', 'reset', 'step',
+       'question', 'options', 'feedback', 'summary', 'previous', 'next']
+        .map(id => [id, document.getElementById(id)])
+    );
+
+    let state = { week: 0, attempts: {} };
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      if (saved && Number.isInteger(saved.week) && bank[saved.week] && saved.attempts) {
+        state = saved;
+      }
+    } catch {
+      // La práctica sigue disponible si el navegador restringe el almacenamiento.
+    }
+
+    function save() {
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(state));
+      } catch {
+        // Mantener el intento en memoria mientras la página esté abierta.
+      }
+    }
+
+    function shuffleOptions() {
+      const order = [0, 1, 2, 3];
+      for (let index = order.length - 1; index > 0; index--) {
+        const random = Math.floor(Math.random() * (index + 1));
+        [order[index], order[random]] = [order[random], order[index]];
+      }
+      return order;
+    }
+
+    function currentAttempt() {
+      return state.attempts[state.week] ??= {
+        index: 0,
+        answers: {},
+        choices: bank[state.week].questions.map(shuffleOptions)
+      };
+    }
+
+    function render() {
+      const { title, questions } = bank[state.week];
+      const { index, answers, choices } = currentAttempt();
+      const responses = Object.values(answers);
+      const correct = responses.filter(answer => answer === 0).length;
+      const finished = index === questions.length;
+      const selected = answers[index];
+
+      el.week.value = state.week;
+      el.topic.textContent = title;
+      el.progress.max = questions.length;
+      el.progress.value = responses.length;
+      el.answered.textContent = `${responses.length} de ${questions.length} respondidas`;
+      el.correct.textContent = `${correct} ${correct === 1 ? 'acierto' : 'aciertos'}`;
+      el.step.textContent = finished ? 'Resultados' : `Pregunta ${index + 1} de ${questions.length}`;
+      el.options.replaceChildren();
+      el.options.hidden = finished;
+      el.feedback.hidden = true;
+      el.summary.hidden = !finished;
+      el.previous.hidden = finished;
+      el.previous.disabled = index === 0;
+      el.next.disabled = !finished && selected === undefined;
+      el.next.textContent = finished ? 'Revisar respuestas'
+        : index === questions.length - 1 ? 'Ver resultado' : 'Siguiente';
+
+      if (finished) {
+        el.question.textContent = `${correct} de ${questions.length} respuestas correctas`;
+        el.summary.textContent = correct === questions.length
+          ? 'Completaste todas las preguntas correctamente.'
+          : 'Revisa las explicaciones para identificar qué temas volver a practicar.';
+        return;
+      }
+
+      const [question, right, second, third, fourth, explanation] = questions[index];
+      const options = [right, second, third, fourth];
+      el.question.textContent = question;
+
+      for (const [position, option] of choices[index].entries()) {
+        const button = document.createElement('button');
+        const letter = document.createElement('span');
+        const content = document.createElement('span');
+        button.type = 'button';
+        button.className = 'option';
+        button.disabled = selected !== undefined;
+        letter.className = 'letter';
+        letter.textContent = 'ABCD'[position];
+        letter.setAttribute('aria-hidden', 'true');
+        content.textContent = options[option];
+        if (selected !== undefined && (option === 0 || option === selected)) {
+          const status = document.createElement('span');
+          status.className = 'choice-status';
+          if (option === 0) {
+            button.classList.add('correct');
+            status.textContent = selected === 0 ? 'Correcta · Tu respuesta' : 'Respuesta correcta';
+          } else {
+            button.classList.add('wrong');
+            status.textContent = 'Tu respuesta';
+          }
+          content.append(status);
+        }
+        button.append(letter, content);
+        button.addEventListener('click', () => {
+          currentAttempt().answers[index] = option;
+          save();
+          render();
+          el.feedback.focus();
+        });
+        el.options.append(button);
+      }
+
+      if (selected !== undefined) {
+        const title = document.createElement('strong');
+        const reason = document.createElement('p');
+        const isCorrect = selected === 0;
+        title.textContent = isCorrect ? 'Correcto' : 'Incorrecto';
+        reason.textContent = isCorrect ? explanation : `Respuesta correcta: ${right}. ${explanation}`;
+        el.feedback.className = `feedback ${isCorrect ? 'correct' : 'wrong'}`;
+        el.feedback.replaceChildren(title, reason);
+        el.feedback.hidden = false;
+      }
+    }
+
+    function showQuestion() {
+      render();
+      save();
+      el.question.focus({ preventScroll: true });
+      el.step.scrollIntoView({ block: 'nearest' });
+    }
+
+    for (const [index] of bank.entries()) {
+      el.week.add(new Option(`Semana ${String(index + 1).padStart(2, '0')}`, index));
+    }
+
+    el.week.addEventListener('change', () => {
+      state.week = Number(el.week.value);
+      render();
+      save();
+    });
+    el.previous.addEventListener('click', () => {
+      currentAttempt().index--;
+      showQuestion();
+    });
+    el.next.addEventListener('click', () => {
+      const attempt = currentAttempt();
+      if (attempt.index === bank[state.week].questions.length) {
+        const firstMistake = Object.keys(attempt.answers).find(index => attempt.answers[index] !== 0);
+        attempt.index = Number(firstMistake ?? 0);
+      } else {
+        attempt.index++;
+      }
+      showQuestion();
+    });
+    el.reset.addEventListener('click', () => {
+      const attempt = currentAttempt();
+      if (Object.keys(attempt.answers).length &&
+          !window.confirm('¿Reiniciar esta semana? Se borrarán sus respuestas.')) {
+        return;
+      }
+      delete state.attempts[state.week];
+      showQuestion();
+    });
+
+    render();
+  </script>
+</body>
+</html>
